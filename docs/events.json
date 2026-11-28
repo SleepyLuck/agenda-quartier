@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-28T14:51:54.635026+01:00",
+  "generated": "2026-11-28T23:24:22.632202+01:00",
   "timezone": "Europe/Brussels",
   "sources": [
     {
@@ -159,7 +159,7 @@
       "name": "Flagey",
       "url": "https://www.flagey.be/agenda",
       "colour": "#1B6FE0",
-      "count": 13,
+      "count": 12,
       "method": "recipe",
       "stale": false,
       "last_ok": "2026-11-28"
@@ -168,7 +168,7 @@
       "name": "BOZAR",
       "url": "https://www.bozar.be/en/calendar",
       "colour": "#00937A",
-      "count": 8,
+      "count": 7,
       "method": "recipe",
       "stale": false,
       "last_ok": "2026-11-28"
@@ -186,16 +186,16 @@
       "name": "Kaaitheater",
       "url": "https://kaaitheater.be/nl/agenda",
       "colour": "#7B49D6",
-      "count": 1,
+      "count": 0,
       "method": "recipe",
-      "stale": false,
+      "stale": true,
       "last_ok": "2026-11-28"
     },
     {
       "name": "Ancienne Belgique",
       "url": "https://www.abconcerts.be/fr/agenda",
       "colour": "#C0392B",
-      "count": 4,
+      "count": 8,
       "method": "recipe",
       "stale": false,
       "last_ok": "2026-11-28"
@@ -285,7 +285,7 @@
       "name": "Théâtre National Wallonie-Bruxelles",
       "url": "https://www.theatrenational.be/en/program/",
       "colour": "#8A7500",
-      "count": 21,
+      "count": 20,
       "method": "recipe",
       "stale": false,
       "last_ok": "2026-11-28"
@@ -366,7 +366,7 @@
       "name": "Les Tanneurs",
       "url": "https://lestanneurs.be/",
       "colour": "#E8336D",
-      "count": 21,
+      "count": 20,
       "method": "recipe",
       "stale": false,
       "last_ok": "2026-11-28"
@@ -402,7 +402,7 @@
       "name": "Forest (commune agenda)",
       "url": "https://forest.brussels/fr/agenda",
       "colour": "#7B49D6",
-      "count": 24,
+      "count": 21,
       "method": "recipe",
       "stale": false,
       "last_ok": "2026-11-28"
@@ -412,7 +412,7 @@
       "url": "https://www.brocantes1060.be/",
       "colour": "#C0392B",
       "count": 0,
-      "method": "none",
+      "method": "recipe",
       "stale": true,
       "last_ok": "2026-10-03"
     },
@@ -574,7 +574,7 @@
       "url": "https://klimaatcoalitie-coalitionclimat.be/events/?ical=1",
       "colour": "#8A7500",
       "count": 0,
-      "method": "none",
+      "method": "ics",
       "stale": true,
       "last_ok": "2026-11-27"
     },
@@ -922,7 +922,7 @@
       "carried": 1,
       "stale": true,
       "error_class": "billing",
-      "note": "llm: 401 Unauthorized: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChVRoYmwtmgzgw4hwzfWu\"}"
+      "note": "llm: 401 Unauthorized: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChW6rGAgpsQvTDPZCATRg\"}"
     },
     {
       "source": "U-Square",
@@ -1007,8 +1007,8 @@
     {
       "source": "Flagey",
       "method": "recipe",
-      "found": 13,
-      "kept": 13,
+      "found": 12,
+      "kept": 12,
       "carried": 0,
       "stale": false,
       "error_class": "",
@@ -1017,8 +1017,8 @@
     {
       "source": "BOZAR",
       "method": "recipe",
-      "found": 8,
-      "kept": 8,
+      "found": 7,
+      "kept": 7,
       "carried": 0,
       "stale": false,
       "error_class": "",
@@ -1038,17 +1038,17 @@
       "source": "Kaaitheater",
       "method": "recipe",
       "found": 16,
-      "kept": 1,
+      "kept": 0,
       "carried": 0,
-      "stale": false,
+      "stale": true,
       "error_class": "",
       "note": ""
     },
     {
       "source": "Ancienne Belgique",
       "method": "recipe",
-      "found": 4,
-      "kept": 4,
+      "found": 8,
+      "kept": 8,
       "carried": 0,
       "stale": false,
       "error_class": "",
@@ -1147,8 +1147,8 @@
     {
       "source": "Théâtre National Wallonie-Bruxelles",
       "method": "recipe",
-      "found": 27,
-      "kept": 21,
+      "found": 25,
+      "kept": 20,
       "carried": 0,
       "stale": false,
       "error_class": "",
@@ -1237,8 +1237,8 @@
     {
       "source": "Les Tanneurs",
       "method": "recipe",
-      "found": 26,
-      "kept": 21,
+      "found": 25,
+      "kept": 20,
       "carried": 0,
       "stale": false,
       "error_class": "",
@@ -1278,7 +1278,7 @@
       "source": "Forest (commune agenda)",
       "method": "recipe",
       "found": 24,
-      "kept": 24,
+      "kept": 21,
       "carried": 0,
       "stale": false,
       "error_class": "",
@@ -1286,13 +1286,13 @@
     },
     {
       "source": "Brocantes 1060 (Saint-Gilles)",
-      "method": "none",
-      "found": 0,
+      "method": "recipe",
+      "found": 10,
       "kept": 0,
       "carried": 0,
       "stale": true,
-      "error_class": "billing",
-      "note": "llm: skipped (billing failure earlier this run)"
+      "error_class": "",
+      "note": ""
     },
     {
       "source": "Lire et Écrire",
@@ -1466,13 +1466,13 @@
     },
     {
       "source": "Klimaatcoalitie (Climate Coalition Belgium)",
-      "method": "none",
-      "found": 0,
+      "method": "ics",
+      "found": 2,
       "kept": 0,
       "carried": 0,
       "stale": true,
-      "error_class": "parse",
-      "note": "ics: nothing found"
+      "error_class": "",
+      "note": ""
     },
     {
       "source": "Hackerspace Brussels (HSBXL)",
@@ -1577,86 +1577,6 @@
   ],
   "events": [
     {
-      "title": "Soirée Plein Feu : L'Invitation · Tête-à-tête marionnettique",
-      "start": "2026-11-27T18:00:00+01:00",
-      "end": null,
-      "all_day": false,
-      "location": "",
-      "description": "Soirée Plein Feu : L'Invitation · Tête-à-tête marionnettique ven 27/11 - 18:00 Spectacle",
-      "url": "http://forest.brussels/fr/agenda/spectacle/2026/soiree-plein-feu-linvitation-tete-a-tete-marionnettique",
-      "image": null,
-      "source": "Forest (commune agenda)",
-      "price_min": null,
-      "price_max": null,
-      "uid": "a7c83949a67fe8f5",
-      "colour": "#7B49D6",
-      "detail_checked": 4,
-      "category": "culture-arts",
-      "tags": [
-        "evening"
-      ]
-    },
-    {
-      "title": "Complicités Créatives - Soirée carte blanche autour de la danse",
-      "start": "2026-11-27T19:00:00+01:00",
-      "end": null,
-      "all_day": false,
-      "location": "",
-      "description": "Complicités Créatives - Soirée carte blanche autour de la danse ven 27/11 - 19:00 Spectacle",
-      "url": "http://forest.brussels/fr/agenda/spectacle/2026/complicites-creatives-soiree-carte-blanche-autour-de-la-danse",
-      "image": null,
-      "source": "Forest (commune agenda)",
-      "price_min": 5.0,
-      "price_max": 10.0,
-      "uid": "9cab58344dfaca4e",
-      "colour": "#7B49D6",
-      "detail_checked": 4,
-      "category": "culture-arts",
-      "tags": [
-        "evening"
-      ]
-    },
-    {
-      "title": "Finissage Collectief 'le 180'",
-      "start": "2026-11-27T19:00:00+01:00",
-      "end": null,
-      "all_day": false,
-      "location": "",
-      "description": "Finissage Collectief 'le 180' ven 27/11 - 19:00 Exposition",
-      "url": "http://forest.brussels/fr/agenda/exposition/2026/finissage-collectief-le-180",
-      "image": null,
-      "source": "Forest (commune agenda)",
-      "price_min": null,
-      "price_max": null,
-      "uid": "aae18686210897a7",
-      "colour": "#7B49D6",
-      "detail_checked": 4,
-      "category": "culture-arts",
-      "tags": [
-        "evening"
-      ]
-    },
-    {
-      "title": "vr 27.11.26 20:00 anger angels Sophia Rodriguez Teresa Vittucci",
-      "start": "2026-11-27T20:00:00+01:00",
-      "end": null,
-      "all_day": false,
-      "location": "",
-      "description": "vr 27.11.26 20:00 anger angels Sophia Rodriguez Teresa Vittucci performance De Kriekelaar Tickets",
-      "url": "https://kaaitheater.be/nl/agenda/26-27/anger-angels",
-      "image": null,
-      "source": "Kaaitheater",
-      "price_min": 14.0,
-      "price_max": 26.0,
-      "uid": "d7f2460323f7b037",
-      "colour": "#7B49D6",
-      "detail_checked": 4,
-      "category": "other",
-      "tags": [
-        "evening"
-      ]
-    },
-    {
       "title": "© Clube do Choro de Bruxelas Gratis Roda de Choro Externe organisator: Clube do Choro de Bruxelas za 28.11.2026 GC Pianofabriek, Sint-Gilli",
       "start": "2026-11-28T00:00:00+01:00",
       "end": null,
@@ -1676,24 +1596,6 @@
       ],
       "stale": true,
       "detail_checked": 4
-    },
-    {
-      "title": "28 novembre 2026 #Concerts +",
-      "start": "2026-11-28T00:00:00+01:00",
-      "end": null,
-      "all_day": true,
-      "location": "",
-      "description": "28 novembre 2026 #Concerts + El Gran Baile Navideño 🇪🇸 Español (Français ci-dessous) Esta navidad cerramos un año increíble con una auténtica celebración navideña latinoamericana. Por una noche mágica, Bruselas se convierte en nuestro pueblo, (…) # Concerts",
-      "url": "https://www.tricoterie.be/fr/agenda/l-agenda-culturel/fr/agenda/l-agenda-culturel/el-gran-baile-navideno?id_evenement=7978",
-      "image": null,
-      "source": "La Tricoterie",
-      "price_min": null,
-      "price_max": null,
-      "uid": "824df16e0f0dedbe",
-      "colour": "#00937A",
-      "detail_checked": 4,
-      "category": "music",
-      "tags": []
     },
     {
       "title": "Rise & Shine Dance Jam + Live Music + DJ sets 28.11 .26",
@@ -1770,103 +1672,6 @@
       "detail_checked": 4
     },
     {
-      "title": "William Kentridge & The Centre for the Less Good Idea",
-      "start": "2026-11-28T00:00:00+01:00",
-      "end": null,
-      "all_day": true,
-      "location": "",
-      "description": "William Kentridge & The Centre for the Less Good Idea Sold out Cancelled Postponed Last Tickets Performances Highly Recommended William Kentridge & The Centre for the Less Good Idea A Defence of the Less Good Idea + Sounding Pictures 28 Nov.'26 From 22 €",
-      "url": "https://www.bozar.be/en/calendar/william-kentridge-centre-less-good-idea",
-      "image": "https://www.bozar.be/sites/default/files/styles/open_graph_style/public/media/images/Bozarlogo_1200x630px.png?h=ec041e41&itok=DFgMlSMT",
-      "source": "BOZAR",
-      "price_min": 22.0,
-      "price_max": 22.0,
-      "uid": "e16d80a041edfa79",
-      "colour": "#00937A",
-      "detail_checked": 4,
-      "category": "other",
-      "tags": []
-    },
-    {
-      "title": "Écouter Pause general sam 28 nov '26 AB Club ILA + Mushh Le quatuor présente son majestueux deuxième album après une tournée européenne Conc",
-      "start": "2026-11-28T00:00:00+01:00",
-      "end": null,
-      "all_day": true,
-      "location": "",
-      "description": "Écouter Pause general sam 28 nov '26 AB Club ILA + Mushh Le quatuor présente son majestueux deuxième album après une tournée européenne Concert Complet",
-      "url": "https://www.abconcerts.be/fr/agenda/ila/a10Qw00000Ey1cIIAR",
-      "image": "https://abconcerts.be/assets/website/components/images/og-image.1c2180e4.png",
-      "source": "Ancienne Belgique",
-      "price_min": 3.4,
-      "price_max": 27.0,
-      "uid": "9fe53ba720e54d25",
-      "colour": "#C0392B",
-      "detail_checked": 4,
-      "category": "music",
-      "tags": []
-    },
-    {
-      "title": "general sam 28 nov '26 Beursschouwburg Wild Classical Music Ensemble & Fournèz Le groupe belge de rock expérimental « Rock Brut » brise les",
-      "start": "2026-11-28T19:00:00+01:00",
-      "end": null,
-      "all_day": false,
-      "location": "",
-      "description": "general sam 28 nov '26 Beursschouwburg Wild Classical Music Ensemble & Fournèz Le groupe belge de rock expérimental « Rock Brut » brise les barrières et présente un album en collaboration avec des artistes partageant les mêmes idées, originaires de l'île de la Réunion Concert Vendu ailleurs",
-      "url": "https://www.abconcerts.be/fr/agenda/wild-classical-music-ensemble-fournez/a10Qw00000Q55MfIAJ",
-      "image": "https://abconcerts.be/assets/website/components/images/og-image.1c2180e4.png",
-      "source": "Ancienne Belgique",
-      "price_min": 2.0,
-      "price_max": 27.0,
-      "uid": "a1859bca4238e053",
-      "colour": "#C0392B",
-      "detail_checked": 4,
-      "category": "music",
-      "tags": [
-        "evening"
-      ]
-    },
-    {
-      "title": "general sam 28 nov '26 AB Grande salle Arkane Arkane : l’émotion du rock, la puissance du chœur – un cri d’espoir porté par 200 voix Concert",
-      "start": "2026-11-28T19:00:00+01:00",
-      "end": null,
-      "all_day": false,
-      "location": "",
-      "description": "general sam 28 nov '26 AB Grande salle Arkane Arkane : l’émotion du rock, la puissance du chœur – un cri d’espoir porté par 200 voix Concert Complet",
-      "url": "https://www.abconcerts.be/fr/agenda/arkane/a10Qw000005YSlOIAW",
-      "image": "https://abconcerts.be/assets/website/components/images/og-image.1c2180e4.png",
-      "source": "Ancienne Belgique",
-      "price_min": 7.6,
-      "price_max": 38.0,
-      "uid": "99e840c9dedc1530",
-      "colour": "#C0392B",
-      "detail_checked": 4,
-      "category": "music",
-      "tags": [
-        "evening"
-      ]
-    },
-    {
-      "title": "lab sam 28 nov '26 AB Salon Nightlab session: About Soukous w/ Dare Balogun Une séance d'écoute approfondie de musique Soukous proposée par",
-      "start": "2026-11-28T19:30:00+01:00",
-      "end": null,
-      "all_day": false,
-      "location": "",
-      "description": "lab sam 28 nov '26 AB Salon Nightlab session: About Soukous w/ Dare Balogun Une séance d'écoute approfondie de musique Soukous proposée par le label Afro-Rythmes Talk Gratuit - inscription",
-      "url": "https://www.abconcerts.be/fr/agenda/nightlab-session-about-soukous-w-dare-balogun/a10Qw00000RoqVLIAZ",
-      "image": "https://abconcerts.be/assets/website/components/images/og-image.1c2180e4.png",
-      "source": "Ancienne Belgique",
-      "price_min": 2.0,
-      "price_max": 27.0,
-      "uid": "c74a0866ace2baab",
-      "colour": "#C0392B",
-      "detail_checked": 4,
-      "category": "music",
-      "tags": [
-        "evening",
-        "free"
-      ]
-    },
-    {
       "title": "Vide-Grenier/Dressing Kids/Ados/Adulte",
       "start": "2026-11-28T00:00:00+01:00",
       "end": "2026-11-29T00:00:00+01:00",
@@ -1923,24 +1728,6 @@
       "tags": []
     },
     {
-      "title": "Juliette & Roméo Night",
-      "start": "2026-11-28T00:00:00+01:00",
-      "end": null,
-      "all_day": true,
-      "location": "",
-      "description": "28 November 2026 Juliette & Roméo Night DJ G0MAR After the final performance of Juliette & Roméo , join us in the foyers with DJ G0MAR and keep the celebration of love going in style!",
-      "url": "https://www.theatrenational.be/en/activities/4888-juliette-romeo-night-o-dj-g0mar",
-      "image": "https://www.theatrenational.be/en/image/og/image/7175",
-      "source": "Théâtre National Wallonie-Bruxelles",
-      "price_min": null,
-      "price_max": null,
-      "uid": "10f433bb181118f2",
-      "colour": "#8A7500",
-      "detail_checked": 4,
-      "category": "other",
-      "tags": []
-    },
-    {
       "title": "Minorités dans le monde professionnel",
       "start": "2026-11-28T00:00:00+01:00",
       "end": null,
@@ -1990,24 +1777,6 @@
       "price_max": 480.0,
       "uid": "71b0636873647f52",
       "colour": "#7B49D6",
-      "detail_checked": 4,
-      "category": "other",
-      "tags": []
-    },
-    {
-      "title": "Ayoub Marina Otero & Ibrahim Ibnou Goush 24 – 28.11.2026",
-      "start": "2026-11-28T00:00:00+01:00",
-      "end": null,
-      "all_day": true,
-      "location": "",
-      "description": "Tickets Ayoub Marina Otero & Ibrahim Ibnou Goush 24 – 28.11.2026",
-      "url": "https://lestanneurs.be/spectacle/ayoub/",
-      "image": "https://lestanneurs.be/wp-content/uploads/2025/04/Visuel-saison-H.jpg",
-      "source": "Les Tanneurs",
-      "price_min": 75.0,
-      "price_max": 75.0,
-      "uid": "563b42f3a366794d",
-      "colour": "#E8336D",
       "detail_checked": 4,
       "category": "other",
       "tags": []
@@ -2417,24 +2186,6 @@
       "tags": []
     },
     {
-      "title": "Visites de la Brasserie de l'Ermitage",
-      "start": "2026-11-28T15:00:00+01:00",
-      "end": null,
-      "all_day": false,
-      "location": "",
-      "description": "28 Visites de la Brasserie de l'Ermitage",
-      "url": "https://anderlecht.be/fr/agenda/visites-de-la-brasserie-de-l-ermitage",
-      "image": null,
-      "source": "Anderlecht (commune agenda)",
-      "price_min": null,
-      "price_max": null,
-      "uid": "62e7112385a67e43",
-      "colour": "#8A7500",
-      "detail_checked": 4,
-      "category": "food-drink",
-      "tags": []
-    },
-    {
       "title": "Permanences de la Foudre",
       "start": "2026-11-28T16:00:00+01:00",
       "end": null,
@@ -2451,44 +2202,6 @@
       "detail_checked": 4,
       "category": "other",
       "tags": []
-    },
-    {
-      "title": "Wild Horse Nine",
-      "start": "2026-11-28T16:45:00+01:00",
-      "end": null,
-      "all_day": false,
-      "location": "Flagey, Flagey",
-      "description": "Wild Horse Nine Sat 28 Nov - Mon 28 Dec Studio 5 cinema new release € 7,00–€ 10,50 dates dates Sat 28 Nov 16:45 tickets Thu 3 Dec 21:00 tickets Fri 18 Dec 16:00 tickets Thu 24 Dec 16:15 tickets Mon 28 Dec 14:00 tickets Wed 4 Nov 21:05 Past event Fri 6 Nov 18:50 Past event Sat 7 Nov 19:00 Past event",
-      "url": "https://www.flagey.be/en/agenda/wild-horse-nine-8jg3",
-      "image": null,
-      "source": "Flagey",
-      "price_min": 7.0,
-      "price_max": 10.5,
-      "uid": "39a27a3a6d58f0f9",
-      "colour": "#1B6FE0",
-      "detail_checked": 4,
-      "category": "film-cinema",
-      "tags": []
-    },
-    {
-      "title": "Paper Tiger",
-      "start": "2026-11-28T19:00:00+01:00",
-      "end": null,
-      "all_day": false,
-      "location": "Flagey, Flagey",
-      "description": "Paper Tiger Sat 28 Nov - Tue 29 Dec Studio 5 cinema new release special screening € 7,00–€ 10,50 dates dates Sat 28 Nov 19:00 tickets Thu 3 Dec 18:50 tickets Sat 5 Dec 19:05 tickets Fri 11 Dec 21:15 tickets Thu 17 Dec 18:50 tickets Mon 21 Dec 19:05 tickets Tue 29 Dec 18:30 tickets Fri 20 Nov 19:00 P",
-      "url": "https://www.flagey.be/en/agenda/paper-tiger-syh5",
-      "image": null,
-      "source": "Flagey",
-      "price_min": 7.0,
-      "price_max": 10.5,
-      "uid": "e000f3e736d5affa",
-      "colour": "#1B6FE0",
-      "detail_checked": 4,
-      "category": "film-cinema",
-      "tags": [
-        "evening"
-      ]
     },
     {
       "title": "To exist is to resist",
@@ -2546,46 +2259,6 @@
       "colour": "#7B49D6",
       "detail_checked": 4,
       "category": "music",
-      "tags": [
-        "evening"
-      ]
-    },
-    {
-      "title": "La femme d’Hector",
-      "start": "2026-11-28T21:00:00+01:00",
-      "end": null,
-      "all_day": false,
-      "location": "",
-      "description": "28 La femme d’Hector",
-      "url": "https://anderlecht.be/fr/agenda/la-femme-d-hector",
-      "image": null,
-      "source": "Anderlecht (commune agenda)",
-      "price_min": null,
-      "price_max": null,
-      "uid": "4c41ac5f621bc623",
-      "colour": "#8A7500",
-      "detail_checked": 4,
-      "category": "other",
-      "tags": [
-        "evening"
-      ]
-    },
-    {
-      "title": "Minotaur",
-      "start": "2026-11-28T21:10:00+01:00",
-      "end": null,
-      "all_day": false,
-      "location": "Flagey, Flagey",
-      "description": "Minotaur Sat 28 Nov and Sun 6 Dec Studio 5 cinema new release € 7,00–€ 10,50 dates dates Sat 28 Nov 21:10 tickets Sun 6 Dec 14:00 tickets Wed 11 Nov 21:10 Past event Fri 13 Nov 16:15 Past event Sun 15 Nov 15:45 Past event Fri 20 Nov 16:30 Past event Sat 21 Nov 18:30 Past event Wed 25 Nov 16:30 Past",
-      "url": "https://www.flagey.be/en/agenda/minotaur-trs4",
-      "image": null,
-      "source": "Flagey",
-      "price_min": 7.0,
-      "price_max": 10.5,
-      "uid": "45067f2063c1846e",
-      "colour": "#1B6FE0",
-      "detail_checked": 4,
-      "category": "film-cinema",
       "tags": [
         "evening"
       ]
@@ -2662,6 +2335,24 @@
       "colour": "#00937A",
       "detail_checked": 4,
       "category": "sport-wellbeing",
+      "tags": []
+    },
+    {
+      "title": "29 novembre 2026 #Débats & projections +",
+      "start": "2026-11-29T00:00:00+01:00",
+      "end": null,
+      "all_day": true,
+      "location": "",
+      "description": "29 novembre 2026 #Débats & projections + CINÉ POP’ : Sixième sens (ANNULÉ) ATTENTION : LA SÉANCE DU 29/11 EST ANNULÉE Le Ciné Pop’, c’est ton rendez-vous ciné cosy du dimanche aprem ! Un ciné en mode transat’, plaid, popcorn et chocolat chaud. Un ciné à savourer en (…) # Débats & projections",
+      "url": "https://www.tricoterie.be/fr/agenda/l-agenda-culturel/fr/agenda/l-agenda-culturel/cine-pop-sixieme-sens?id_evenement=7927",
+      "image": null,
+      "source": "La Tricoterie",
+      "price_min": null,
+      "price_max": null,
+      "uid": "14ca08700b890ba1",
+      "colour": "#00937A",
+      "detail_checked": 4,
+      "category": "talks-discussions",
       "tags": []
     },
     {
@@ -3133,18 +2824,18 @@
       "tags": []
     },
     {
-      "title": "dans 21h Manifestation Manifestation féministe contre les violences basées sur le genre ☔ Dimanche 29 novembre 2026 à 12:00 Bruxelles - 1000",
+      "title": "dans 13h Manifestation Manifestation féministe contre les violences basées sur le genre ☔ Dimanche 29 novembre 2026 à 12:00 Bruxelles - 1000",
       "start": "2026-11-29T12:00:00+01:00",
       "end": null,
       "all_day": false,
       "location": "Bruxelles, Kantersteen, Bruxelles",
-      "description": "dans 21h Manifestation Manifestation féministe contre les violences basées sur le genre ☔ Dimanche 29 novembre 2026 à 12:00 Bruxelles - 1000 Organisé par ProtestBase",
+      "description": "dans 13h Manifestation Manifestation féministe contre les violences basées sur le genre ☔ Dimanche 29 novembre 2026 à 12:00 Bruxelles - 1000 Organisé par ProtestBase",
       "url": "https://protestbase.be/event/1af96cbe-c05a-48e7-885a-9ff1eff62265",
       "image": "https://protestbase.be/og.jpg",
       "source": "Protestbase Bruxelles",
       "price_min": null,
       "price_max": null,
-      "uid": "dea1d6c4e098a914",
+      "uid": "a2e4143dda8d33a0",
       "colour": "#E07A00",
       "detail_checked": 4,
       "category": "activism-justice",
@@ -3478,6 +3169,24 @@
       "tags": []
     },
     {
+      "title": "J.O.N.A.S. & Sofia 30 nov 2026 Théatre / Spectacles Les Riches-Claires Bruxelles - Bruxelles J.O.N.A.S. & Sofia questionne la réalité des",
+      "start": "2026-11-30T00:00:00+01:00",
+      "end": null,
+      "all_day": true,
+      "location": "Les Riches-Claires, 24 Rue des Riches-Clairesstraat, 1000 Bruxelles, Bruxelles, Belgique, Bruxelles",
+      "description": "J.O.N.A.S. & Sofia 30 nov 2026 Théatre / Spectacles Les Riches-Claires Bruxelles - Bruxelles J.O.N.A.S. & Sofia questionne la réalité des mineur·es en danger et la difficulté de leur réinsertion à travers un spectacle inspiré de témoignages réels et un débat encadré par des professionnel·les",
+      "url": "https://www.out.be/fr/evenements/219822_j.o.n.a.s.-sofia.html",
+      "image": "https://www.out.be/assets/img/logo-outbe.svg",
+      "source": "Out.be",
+      "price_min": null,
+      "price_max": null,
+      "uid": "319e2fa41ac87bf3",
+      "colour": "#8A7500",
+      "detail_checked": 4,
+      "category": "culture-arts",
+      "tags": []
+    },
+    {
       "title": "Babbel No·o·rd 2026: Open Your Doors, Create Connections!",
       "start": "2026-11-30T08:00:00+01:00",
       "end": "2026-11-30T17:00:00+01:00",
@@ -3531,6 +3240,42 @@
       "price_min": null,
       "price_max": null,
       "uid": "309f2e9b938599e7",
+      "colour": "#8A7500",
+      "detail_checked": 4,
+      "category": "other",
+      "tags": []
+    },
+    {
+      "title": "Découverte Métiers Informatique / Réseau et Système",
+      "start": "2026-11-30T10:00:00+01:00",
+      "end": null,
+      "all_day": false,
+      "location": "",
+      "description": "30 Découverte Métiers Informatique / Réseau et Système",
+      "url": "https://anderlecht.be/fr/agenda/decouverte-metiers-informatique-reseau-et-systeme",
+      "image": null,
+      "source": "Anderlecht (commune agenda)",
+      "price_min": null,
+      "price_max": null,
+      "uid": "84a342ab792225cf",
+      "colour": "#8A7500",
+      "detail_checked": 4,
+      "category": "other",
+      "tags": []
+    },
+    {
+      "title": "Claire Hilgers, \"Effeuillages\"",
+      "start": "2026-11-30T11:00:00+01:00",
+      "end": null,
+      "all_day": false,
+      "location": "",
+      "description": "30 Claire Hilgers, \"Effeuillages\"",
+      "url": "https://anderlecht.be/fr/agenda/claire-hilgers-effeuillages",
+      "image": null,
+      "source": "Anderlecht (commune agenda)",
+      "price_min": null,
+      "price_max": null,
+      "uid": "36eb998774fba8ca",
       "colour": "#8A7500",
       "detail_checked": 4,
       "category": "other",
@@ -3636,40 +3381,85 @@
       ]
     },
     {
-      "title": "Flagey Academy & Lorenzo Gatto 01 déc 2026 Concerts Classique / Contemporain / Baroque / Carillons Flagey Ixelles - Bruxelles Plus d'infor",
-      "start": "2026-12-01T15:30:00+01:00",
+      "title": "Écouter Pause general mar 1 déc '26 AB Grande salle Pierre de Maere La jeune sensation de la pop belge revient avec deux concerts exceptionn",
+      "start": "2026-12-01T19:00:00+01:00",
       "end": null,
       "all_day": false,
-      "location": "Flagey, Place Flagey Flageyplein, 1050 Ixelles, Bruxelles, Belgique, Ixelles",
-      "description": "Flagey Academy & Lorenzo Gatto 01 déc 2026 Concerts Classique / Contemporain / Baroque / Carillons Flagey Ixelles - Bruxelles Plus d'informations bientôt...",
-      "url": "https://www.out.be/fr/evenements/212919_flagey-academy-lorenzo-gatto.html",
-      "image": "https://www.out.be/assets/img/logo-outbe.svg",
-      "source": "Out.be",
-      "price_min": 12.0,
-      "price_max": 15.0,
-      "uid": "80c7ddaf7eda9e18",
-      "colour": "#8A7500",
+      "location": "",
+      "description": "Écouter Pause general mar 1 déc '26 AB Grande salle Pierre de Maere La jeune sensation de la pop belge revient avec deux concerts exceptionnels ! Concert Derniers tickets",
+      "url": "https://www.abconcerts.be/fr/agenda/pierre-de-maere/a10Qw00000CiJRTIA3",
+      "image": "https://abconcerts.be/assets/website/components/images/og-image.1c2180e4.png",
+      "source": "Ancienne Belgique",
+      "price_min": 8.5,
+      "price_max": 45.0,
+      "uid": "b6bbb3eb038e6641",
+      "colour": "#C0392B",
       "detail_checked": 4,
       "category": "music",
-      "tags": []
+      "tags": [
+        "evening"
+      ]
     },
     {
-      "title": "Radwan Ghazi Moumneh & Frederic Oberland present 'Eternal Life No End' 01 déc 2026 Concerts Electronique Ancienne Belgique (AB) Bruxelles -",
-      "start": "2026-12-01T00:00:00+01:00",
+      "title": "general mar 1 déc '26 Super Fourchette Unsafe Space Garden + Bubba @Super Fourchette + Bubba Punkalicious ear candy Concert Vendu ailleurs",
+      "start": "2026-12-01T19:30:00+01:00",
       "end": null,
-      "all_day": true,
-      "location": "Ancienne Belgique, 110 Boulevard Anspachlaan, 1000 Bruxelles, Bruxelles, Belgique, 1000 Bruxelles, Bruxelles, Belgique, Bruxelles",
-      "description": "Radwan Ghazi Moumneh & Frederic Oberland present 'Eternal Life No End' 01 déc 2026 Concerts Electronique Ancienne Belgique (AB) Bruxelles - Bruxelles Sur « Eternal Life No End » (2026, Constellation Records), Radwan Ghazi Moumneh (Jerusalem In My Heart) et Frédéric D. Oberland (Oiseaux-Tempête) mê",
-      "url": "https://www.out.be/fr/evenements/221804_radwan-ghazi-moumneh-frederic-oberland-present-eternal-life-no-end-.html",
-      "image": "https://www.out.be/assets/img/logo-outbe.svg",
-      "source": "Out.be",
-      "price_min": null,
-      "price_max": null,
-      "uid": "6aeb766d0f34b535",
-      "colour": "#8A7500",
+      "all_day": false,
+      "location": "",
+      "description": "general mar 1 déc '26 Super Fourchette Unsafe Space Garden + Bubba @Super Fourchette + Bubba Punkalicious ear candy Concert Vendu ailleurs",
+      "url": "https://www.abconcerts.be/fr/agenda/unsafe-space-garden-bubba-super-fourchette/a10Qw00000MBTZtIAP",
+      "image": "https://abconcerts.be/assets/website/components/images/og-image.1c2180e4.png",
+      "source": "Ancienne Belgique",
+      "price_min": 10.0,
+      "price_max": 10.0,
+      "uid": "8ba85e8d11980d7f",
+      "colour": "#C0392B",
       "detail_checked": 4,
       "category": "music",
-      "tags": []
+      "tags": [
+        "evening"
+      ]
+    },
+    {
+      "title": "general mar 1 déc '26 GC Het Huys Gelukkig Zijn Sessie @ GC Het Huys Apprenez le néerlandais en chantant à Bruxelles! Concert De Gelukkig Zi",
+      "start": "2026-12-01T19:30:00+01:00",
+      "end": null,
+      "all_day": false,
+      "location": "",
+      "description": "general mar 1 déc '26 GC Het Huys Gelukkig Zijn Sessie @ GC Het Huys Apprenez le néerlandais en chantant à Bruxelles! Concert De Gelukkig Zijn Sessies Gratuit - inscription",
+      "url": "https://www.abconcerts.be/fr/agenda/gelukkig-zijn-sessie-gc-het-huys/a10Qw00000PxUTVIA3",
+      "image": "https://abconcerts.be/assets/website/components/images/og-image.1c2180e4.png",
+      "source": "Ancienne Belgique",
+      "price_min": null,
+      "price_max": null,
+      "uid": "0b13d8eae9ffa327",
+      "colour": "#C0392B",
+      "detail_checked": 4,
+      "category": "music",
+      "tags": [
+        "evening",
+        "free"
+      ]
+    },
+    {
+      "title": "brdcst mar 1 déc '26 AB Salon Radwan Ghazi Moumneh & Frederic Oberland present 'Eternal Life No End' Un rituel sonore envoûtant, à la croisé",
+      "start": "2026-12-01T19:30:00+01:00",
+      "end": null,
+      "all_day": false,
+      "location": "",
+      "description": "brdcst mar 1 déc '26 AB Salon Radwan Ghazi Moumneh & Frederic Oberland present 'Eternal Life No End' Un rituel sonore envoûtant, à la croisée du folk et de la musique expérimentale Concert Acheter",
+      "url": "https://www.abconcerts.be/fr/agenda/radwan-ghazi-moumneh-frederic-oberland-present-eternal-life-no-end/a10Qw00000K4CdNIAV",
+      "image": "https://abconcerts.be/assets/website/components/images/og-image.1c2180e4.png",
+      "source": "Ancienne Belgique",
+      "price_min": 2.0,
+      "price_max": 27.0,
+      "uid": "527a750e4ad3827b",
+      "colour": "#C0392B",
+      "detail_checked": 4,
+      "category": "music",
+      "tags": [
+        "evening"
+      ]
     },
     {
       "title": "1er déc",
@@ -3950,6 +3740,46 @@
       ]
     },
     {
+      "title": "general mer 2 déc '26 AB Club Vernis Rouge + Nicolas Beckers From Blondie to Barbara et l’inverse Concert Acheter",
+      "start": "2026-12-02T19:00:00+01:00",
+      "end": null,
+      "all_day": false,
+      "location": "",
+      "description": "general mer 2 déc '26 AB Club Vernis Rouge + Nicolas Beckers From Blondie to Barbara et l’inverse Concert Acheter",
+      "url": "https://www.abconcerts.be/fr/agenda/vernis-rouge/a10Qw00000HyCUMIA3",
+      "image": "https://abconcerts.be/assets/website/components/images/og-image.1c2180e4.png",
+      "source": "Ancienne Belgique",
+      "price_min": 7.6,
+      "price_max": 38.0,
+      "uid": "067b957494a7a477",
+      "colour": "#C0392B",
+      "detail_checked": 4,
+      "category": "music",
+      "tags": [
+        "evening"
+      ]
+    },
+    {
+      "title": "Écouter Pause general mer 2 déc '26 AB Grande salle Pierre de Maere La jeune sensation de la pop belge revient avec deux concerts exceptionn",
+      "start": "2026-12-02T19:00:00+01:00",
+      "end": null,
+      "all_day": false,
+      "location": "",
+      "description": "Écouter Pause general mer 2 déc '26 AB Grande salle Pierre de Maere La jeune sensation de la pop belge revient avec deux concerts exceptionnels ! Concert Derniers tickets",
+      "url": "https://www.abconcerts.be/fr/agenda/pierre-de-maere/a10Qw00000CiJRUIA3",
+      "image": "https://abconcerts.be/assets/website/components/images/og-image.1c2180e4.png",
+      "source": "Ancienne Belgique",
+      "price_min": 8.5,
+      "price_max": 45.0,
+      "uid": "79106568b84c9a2c",
+      "colour": "#C0392B",
+      "detail_checked": 4,
+      "category": "music",
+      "tags": [
+        "evening"
+      ]
+    },
+    {
       "title": "Maison Gertrude Art center in a care home Guided tours",
       "start": "2026-12-02T00:00:00+01:00",
       "end": null,
@@ -3965,6 +3795,24 @@
       "colour": "#8A7500",
       "detail_checked": 4,
       "category": "culture-arts",
+      "tags": []
+    },
+    {
+      "title": "Finissage & présentation: Jean Dujardin 02 déc 2026 Expos GC de Maalbeek Etterbeek - Bruxelles De Bruxelles au Mozambique à vélo. Un voyag",
+      "start": "2026-12-02T00:00:00+01:00",
+      "end": null,
+      "all_day": true,
+      "location": "GC de Maalbeek, 97 Rue du Cornet, 97 Hoornstraat, 1040 Etterbeek, Bruxelles, Belgique, Etterbeek",
+      "description": "Finissage & présentation: Jean Dujardin 02 déc 2026 Expos GC de Maalbeek Etterbeek - Bruxelles De Bruxelles au Mozambique à vélo. Un voyage simple où les émotions prennent toute leur place. La solitude, l’âpreté, la chaleur et le temps prennent un autre sens au fil du chemin. Les distances perd",
+      "url": "https://www.out.be/fr/evenements/219124_finissage-presentation-jean-dujardin.html",
+      "image": "https://www.out.be/assets/img/logo-outbe.svg",
+      "source": "Out.be",
+      "price_min": null,
+      "price_max": null,
+      "uid": "d307b6e4b8cdd08e",
+      "colour": "#8A7500",
+      "detail_checked": 4,
+      "category": "other",
       "tags": []
     },
     {
@@ -4181,6 +4029,46 @@
       "tags": []
     },
     {
+      "title": "lab jeu 3 déc '26 FRONTALstudio Group Atelier w/Paulo Rietjens (ASTROFISIKS) Feedback de Paulo sur la démonstration en petit groupe Atelier",
+      "start": "2026-12-03T16:00:00+01:00",
+      "end": null,
+      "all_day": false,
+      "location": "",
+      "description": "lab jeu 3 déc '26 FRONTALstudio Group Atelier w/Paulo Rietjens (ASTROFISIKS) Feedback de Paulo sur la démonstration en petit groupe Atelier Gratuit - inscription",
+      "url": "https://www.abconcerts.be/fr/agenda/group-atelier-wpaulo-rietjens-astrofisiks/a10Qw00000ONIuUIAX",
+      "image": "https://abconcerts.be/assets/website/components/images/og-image.1c2180e4.png",
+      "source": "Ancienne Belgique",
+      "price_min": null,
+      "price_max": null,
+      "uid": "a9d67c973a6f94a4",
+      "colour": "#C0392B",
+      "detail_checked": 4,
+      "category": "workshops-creative",
+      "tags": [
+        "free"
+      ]
+    },
+    {
+      "title": "general jeu 3 déc '26 AB Grande salle Elmiene + Jahson Paynter Sounds For Someone Tour Concert Derniers tickets",
+      "start": "2026-12-03T19:00:00+01:00",
+      "end": null,
+      "all_day": false,
+      "location": "",
+      "description": "general jeu 3 déc '26 AB Grande salle Elmiene + Jahson Paynter Sounds For Someone Tour Concert Derniers tickets",
+      "url": "https://www.abconcerts.be/fr/agenda/elmiene/a10Qw00000FKcbZIAT",
+      "image": "https://abconcerts.be/assets/website/components/images/og-image.1c2180e4.png",
+      "source": "Ancienne Belgique",
+      "price_min": 6.5,
+      "price_max": 33.5,
+      "uid": "ac1a648d134a7201",
+      "colour": "#C0392B",
+      "detail_checked": 4,
+      "category": "music",
+      "tags": [
+        "evening"
+      ]
+    },
+    {
       "title": "My Ode to Journalism.",
       "start": "2026-12-03T00:00:00+01:00",
       "end": null,
@@ -4344,6 +4232,26 @@
       "tags_llm_done": true
     },
     {
+      "title": "Paper Tiger",
+      "start": "2026-12-03T18:50:00+01:00",
+      "end": null,
+      "all_day": false,
+      "location": "Flagey, Flagey",
+      "description": "Paper Tiger Thu 3 Dec - Tue 29 Dec Studio 5 cinema new release special screening € 7,00–€ 10,50 dates dates Thu 3 Dec 18:50 tickets Sat 5 Dec 19:05 tickets Fri 11 Dec 21:15 tickets Thu 17 Dec 18:50 tickets Mon 21 Dec 19:05 tickets Tue 29 Dec 18:30 tickets Fri 20 Nov 19:00 Past event Premiere present",
+      "url": "https://www.flagey.be/en/agenda/paper-tiger-syh5",
+      "image": null,
+      "source": "Flagey",
+      "price_min": 7.0,
+      "price_max": 10.5,
+      "uid": "e9da7d027c4ec6c4",
+      "colour": "#1B6FE0",
+      "detail_checked": 4,
+      "category": "film-cinema",
+      "tags": [
+        "evening"
+      ]
+    },
+    {
       "title": "Tai chi avondcursus 2",
       "start": "2026-12-03T19:30:00+01:00",
       "end": null,
@@ -4379,6 +4287,26 @@
       "colour": "#7B49D6",
       "detail_checked": 4,
       "category": "sport-wellbeing",
+      "tags": [
+        "evening"
+      ]
+    },
+    {
+      "title": "Wild Horse Nine",
+      "start": "2026-12-03T21:00:00+01:00",
+      "end": null,
+      "all_day": false,
+      "location": "Flagey, Flagey",
+      "description": "Wild Horse Nine Thu 3 Dec - Mon 28 Dec Studio 5 cinema new release € 7,00–€ 10,50 dates dates Thu 3 Dec 21:00 tickets Fri 18 Dec 16:00 tickets Thu 24 Dec 16:15 tickets Mon 28 Dec 14:00 tickets Wed 4 Nov 21:05 Past event Fri 6 Nov 18:50 Past event Sat 7 Nov 19:00 Past event Fri 13 Nov 21:25 Past even",
+      "url": "https://www.flagey.be/en/agenda/wild-horse-nine-8jg3",
+      "image": null,
+      "source": "Flagey",
+      "price_min": 7.0,
+      "price_max": 10.5,
+      "uid": "82f1a63f44f91c96",
+      "colour": "#1B6FE0",
+      "detail_checked": 4,
+      "category": "film-cinema",
       "tags": [
         "evening"
       ]
@@ -4653,39 +4581,39 @@
       ]
     },
     {
-      "title": "Félicette 05 déc 2026 Concerts Pop / Rock / Pop-Rock Ancienne Belgique (AB) Bruxelles - Bruxelles Félicette est un projet de Sam (Brorlab,",
+      "title": "At Her Majesty’s Court 05 déc 2026 Concerts Classique / Contemporain / Baroque / Carillons Flagey Ixelles - Bruxelles Plus d'informations",
       "start": "2026-12-05T00:00:00+01:00",
       "end": null,
       "all_day": true,
-      "location": "Ancienne Belgique, 110 Boulevard Anspachlaan, 1000 Bruxelles, Bruxelles, Belgique, 1000 Bruxelles, Bruxelles, Belgique, Bruxelles",
-      "description": "Félicette 05 déc 2026 Concerts Pop / Rock / Pop-Rock Ancienne Belgique (AB) Bruxelles - Bruxelles Félicette est un projet de Sam (Brorlab, bontridders, Croptopcore).Conçu à l’origine comme un moyen d’expérimenter le turntablism et le son, le projet a progressivement évolué vers des morceaux plus t",
-      "url": "https://www.out.be/fr/evenements/221805_felicette.html",
+      "location": "Flagey, Place Flagey Flageyplein, 1050 Ixelles, Bruxelles, Belgique, Ixelles",
+      "description": "At Her Majesty’s Court 05 déc 2026 Concerts Classique / Contemporain / Baroque / Carillons Flagey Ixelles - Bruxelles Plus d'informations bientôt...",
+      "url": "https://www.out.be/fr/evenements/212929_at-her-majesty-s-court.html",
       "image": "https://www.out.be/assets/img/logo-outbe.svg",
       "source": "Out.be",
       "price_min": null,
       "price_max": null,
-      "uid": "d65174b4523c0ce4",
+      "uid": "c7a81ba94d653370",
       "colour": "#8A7500",
       "detail_checked": 4,
       "category": "music",
       "tags": []
     },
     {
-      "title": "Equinox Choir 05 déc 2026 Concerts Classique / Contemporain / Baroque / Carillons Flagey Ixelles - Bruxelles Plus d'informations bientôt..",
-      "start": "2026-12-05T15:30:00+01:00",
+      "title": "Assis sur ma chaise 05 déc 2026 Théatre / Spectacles Performances Le Senghor Etterbeek - Bruxelles Blaise est un enfant tout à fait banale",
+      "start": "2026-12-05T07:00:00+01:00",
       "end": null,
       "all_day": false,
-      "location": "Flagey, Place Flagey Flageyplein, 1050 Ixelles, Bruxelles, Belgique, Ixelles",
-      "description": "Equinox Choir 05 déc 2026 Concerts Classique / Contemporain / Baroque / Carillons Flagey Ixelles - Bruxelles Plus d'informations bientôt...",
-      "url": "https://www.out.be/fr/evenements/212931_equinox-choir.html",
+      "location": "Le Senghor, Chaussée de Wavre 366, 1040 Etterbeek, Bruxelles, Belgique, Etterbeek",
+      "description": "Assis sur ma chaise 05 déc 2026 Théatre / Spectacles Performances Le Senghor Etterbeek - Bruxelles Blaise est un enfant tout à fait banalement extraordinaire. Comme chaque matin d’école, son réveil sonne à 7h00, inévitablement. Sur le chemin de l’école, tout son corps le supplie de faire marche ar",
+      "url": "https://www.out.be/fr/evenements/223287_assis-sur-ma-chaise.html",
       "image": "https://www.out.be/assets/img/logo-outbe.svg",
       "source": "Out.be",
-      "price_min": 12.0,
-      "price_max": 15.0,
-      "uid": "4260ccd928c53185",
+      "price_min": 1.25,
+      "price_max": 5.0,
+      "uid": "f00cf4badcecc2c5",
       "colour": "#8A7500",
       "detail_checked": 4,
-      "category": "music",
+      "category": "culture-arts",
       "tags": []
     },
     {
@@ -6416,7 +6344,7 @@
       "all_day": false,
       "location": "Brasserie Quartier Leopold, Place du Luxembourg 9, Bruxelles, Bruxelles",
       "description": "✨ **Meet new people in Brussels every Friday evening!** Looking to expand your social circle, meet international people and enjoy relaxed conversations in the heart of Brussels? Join **EuroMeet every Friday anytime from 18:30 until at least 22:30** at the **Quartier Leopold brasserie**, located on Place du Luxembourg, directly opposite the European Parliament. Our meetup offers a friendly, relaxed and international atmosphere where it is easy to talk and get to know people—without loud music or a chaotic party environment. . 🍻 Drinks, food and dinner available 🌍 Internationals, expats, newcome",
-      "url": "https://www.meetup.com/brussels-meetup/events/nphtztyjcqbxb/",
+      "url": "https://www.meetup.com/brussels-meetup/events/317601605/",
       "image": "https://secure.meetupstatic.com/photos/event/1/7/b/3/600_533826067.jpeg",
       "source": "Brussels Language Meetup",
       "price_min": 150.0,
