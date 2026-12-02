@@ -149,6 +149,18 @@
   .cattab[aria-pressed="true"]{background:var(--accent); color:#fff; border-color:var(--accent)}
   .cattab[aria-pressed="true"] .ct{color:#E1DDFB}
 
+  /* useful places panel (shown when a single category tab is active) ---*/
+  .placesbox{background:var(--card); border:1px solid var(--rule); border-radius:var(--radius);
+    padding:.9rem 1rem; margin-bottom:1.1rem}
+  .placesbox-head{font-size:.78rem; font-weight:800; color:var(--ink-soft); text-transform:uppercase;
+    letter-spacing:.04em; margin-bottom:.6rem}
+  .placeslist{display:flex; flex-wrap:wrap; gap:.5rem}
+  .placechip{display:flex; align-items:center; gap:.4rem; background:var(--bg); border:1px solid var(--rule);
+    border-radius:99px; padding:.35rem .8rem; font-size:.82rem; font-weight:600; color:inherit;
+    text-decoration:none; min-height:36px}
+  .placechip:hover{border-color:var(--accent); color:var(--accent-text)}
+  .placechip .swatch{width:.55rem; height:.55rem; border-radius:99px; flex:none}
+
   /* main + right rail layout --------------------------------------------*/
   .maingrid{display:flex; gap:2.2rem; flex-wrap:wrap; align-items:flex-start}
   .maincol{flex:2 1 420px; min-width:0}
@@ -454,6 +466,7 @@
   </header>
 
   <div class="cattabs" id="cats"></div>
+  <div class="placesbox" id="places" hidden></div>
 
   <div class="maingrid">
     <div class="maincol">
@@ -800,6 +813,39 @@ function renderCats(){
     };
     box.appendChild(b);
   });
+
+  renderPlaces();
+}
+
+// Shown only once a single category tab is isolated (not "All", not several
+// tags at once) - lists the distinct sources already feeding that category
+// as link-out chips, so a tab like "Sport & Wellbeing" or "Talks &
+// Discussions" doubles as a directory of real places/orgs to go check out,
+// not just a filtered event list. Reuses state.data.sources (already
+// verified, scraped URLs) rather than a separately curated places file, so
+// there's nothing new to keep in sync.
+function renderPlaces(){
+  const box = document.getElementById("places");
+  const allIds = (state.data.categories||[]).map(c=>c.id);
+  const visibleIds = allIds.filter(id => !state.hiddenCat.has(id));
+  const catId = (state.hiddenCat.size > 0 && visibleIds.length === 1) ? visibleIds[0] : null;
+  if(!catId){ box.hidden = true; box.innerHTML = ""; return; }
+
+  const names = new Set();
+  state.data.events.forEach(e => { if(e.category === catId) names.add(e.source); });
+  const places = [...names]
+    .map(n => (state.data.sources||[]).find(s => s.name === n))
+    .filter(s => s && s.url)
+    .sort((a,b) => a.name.localeCompare(b.name));
+  if(!places.length){ box.hidden = true; box.innerHTML = ""; return; }
+
+  const cat = state.catById[catId];
+  box.hidden = false;
+  box.innerHTML = `<div class="placesbox-head">${cat ? `${esc(cat.emoji)} Useful places for ${esc(cat.label)}` : "Useful places"}</div>
+    <div class="placeslist">${places.map(p => `
+      <a class="placechip" href="${esc(p.url)}" target="_blank" rel="noopener">
+        <span class="swatch" style="background:${p.colour}"></span>${esc(p.name)}
+      </a>`).join("")}</div>`;
 }
 
 // ------------------------------------------------------------------ tags
