@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-10T07:08:15.459307+01:00",
+  "generated": "2026-12-10T21:33:47.811077+01:00",
   "timezone": "Europe/Brussels",
   "sources": [
     {
       "name": "La Vieille Chéchette",
       "url": "https://chechette.be/lagenda/",
       "colour": "#E8336D",
-      "count": 11,
+      "count": 10,
       "method": "jsonld",
       "stale": false,
       "last_ok": "2026-12-10"
@@ -42,7 +42,7 @@
       "name": "Le Jacques Franck",
       "url": "https://www.lejacquesfranck.be/agenda",
       "colour": "#7B49D6",
-      "count": 4,
+      "count": 5,
       "method": "recipe",
       "stale": false,
       "last_ok": "2026-12-10"
@@ -114,7 +114,7 @@
       "name": "Maison Poème",
       "url": "https://maisonpoeme.be/",
       "colour": "#7B49D6",
-      "count": 25,
+      "count": 27,
       "method": "jsonld",
       "stale": false,
       "last_ok": "2026-12-10"
@@ -159,16 +159,16 @@
       "name": "Flagey",
       "url": "https://www.flagey.be/agenda",
       "colour": "#1B6FE0",
-      "count": 12,
-      "method": "none",
-      "stale": true,
-      "last_ok": "2026-12-09"
+      "count": 11,
+      "method": "recipe",
+      "stale": false,
+      "last_ok": "2026-12-10"
     },
     {
       "name": "BOZAR",
       "url": "https://www.bozar.be/en/calendar",
       "colour": "#00937A",
-      "count": 8,
+      "count": 7,
       "method": "recipe",
       "stale": false,
       "last_ok": "2026-12-10"
@@ -186,7 +186,7 @@
       "name": "Kaaitheater",
       "url": "https://kaaitheater.be/nl/agenda",
       "colour": "#7B49D6",
-      "count": 14,
+      "count": 8,
       "method": "recipe",
       "stale": false,
       "last_ok": "2026-12-10"
@@ -384,7 +384,7 @@
       "name": "Halles de Schaerbeek",
       "url": "https://www.halles.be/en/",
       "colour": "#00937A",
-      "count": 8,
+      "count": 9,
       "method": "recipe",
       "stale": false,
       "last_ok": "2026-12-10"
@@ -412,18 +412,18 @@
       "url": "https://www.brocantes1060.be/",
       "colour": "#C0392B",
       "count": 1,
-      "method": "recipe",
-      "stale": false,
+      "method": "none",
+      "stale": true,
       "last_ok": "2026-12-10"
     },
     {
       "name": "Lire et Écrire",
       "url": "https://lire-et-ecrire.be/",
       "colour": "#0F8CA8",
-      "count": 0,
-      "method": "none",
-      "stale": true,
-      "last_ok": "2026-10-19"
+      "count": 2,
+      "method": "recipe",
+      "stale": false,
+      "last_ok": "2026-12-10"
     },
     {
       "name": "Anderlecht (commune agenda)",
@@ -501,7 +501,7 @@
       "name": "Out.be",
       "url": "https://www.out.be/fr/",
       "colour": "#8A7500",
-      "count": 7,
+      "count": 6,
       "method": "recipe",
       "stale": false,
       "last_ok": "2026-12-10"
@@ -574,7 +574,7 @@
       "url": "https://klimaatcoalitie-coalitionclimat.be/events/?ical=1",
       "colour": "#8A7500",
       "count": 0,
-      "method": "ics",
+      "method": "none",
       "stale": true,
       "last_ok": "2026-11-27"
     },
@@ -582,7 +582,7 @@
       "name": "Hackerspace Brussels (HSBXL)",
       "url": "https://hsbxl.be/events/index.ics",
       "colour": "#E8336D",
-      "count": 49,
+      "count": 50,
       "method": "ics",
       "stale": false,
       "last_ok": "2026-12-10"
@@ -837,8 +837,8 @@
     {
       "source": "La Vieille Chéchette",
       "method": "jsonld",
-      "found": 17,
-      "kept": 11,
+      "found": 16,
+      "kept": 10,
       "carried": 0,
       "stale": false,
       "error_class": "",
@@ -877,8 +877,8 @@
     {
       "source": "Le Jacques Franck",
       "method": "recipe",
-      "found": 4,
-      "kept": 4,
+      "found": 5,
+      "kept": 5,
       "carried": 0,
       "stale": false,
       "error_class": "",
@@ -922,7 +922,7 @@
       "carried": 0,
       "stale": true,
       "error_class": "billing",
-      "note": "llm: 401 Unauthorized: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChsY3gPkhKAi2X437yaaR\"}"
+      "note": "llm: 401 Unauthorized: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chtg3HypRAep3dhCoLFLF\"}"
     },
     {
       "source": "U-Square",
@@ -957,8 +957,8 @@
     {
       "source": "Maison Poème",
       "method": "jsonld",
-      "found": 27,
-      "kept": 25,
+      "found": 33,
+      "kept": 27,
       "carried": 0,
       "stale": false,
       "error_class": "",
@@ -1006,19 +1006,19 @@
     },
     {
       "source": "Flagey",
-      "method": "none",
-      "found": 0,
-      "kept": 0,
-      "carried": 12,
-      "stale": true,
-      "error_class": "billing",
-      "note": "llm: skipped (billing failure earlier this run)"
+      "method": "recipe",
+      "found": 11,
+      "kept": 11,
+      "carried": 0,
+      "stale": false,
+      "error_class": "",
+      "note": ""
     },
     {
       "source": "BOZAR",
       "method": "recipe",
-      "found": 8,
-      "kept": 8,
+      "found": 15,
+      "kept": 7,
       "carried": 0,
       "stale": false,
       "error_class": "",
@@ -1038,7 +1038,7 @@
       "source": "Kaaitheater",
       "method": "recipe",
       "found": 21,
-      "kept": 14,
+      "kept": 8,
       "carried": 0,
       "stale": false,
       "error_class": "",
@@ -1147,7 +1147,7 @@
     {
       "source": "Théâtre National Wallonie-Bruxelles",
       "method": "recipe",
-      "found": 25,
+      "found": 24,
       "kept": 18,
       "carried": 0,
       "stale": false,
@@ -1257,8 +1257,8 @@
     {
       "source": "Halles de Schaerbeek",
       "method": "recipe",
-      "found": 8,
-      "kept": 8,
+      "found": 9,
+      "kept": 9,
       "carried": 0,
       "stale": false,
       "error_class": "",
@@ -1286,23 +1286,23 @@
     },
     {
       "source": "Brocantes 1060 (Saint-Gilles)",
+      "method": "none",
+      "found": 0,
+      "kept": 0,
+      "carried": 1,
+      "stale": true,
+      "error_class": "billing",
+      "note": "llm: skipped (billing failure earlier this run)"
+    },
+    {
+      "source": "Lire et Écrire",
       "method": "recipe",
-      "found": 10,
-      "kept": 1,
+      "found": 3,
+      "kept": 2,
       "carried": 0,
       "stale": false,
       "error_class": "",
       "note": ""
-    },
-    {
-      "source": "Lire et Écrire",
-      "method": "none",
-      "found": 0,
-      "kept": 0,
-      "carried": 0,
-      "stale": true,
-      "error_class": "billing",
-      "note": "llm: skipped (billing failure earlier this run)"
     },
     {
       "source": "Anderlecht (commune agenda)",
@@ -1387,8 +1387,8 @@
     {
       "source": "Out.be",
       "method": "recipe",
-      "found": 9,
-      "kept": 7,
+      "found": 8,
+      "kept": 6,
       "carried": 0,
       "stale": false,
       "error_class": "",
@@ -1466,19 +1466,19 @@
     },
     {
       "source": "Klimaatcoalitie (Climate Coalition Belgium)",
-      "method": "ics",
-      "found": 2,
+      "method": "none",
+      "found": 0,
       "kept": 0,
       "carried": 0,
       "stale": true,
-      "error_class": "",
-      "note": ""
+      "error_class": "parse",
+      "note": "ics: nothing found"
     },
     {
       "source": "Hackerspace Brussels (HSBXL)",
       "method": "ics",
       "found": 87,
-      "kept": 49,
+      "kept": 50,
       "carried": 0,
       "stale": false,
       "error_class": "",
@@ -1602,165 +1602,6 @@
       "tags_llm_done": true
     },
     {
-      "title": "Ciné Kadé - Stekels, Kriebels en Griezels! (3+)",
-      "start": "2026-12-09T15:00:00+01:00",
-      "end": null,
-      "all_day": false,
-      "location": "",
-      "description": "Ciné Kadé - Stekels, Kriebels en Griezels! (3+) mer 09/12 - 15:00 Cinéma",
-      "url": "http://forest.brussels/fr/agenda/cinema/2026/cine-kade-stekels-kriebels-en-griezels-3",
-      "image": null,
-      "source": "Forest (commune agenda)",
-      "price_min": null,
-      "price_max": null,
-      "uid": "de47abbd7e353ce9",
-      "colour": "#7B49D6",
-      "detail_checked": 4,
-      "category": "film-cinema",
-      "tags": []
-    },
-    {
-      "title": "wo 09.12.26 18:00 Tatiana7elementart Artificial Intelligence7",
-      "start": "2026-12-09T18:00:00+01:00",
-      "end": null,
-      "all_day": false,
-      "location": "Kaaistudios, O.L.V. Van Vaakstraat 81, Brussel",
-      "description": "wo 09.12.26 18:00 Tatiana7elementart Artificial Intelligence7 workshop Kaaistudios Tickets",
-      "url": "https://kaaitheater.be/nl/agenda/26-27/artificial-intelligence7",
-      "image": null,
-      "source": "Kaaitheater",
-      "price_min": 6.0,
-      "price_max": 14.0,
-      "uid": "b347f1aaf5bab17d",
-      "colour": "#7B49D6",
-      "detail_checked": 4,
-      "category": "workshops-creative",
-      "tags": [
-        "evening"
-      ]
-    },
-    {
-      "title": "wo 09.12.26 18:00 SHADE Cut, Paste, Glue: Constructing Identity Through Analog Collage",
-      "start": "2026-12-09T18:00:00+01:00",
-      "end": null,
-      "all_day": false,
-      "location": "Kaaistudios, O.L.V. Van Vaakstraat 81, Brussel",
-      "description": "wo 09.12.26 18:00 SHADE Cut, Paste, Glue: Constructing Identity Through Analog Collage workshop Kaaistudios Tickets",
-      "url": "https://kaaitheater.be/nl/agenda/26-27/cut-paste-glue-constructing-identity-through-analog-collage",
-      "image": null,
-      "source": "Kaaitheater",
-      "price_min": 6.0,
-      "price_max": 14.0,
-      "uid": "a4c1f7e65493cb22",
-      "colour": "#7B49D6",
-      "detail_checked": 4,
-      "category": "workshops-creative",
-      "tags": [
-        "evening"
-      ]
-    },
-    {
-      "title": "wo 09.12.26 19:00 Hamada Elkept Sleep",
-      "start": "2026-12-09T19:00:00+01:00",
-      "end": null,
-      "all_day": false,
-      "location": "Kaaistudios, O.L.V. Van Vaakstraat 81, Brussel",
-      "description": "wo 09.12.26 19:00 Hamada Elkept Sleep expo Kaaistudios Tickets",
-      "url": "https://kaaitheater.be/nl/agenda/26-27/sleep",
-      "image": null,
-      "source": "Kaaitheater",
-      "price_min": null,
-      "price_max": null,
-      "uid": "f5f485970143477f",
-      "colour": "#7B49D6",
-      "detail_checked": 4,
-      "category": "other",
-      "tags": [
-        "evening"
-      ]
-    },
-    {
-      "title": "wo 09.12.26 20:00 Bilal El Had Ch'ttahh",
-      "start": "2026-12-09T20:00:00+01:00",
-      "end": null,
-      "all_day": false,
-      "location": "De Kriekelaar, Gallaitstraat 76-78, Schaarbeek",
-      "description": "wo 09.12.26 20:00 Bilal El Had Ch'ttahh dans De Kriekelaar Tickets",
-      "url": "https://kaaitheater.be/nl/agenda/26-27/chttahh",
-      "image": null,
-      "source": "Kaaitheater",
-      "price_min": 12.0,
-      "price_max": 20.0,
-      "uid": "d68b2d29354d32ee",
-      "colour": "#7B49D6",
-      "detail_checked": 4,
-      "category": "other",
-      "tags": [
-        "evening"
-      ]
-    },
-    {
-      "title": "Fjord",
-      "start": "2026-12-09T20:30:00+01:00",
-      "end": null,
-      "all_day": false,
-      "location": "Flagey, Flagey",
-      "description": "Fjord Wed 9 Dec - Fri 1 Jan Studio 5 cinema new release € 7,00–€ 10,50 dates dates Wed 9 Dec 20:30 tickets Sat 12 Dec 18:25 tickets Sun 13 Dec 20:40 tickets Fri 18 Dec 18:15 tickets Sat 19 Dec 14:00 tickets Mon 21 Dec 14:00 tickets Wed 23 Dec 16:30 tickets Sat 26 Dec 21:15 tickets Fri 1 Jan 15:00 ti",
-      "url": "https://www.flagey.be/en/agenda/fjord-5qr9",
-      "image": null,
-      "source": "Flagey",
-      "price_min": 7.0,
-      "price_max": 10.5,
-      "uid": "3dc28ca8e2ef5696",
-      "colour": "#1B6FE0",
-      "detail_checked": 4,
-      "category": "film-cinema",
-      "tags": [
-        "evening"
-      ],
-      "stale": true
-    },
-    {
-      "title": "wo 09.12.26 20:30 Chris-Armel Iradukunda Trying Things Out (part 1)",
-      "start": "2026-12-09T20:30:00+01:00",
-      "end": null,
-      "all_day": false,
-      "location": "Kaaistudios, O.L.V. Van Vaakstraat 81, Brussel",
-      "description": "wo 09.12.26 20:30 Chris-Armel Iradukunda Trying Things Out (part 1) performance Kaaistudios Tickets",
-      "url": "https://kaaitheater.be/nl/agenda/26-27/trying-things-out-part-1",
-      "image": null,
-      "source": "Kaaitheater",
-      "price_min": 6.0,
-      "price_max": 14.0,
-      "uid": "76b28fdf043b1459",
-      "colour": "#7B49D6",
-      "detail_checked": 4,
-      "category": "other",
-      "tags": [
-        "evening"
-      ]
-    },
-    {
-      "title": "wo 09.12.26 20:30 Dorothée Munyaneza Cie Kadidi Version(s)",
-      "start": "2026-12-09T20:30:00+01:00",
-      "end": null,
-      "all_day": false,
-      "location": "KVS BOX, Arduinkaai 7, Bruxelles",
-      "description": "wo 09.12.26 20:30 Dorothée Munyaneza Cie Kadidi Version(s) dans KVS BOX",
-      "url": "https://kaaitheater.be/nl/agenda/26-27/versions",
-      "image": null,
-      "source": "Kaaitheater",
-      "price_min": 14.0,
-      "price_max": 26.0,
-      "uid": "1591e9c9ff30a45a",
-      "colour": "#7B49D6",
-      "detail_checked": 4,
-      "category": "other",
-      "tags": [
-        "evening"
-      ]
-    },
-    {
       "title": "18:30 Jam chantée & instrumentale",
       "start": "2026-12-10T00:00:00+01:00",
       "end": "2026-12-10T00:00:00+01:00",
@@ -1804,7 +1645,7 @@
       "end": null,
       "all_day": true,
       "location": "",
-      "description": "KARAOKÉ avec les KARAOFÉES Spécial ainé·es ! jeudi 10 déc. Réserver",
+      "description": "KARAOKÉ avec les KARAOFÉES Spécial ainé·es ! jeudi 10 déc.",
       "url": "https://lejacquesfranck.be/event/karaoke-avec-les-karaofees/2026-12-10/",
       "image": "https://lejacquesfranck.be/resources/assets/img/logo-og.png",
       "source": "Le Jacques Franck",
@@ -1833,26 +1674,6 @@
       "detail_checked": 4,
       "category": "other",
       "tags": []
-    },
-    {
-      "title": "Ai Weiwei's Turandot - Maxim Derevianko",
-      "start": "2026-12-10T00:00:00+01:00",
-      "end": "2026-12-30T00:00:00+01:00",
-      "all_day": true,
-      "location": "",
-      "description": "Ai Weiwei's Turandot - Maxim Derevianko Sold out Cancelled Postponed Last Tickets Films Literature Contemporary Art New release Highly Recommended Replay Ai Weiwei's Turandot - Maxim Derevianko 10 → 30 Dec.'26 From 8 €",
-      "url": "https://www.bozar.be/en/calendar/ai-weiweis-turandot-maxim-derevianko",
-      "image": "https://www.bozar.be/sites/default/files/styles/open_graph_style/public/media/images/Bozarlogo_1200x630px.png?h=ec041e41&itok=DFgMlSMT",
-      "source": "BOZAR",
-      "price_min": 8.0,
-      "price_max": 8.0,
-      "uid": "ff23a2f360cd9d63",
-      "colour": "#00937A",
-      "detail_checked": 4,
-      "category": "other",
-      "tags": [
-        "recurring"
-      ]
     },
     {
       "title": "[Manifestation Nationale des secteurs Non Marchand",
@@ -1909,39 +1730,21 @@
       "tags": []
     },
     {
-      "title": "The Black Wizards (PT) + Tranen (BE) 10 déc 2026 Concerts Pop / Rock / Pop-Rock Ancienne Belgique (AB) Bruxelles - Bruxelles Super Concert",
-      "start": "2026-12-10T00:00:00+01:00",
-      "end": null,
-      "all_day": true,
-      "location": "Ancienne Belgique, 110 Boulevard Anspachlaan, 1000 Bruxelles, Bruxelles, Belgique, 1000 Bruxelles, Bruxelles, Belgique, Bruxelles",
-      "description": "The Black Wizards (PT) + Tranen (BE) 10 déc 2026 Concerts Pop / Rock / Pop-Rock Ancienne Belgique (AB) Bruxelles - Bruxelles Super Concert et AB/Liveurope présentent :***The Black Wizards (PT) garage rock / protopunk***The Black Wizards sont composés de : Joana Brito (guitare/chant), José Gomes (b",
-      "url": "https://www.out.be/fr/evenements/226323_the-black-wizards-pt-tranen-be-.html",
-      "image": "https://www.out.be/assets/img/logo-outbe.svg",
-      "source": "Out.be",
-      "price_min": 10.0,
-      "price_max": 10.0,
-      "uid": "d49f459f0ca3538e",
-      "colour": "#8A7500",
-      "detail_checked": 4,
-      "category": "music",
-      "tags": []
-    },
-    {
-      "title": "Dec 10 BINGO CHRISTMAS NIGHT WITH RASCAL'S Ixelles , Belgium Event Get Tickets",
+      "title": "Manifestation du non-marchand : la solidarité internationale se mobilise...",
       "start": "2026-12-10T00:00:00+01:00",
       "end": null,
       "all_day": true,
       "location": "",
-      "description": "Dec 10 BINGO CHRISTMAS NIGHT WITH RASCAL'S Ixelles , Belgium Event Get Tickets",
-      "url": "https://www.craft-studios.be/en/event/bingo-christmas-night-with-rascal-s-387/register",
-      "image": "https://www.craft-studios.be/web/image/website/1/social_default_image",
-      "source": "Craft Studios",
+      "description": "Trop tard ! Cet événement a déjà eu lieu 10 déc Schaerbeek 10/12/2026 Manifestation du non-marchand : la solidarité internationale se mobilise... Le jeudi 10 décembre, les travailleuses et travailleurs du non-marchand manifestent à Bruxelles, en front commun syndical, pour exiger des investissements",
+      "url": "https://www.cncd.be/manifestation-non-marchand-gare-du-nord-bruxelles-10-decembre-2026",
+      "image": "https://www.cncd.be/IMG/logo/spip_fond_login.jpg",
+      "source": "CNCD-11.11.11",
       "price_min": null,
       "price_max": null,
-      "uid": "c1ed661150bc3d6b",
-      "colour": "#1B6FE0",
+      "uid": "abd18dec09a620a8",
+      "colour": "#7B49D6",
       "detail_checked": 4,
-      "category": "other",
+      "category": "activism-justice",
       "tags": []
     },
     {
@@ -1950,8 +1753,8 @@
       "end": null,
       "all_day": true,
       "location": "Aula Magna, Louvain-la-Neuve (Foyer royal, 1er étage, accès côté lac), de 14h à 15h30.",
-      "description": "10 déc Schaerbeek 10/12/2026 Manifestation du non-marchand : la solidarité internationale se mobilise... Le jeudi 10 décembre, les travailleuses et travailleurs du non-marchand manifestent à Bruxelles, en front commun syndical, pour exiger des investissements à la hauteur des besoins. Aux côtés du s",
-      "url": "https://www.cncd.be/manifestation-non-marchand-gare-du-nord-bruxelles-10-decembre-2026",
+      "description": "10 déc Louvain-la-Neuve 10/12/2026 Les Chemins d’Humanité : une journée pour les droits humains à Louvain-la-Neuve À l'occasion du 20e anniversaire de la mobilisation citoyenne « Les Voies de la Liberté », la Ville d'Ottignies-Louvain-la-Neuve propose une journée de rencontres, de témoignages et de",
+      "url": "https://www.cncd.be/Les-Chemins-d-Humanite",
       "image": "https://www.cncd.be/IMG/logo/spip_fond_login.jpg",
       "source": "CNCD-11.11.11",
       "price_min": null,
@@ -1963,113 +1766,21 @@
       "tags": []
     },
     {
-      "title": "dans 3h Manifestation Non-profitsector: grote nationale betoging op 10 december in Brussel Jeudi 10 décembre 2026 à 10:30 Schaerbeek - 1030",
-      "start": "2026-12-10T03:00:00+01:00",
-      "end": null,
-      "all_day": false,
-      "location": "Schaerbeek, 76 Vooruitgangstraat, Schaerbeek",
-      "description": "dans 3h Manifestation Non-profitsector: grote nationale betoging op 10 december in Brussel Jeudi 10 décembre 2026 à 10:30 Schaerbeek - 1030",
-      "url": "https://protestbase.be/event/24ab3540-0c0c-4fe5-a254-c3c37b09abbe",
-      "image": "https://protestbase.be/og.jpg",
-      "source": "Protestbase Bruxelles",
-      "price_min": null,
-      "price_max": null,
-      "uid": "efab1b0f70042c4e",
-      "colour": "#E07A00",
-      "detail_checked": 4,
-      "category": "activism-justice",
-      "tags": [
-        "late-night"
-      ]
-    },
-    {
-      "title": "Formation d’aide-ménagèr.e Titres services",
-      "start": "2026-12-10T10:00:00+01:00",
+      "title": "Actu du 10 décembre 2026 , Bruxelles Les Baronnes aux Jeudis du Cinéma Le jeudi 14 janvier 27 au cinéma Vendôme La projection débute à 9h30",
+      "start": "2026-12-10T09:30:00+01:00",
       "end": null,
       "all_day": false,
       "location": "",
-      "description": "10 Formation d’aide-ménagèr.e Titres services",
-      "url": "https://anderlecht.be/index.php/fr/agenda/formation-d-aide-menagere-titres-services-1",
-      "image": null,
-      "source": "Anderlecht (commune agenda)",
+      "description": "Actu du 10 décembre 2026 , Bruxelles Les Baronnes aux Jeudis du Cinéma Le jeudi 14 janvier 27 au cinéma Vendôme La projection débute à 9h30 (RDV à 9h00)",
+      "url": "https://lire-et-ecrire.be/Les-Baronnes-aux-Jeudis-du-Cinema-16874",
+      "image": "https://lire-et-ecrire.be/IMG/logo/siteon0.png?1582567287",
+      "source": "Lire et Écrire",
       "price_min": null,
       "price_max": null,
-      "uid": "e50be66428bdd4fb",
-      "colour": "#8A7500",
+      "uid": "0e36a1dfe09e4cef",
+      "colour": "#0F8CA8",
       "detail_checked": 4,
-      "category": "other",
-      "tags": []
-    },
-    {
-      "title": "Découverte Métiers Informatique / Réseau et Système",
-      "start": "2026-12-10T10:00:00+01:00",
-      "end": null,
-      "all_day": false,
-      "location": "",
-      "description": "10 Découverte Métiers Informatique / Réseau et Système",
-      "url": "https://anderlecht.be/index.php/fr/agenda/decouverte-metiers-informatique-reseau-et-systeme",
-      "image": null,
-      "source": "Anderlecht (commune agenda)",
-      "price_min": null,
-      "price_max": null,
-      "uid": "9f65bba8903a83d5",
-      "colour": "#8A7500",
-      "detail_checked": 4,
-      "category": "other",
-      "tags": []
-    },
-    {
-      "title": "dans 3h Manifestation Manifestation Nationale du Non-Marchand Jeudi 10 décembre 2026 à 10:30 Schaerbeek - 1030",
-      "start": "2026-12-10T10:30:00+01:00",
-      "end": null,
-      "all_day": false,
-      "location": "Schaerbeek, Simon Bolivarlaan, Schaerbeek",
-      "description": "dans 3h Manifestation Manifestation Nationale du Non-Marchand Jeudi 10 décembre 2026 à 10:30 Schaerbeek - 1030",
-      "url": "https://protestbase.be/event/ca63f0cd-5736-4966-9904-46b0430c015b",
-      "image": "https://protestbase.be/og.jpg",
-      "source": "Protestbase Bruxelles",
-      "price_min": null,
-      "price_max": null,
-      "uid": "ab7e95d2199d6ddd",
-      "colour": "#E07A00",
-      "detail_checked": 4,
-      "category": "activism-justice",
-      "tags": []
-    },
-    {
-      "title": "dans 4h Manifestation (italian) farmers protest Jeudi 10 décembre 2026 à 11:00 Auderghem - 1160",
-      "start": "2026-12-10T11:00:00+01:00",
-      "end": null,
-      "all_day": false,
-      "location": "Auderghem, Boulevard du Souverain - Vorstlaan, Auderghem",
-      "description": "dans 4h Manifestation (italian) farmers protest Jeudi 10 décembre 2026 à 11:00 Auderghem - 1160",
-      "url": "https://protestbase.be/event/d0af06c0-f8a0-49fa-8dd8-1b0f9ab06a4b",
-      "image": "https://protestbase.be/og.jpg",
-      "source": "Protestbase Bruxelles",
-      "price_min": null,
-      "price_max": null,
-      "uid": "c03e5f3ba9a148e0",
-      "colour": "#E07A00",
-      "detail_checked": 4,
-      "category": "activism-justice",
-      "tags": []
-    },
-    {
-      "title": "Ali Cherri: Pray, Lips of Clay",
-      "start": "2026-12-10T11:00:00+01:00",
-      "end": null,
-      "all_day": false,
-      "location": "",
-      "description": "Ali Cherri: Pray, Lips of Clay jeu 10/12 - 11:00 Exposition",
-      "url": "http://forest.brussels/fr/agenda/exposition/2026/ali-cherri-pray-lips-of-clay",
-      "image": null,
-      "source": "Forest (commune agenda)",
-      "price_min": null,
-      "price_max": null,
-      "uid": "931185739446a441",
-      "colour": "#7B49D6",
-      "detail_checked": 4,
-      "category": "culture-arts",
+      "category": "film-cinema",
       "tags": []
     },
     {
@@ -2091,57 +1802,21 @@
       "tags": []
     },
     {
-      "title": "Visite des Musées Maison d'Erasme & Béguinage",
+      "title": "Ali Cherri: Pray, Lips of Clay",
       "start": "2026-12-10T11:00:00+01:00",
       "end": null,
       "all_day": false,
       "location": "",
-      "description": "10 Visite des Musées Maison d'Erasme & Béguinage",
-      "url": "https://anderlecht.be/index.php/fr/agenda/visite-des-musees-maison-d-erasme-beguinage",
+      "description": "Ali Cherri: Pray, Lips of Clay jeu 10/12 - 11:00 Exposition",
+      "url": "http://forest.brussels/fr/agenda/exposition/2026/ali-cherri-pray-lips-of-clay",
       "image": null,
-      "source": "Anderlecht (commune agenda)",
+      "source": "Forest (commune agenda)",
       "price_min": null,
       "price_max": null,
-      "uid": "bbf10a81229ed040",
-      "colour": "#8A7500",
+      "uid": "931185739446a441",
+      "colour": "#7B49D6",
       "detail_checked": 4,
-      "category": "other",
-      "tags": []
-    },
-    {
-      "title": "Go Away Sorrow of the World - Robbert&Frank Frank&Robbert",
-      "start": "2026-12-10T11:00:00+01:00",
-      "end": null,
-      "all_day": false,
-      "location": "",
-      "description": "10 Go Away Sorrow of the World - Robbert&Frank Frank&Robbert",
-      "url": "https://anderlecht.be/index.php/fr/agenda/go-away-sorrow-world-robbertfrank-frankrobbert",
-      "image": null,
-      "source": "Anderlecht (commune agenda)",
-      "price_min": null,
-      "price_max": null,
-      "uid": "78119c814f2b9533",
-      "colour": "#8A7500",
-      "detail_checked": 4,
-      "category": "other",
-      "tags": []
-    },
-    {
-      "title": "Accalmie",
-      "start": "2026-12-10T12:30:00+01:00",
-      "end": null,
-      "all_day": false,
-      "location": "",
-      "description": "10 Accalmie",
-      "url": "https://anderlecht.be/index.php/fr/agenda/accalmie",
-      "image": null,
-      "source": "Anderlecht (commune agenda)",
-      "price_min": null,
-      "price_max": null,
-      "uid": "6be3f1a2e69cdd1d",
-      "colour": "#8A7500",
-      "detail_checked": 4,
-      "category": "other",
+      "category": "culture-arts",
       "tags": []
     },
     {
@@ -2179,89 +1854,6 @@
       "detail_checked": 4,
       "category": "other",
       "tags": []
-    },
-    {
-      "title": "A 'Soir' Full of Joy",
-      "start": "2026-12-10T17:00:00+01:00",
-      "end": null,
-      "all_day": false,
-      "location": "Flagey, Flagey",
-      "description": "A 'Soir' Full of Joy Thu 10 Dec - Sat 26 Dec Studio 5 cinema € 7,00–€ 10,50 dates dates Thu 10 Dec 17:00 tickets Mon 21 Dec 16:45 tickets Sat 26 Dec 19:00 tickets Sat 5 Dec 16:50 Past event",
-      "url": "https://www.flagey.be/en/agenda/a-soir-full-of-joy-18l8",
-      "image": null,
-      "source": "Flagey",
-      "price_min": 7.0,
-      "price_max": 10.5,
-      "uid": "21e003ae4aa00ced",
-      "colour": "#1B6FE0",
-      "detail_checked": 4,
-      "category": "film-cinema",
-      "tags": [
-        "evening"
-      ],
-      "stale": true
-    },
-    {
-      "title": "dans 10h Manifestation 📣 REJOIGNEZ-NOUS POUR EXIGER LA LIBÉRATION DE SAÂDIA MOSBAH « Je plaide coupable d’être humaine ! Jeudi 10 décembre 2",
-      "start": "2026-12-10T17:00:00+01:00",
-      "end": null,
-      "all_day": false,
-      "location": "Woluwe-Saint-Pierre, 278 Avenue de Tervueren - Tervurenlaan, Woluwe-Saint-Pierre",
-      "description": "dans 10h Manifestation 📣 REJOIGNEZ-NOUS POUR EXIGER LA LIBÉRATION DE SAÂDIA MOSBAH « Je plaide coupable d’être humaine ! Jeudi 10 décembre 2026 à 17:00 Woluwe-Saint-Pierre - 1150",
-      "url": "https://protestbase.be/event/71b9ffd0-588c-421d-9d90-10e5d7a06884",
-      "image": "https://protestbase.be/og.jpg",
-      "source": "Protestbase Bruxelles",
-      "price_min": null,
-      "price_max": null,
-      "uid": "7021e410fba9368b",
-      "colour": "#E07A00",
-      "detail_checked": 4,
-      "category": "activism-justice",
-      "tags": [
-        "evening"
-      ]
-    },
-    {
-      "title": "boxe pour enfants",
-      "start": "2026-12-10T17:00:00+01:00",
-      "end": null,
-      "all_day": false,
-      "location": "",
-      "description": "10 boxe pour enfants",
-      "url": "https://anderlecht.be/index.php/fr/agenda/boxe-pour-enfants",
-      "image": null,
-      "source": "Anderlecht (commune agenda)",
-      "price_min": null,
-      "price_max": null,
-      "uid": "245af6986ec8fd91",
-      "colour": "#8A7500",
-      "detail_checked": 4,
-      "category": "family-children",
-      "tags": [
-        "evening"
-      ]
-    },
-    {
-      "title": "Under the Gaze of Camille Claudel's Statues",
-      "start": "2026-12-10T18:00:00+01:00",
-      "end": "2026-12-10T19:30:00+01:00",
-      "all_day": false,
-      "location": "Maison poème, Rue d'Écosse 30, 1060 Saint-Gilles",
-      "description": "The hollyhock (alcea rosea) is a perennial plant, whose name would be a variation of Rose of Overseas. All of its parts are edible and its medicinal uses have been recognized since Antiquity. Their presence in Brussels creates a stark contrast: their wild, chaotic nature, their large colorful flowers come to disrupt urban order and [...]",
-      "url": "https://maisonpoeme.be/",
-      "image": "https://maisonpoeme.be/wp-content/uploads/2026/01/dessin-Lila--1024x1024.jpg",
-      "source": "Maison Poème",
-      "price_min": null,
-      "price_max": null,
-      "uid": "ee192eeebf98931c",
-      "colour": "#7B49D6",
-      "translated": true,
-      "category": "culture-arts",
-      "category_llm": true,
-      "tags": [
-        "evening"
-      ],
-      "tags_llm_done": true
     },
     {
       "title": "Permanence contraception testiculaire",
@@ -2324,47 +1916,6 @@
       ]
     },
     {
-      "title": "The Island that wasn’t – Pauline Julier",
-      "start": "2026-12-10T19:00:00+01:00",
-      "end": null,
-      "all_day": false,
-      "location": "",
-      "description": "The Island that wasn’t – Pauline Julier Sold out Cancelled Postponed Last Tickets Films Arts, Science & Technology Close-up In the presence of the director Highly Recommended The Island that wasn’t – Pauline Julier 10 Dec.'26 - 19:00 From 10 €",
-      "url": "https://www.bozar.be/en/calendar/island-wasnt-pauline-julier",
-      "image": "https://www.bozar.be/sites/default/files/styles/open_graph_style/public/media/images/Bozarlogo_1200x630px.png?h=ec041e41&itok=DFgMlSMT",
-      "source": "BOZAR",
-      "price_min": 10.0,
-      "price_max": 10.0,
-      "uid": "93f4c166b474c5a0",
-      "colour": "#00937A",
-      "detail_checked": 4,
-      "category": "other",
-      "tags": [
-        "evening"
-      ]
-    },
-    {
-      "title": "Les Âmes Bossales",
-      "start": "2026-12-10T19:15:00+01:00",
-      "end": null,
-      "all_day": false,
-      "location": "Flagey, Flagey",
-      "description": "Les Âmes Bossales Thu 10 Dec 19:15 Studio 5 cinema documentary special screening Tickets Normal € 10,50 -12 € 7,00 -26 € 8,50 65+ € 8,50 € 7,00–€ 10,50 tickets",
-      "url": "https://www.flagey.be/en/agenda/les-ames-bossales-c7j3",
-      "image": null,
-      "source": "Flagey",
-      "price_min": 7.0,
-      "price_max": 26.0,
-      "uid": "138bdcbb37fd2b70",
-      "colour": "#1B6FE0",
-      "detail_checked": 4,
-      "category": "film-cinema",
-      "tags": [
-        "evening"
-      ],
-      "stale": true
-    },
-    {
       "title": "Yoga en meditatie",
       "start": "2026-12-10T19:30:00+01:00",
       "end": null,
@@ -2405,26 +1956,6 @@
       ]
     },
     {
-      "title": "Yoga Root & Rise",
-      "start": "2026-12-10T19:30:00+01:00",
-      "end": null,
-      "all_day": false,
-      "location": "",
-      "description": "10 Yoga Root & Rise",
-      "url": "https://anderlecht.be/index.php/fr/agenda/yoga-root-rise",
-      "image": null,
-      "source": "Anderlecht (commune agenda)",
-      "price_min": null,
-      "price_max": null,
-      "uid": "e5f5a2661f620465",
-      "colour": "#8A7500",
-      "detail_checked": 4,
-      "category": "sport-wellbeing",
-      "tags": [
-        "evening"
-      ]
-    },
-    {
       "title": "La terre nous est étroite",
       "start": "2026-12-10T20:00:00+01:00",
       "end": null,
@@ -2444,87 +1975,6 @@
       "price_min": 1.25,
       "price_max": 15.0,
       "detail_checked": 4
-    },
-    {
-      "title": "Die Deutsche Kammerphilharmonie Bremen, Järvi & Mørk",
-      "start": "2026-12-10T20:00:00+01:00",
-      "end": null,
-      "all_day": false,
-      "location": "",
-      "description": "Die Deutsche Kammerphilharmonie Bremen, Järvi & Mørk Sold out Cancelled Postponed Last Tickets Concerts International Orchestras Die Deutsche Kammerphilharmonie Bremen, Järvi & Mørk Schubert & Schumann 10 Dec.'26 - 20:00 From 30 €",
-      "url": "https://www.bozar.be/en/calendar/die-deutsche-kammerphilharmonie-bremen-jarvi-mork",
-      "image": "https://www.bozar.be/sites/default/files/styles/open_graph_style/public/media/images/Bozarlogo_1200x630px.png?h=ec041e41&itok=DFgMlSMT",
-      "source": "BOZAR",
-      "price_min": 30.0,
-      "price_max": 30.0,
-      "uid": "bef1ead6ea4a78e2",
-      "colour": "#00937A",
-      "detail_checked": 4,
-      "category": "music",
-      "tags": [
-        "evening"
-      ]
-    },
-    {
-      "title": "CH’ TTAHH OFFSITE De Kriekelaar / Kaaitheater Tickets",
-      "start": "2026-12-10T20:00:00+01:00",
-      "end": null,
-      "all_day": false,
-      "location": "De Kriekelaar / Kaaitheater, Gallaitstraat 86 1030 Schaerbeek",
-      "description": "THU 10 DEC 20:00 CH’ TTAHH OFFSITE De Kriekelaar / Kaaitheater Tickets 20:00 GREEN/ORANGE/RED Last tickets",
-      "url": "https://www.halles.be/en/ap/2113-ch-ttahh-bilal-el-had",
-      "image": "https://www.halles.be/en/image/og/image/1",
-      "source": "Halles de Schaerbeek",
-      "price_min": 5.0,
-      "price_max": 5.0,
-      "uid": "11db941d3588fa75",
-      "colour": "#00937A",
-      "detail_checked": 4,
-      "category": "culture-arts",
-      "tags": [
-        "evening"
-      ]
-    },
-    {
-      "title": "Cassie Kinoshi’s SEED",
-      "start": "2026-12-10T20:30:00+01:00",
-      "end": null,
-      "all_day": false,
-      "location": "",
-      "description": "Cassie Kinoshi’s SEED Sold out Cancelled Postponed Last Tickets Concerts Jazz Cassie Kinoshi’s SEED 10 Dec.'26 - 20:30 From 28 €",
-      "url": "https://www.bozar.be/en/calendar/cassie-kinoshis-seed",
-      "image": "https://www.bozar.be/sites/default/files/styles/open_graph_style/public/media/images/Bozarlogo_1200x630px.png?h=ec041e41&itok=DFgMlSMT",
-      "source": "BOZAR",
-      "price_min": 28.0,
-      "price_max": 28.0,
-      "uid": "2eda0c962a0eec2b",
-      "colour": "#00937A",
-      "detail_checked": 4,
-      "category": "music",
-      "tags": [
-        "evening"
-      ]
-    },
-    {
-      "title": "Du Fioul dans les Artères",
-      "start": "2026-12-10T21:15:00+01:00",
-      "end": null,
-      "all_day": false,
-      "location": "Flagey, Flagey",
-      "description": "Du Fioul dans les Artères Thu 10 Dec - Wed 23 Dec Studio 5 cinema new release € 7,00–€ 10,50 dates dates Thu 10 Dec 21:15 tickets Sun 13 Dec 16:40 tickets Sat 19 Dec 16:45 tickets Wed 23 Dec 19:15 tickets Wed 2 Dec 21:05 Past event Fri 4 Dec 17:00 Past event Sun 6 Dec 18:40 Past event",
-      "url": "https://www.flagey.be/en/agenda/du-fioul-dans-les-arteres-zpmg",
-      "image": null,
-      "source": "Flagey",
-      "price_min": 7.0,
-      "price_max": 10.5,
-      "uid": "340ab5df10729dab",
-      "colour": "#1B6FE0",
-      "detail_checked": 4,
-      "category": "film-cinema",
-      "tags": [
-        "evening"
-      ],
-      "stale": true
     },
     {
       "title": "16h Les loutres en lutte",
@@ -2619,18 +2069,18 @@
       "tags": []
     },
     {
-      "title": "Écouter Pause general ven 11 déc '26 AB Grande salle Channel Zero The End of an Era! Concert Derniers tickets",
+      "title": "Écouter Pause general ven 11 déc '26 AB Grande salle Channel Zero The End of an Era! Concert Complet",
       "start": "2026-12-11T19:00:00+01:00",
       "end": null,
       "all_day": false,
       "location": "",
-      "description": "Écouter Pause general ven 11 déc '26 AB Grande salle Channel Zero The End of an Era! Concert Derniers tickets",
+      "description": "Écouter Pause general ven 11 déc '26 AB Grande salle Channel Zero The End of an Era! Concert Complet",
       "url": "https://www.abconcerts.be/fr/agenda/channel-zero/a10Qw000003bNiMIAU",
       "image": "https://abconcerts.be/assets/website/components/images/og-image.1c2180e4.png",
       "source": "Ancienne Belgique",
       "price_min": 7.8,
-      "price_max": 40.0,
-      "uid": "e7f695d62e750610",
+      "price_max": 39.0,
+      "uid": "3af7db92c5a94047",
       "colour": "#C0392B",
       "detail_checked": 4,
       "category": "music",
@@ -2719,39 +2169,21 @@
       ]
     },
     {
-      "title": "Brussels Philharmonic, Christian Tetzlaff & Ingo Metzmacher 11 déc 2026 Concerts Classique / Contemporain / Baroque / Carillons Flagey Ixell",
+      "title": "Une traversée 11 déc 13 déc Théatre / Spectacles Théâtre Les Tanneurs Bruxelles - Bruxelles À l’aide de la marionnette et du détournement",
       "start": "2026-12-11T00:00:00+01:00",
       "end": null,
       "all_day": true,
-      "location": "Flagey, Place Flagey Flageyplein, 1050 Ixelles, Bruxelles, Belgique, Ixelles",
-      "description": "Brussels Philharmonic, Christian Tetzlaff & Ingo Metzmacher 11 déc 2026 Concerts Classique / Contemporain / Baroque / Carillons Flagey Ixelles - Bruxelles Un génie virtuose, une maîtrise totale de son instrument et le don de faire renaître le grand répertoire : voici la signature du grand violonis",
-      "url": "https://www.out.be/fr/evenements/212933_brussels-philharmonic-christian-tetzlaff-ingo-metzmacher.html",
+      "location": "Théâtre Les Tanneurs, 75 Rue des Tanneurs, 1000 Bruxelles, Bruxelles, Belgique, Bruxelles",
+      "description": "Une traversée 11 déc 13 déc Théatre / Spectacles Théâtre Les Tanneurs Bruxelles - Bruxelles À l’aide de la marionnette et du détournement d’ob­jets, Natacha Belova et Tita Iacobelli entrainent le public dans ce monde désormais orphelin de toute rationalité où la logique absurde de la fantais",
+      "url": "https://www.out.be/fr/evenements/213013_une-traversee.html",
       "image": "https://www.out.be/assets/img/logo-outbe.svg",
       "source": "Out.be",
-      "price_min": null,
-      "price_max": null,
-      "uid": "bd665ad5c82f4b67",
+      "price_min": 11.0,
+      "price_max": 1000.0,
+      "uid": "dac71a6b0c7deca5",
       "colour": "#8A7500",
       "detail_checked": 4,
-      "category": "music",
-      "tags": []
-    },
-    {
-      "title": "Belgian National Orchestra, Chauhan & Brimberg 11 déc 2026 Concerts Classique / Contemporain / Baroque / Carillons Palais des Beaux-Arts de",
-      "start": "2026-12-11T00:00:00+01:00",
-      "end": null,
-      "all_day": true,
-      "location": "Palais des Beaux-Arts de Bruxelles - Bozar, Rue Ravenstein 23, 1000 Bruxelles, Belgique, Bruxelles",
-      "description": "Belgian National Orchestra, Chauhan & Brimberg 11 déc 2026 Concerts Classique / Contemporain / Baroque / Carillons Palais des Beaux-Arts de Bruxelles - Bozar Bruxelles - Bruxelles La série de concerts Echoes of Brussels parcourt l'histoire de notre capitale et s'intéresse à ses créations et à ses",
-      "url": "https://www.out.be/fr/evenements/221464_belgian-national-orchestra-chauhan-brimberg.html",
-      "image": "https://www.out.be/assets/img/logo-outbe.svg",
-      "source": "Out.be",
-      "price_min": null,
-      "price_max": null,
-      "uid": "d51957d0f1d00eea",
-      "colour": "#8A7500",
-      "detail_checked": 4,
-      "category": "music",
+      "category": "culture-arts",
       "tags": []
     },
     {
@@ -2773,18 +2205,18 @@
       "tags": []
     },
     {
-      "title": "Demain Apprendre Homophobie et transphobie au travail Vendredi 11 décembre 2026 à 09:00 Saint-Gilles - 1060",
+      "title": "dans 12h Apprendre Homophobie et transphobie au travail Vendredi 11 décembre 2026 à 09:00 Saint-Gilles - 1060",
       "start": "2026-12-11T09:00:00+01:00",
       "end": null,
       "all_day": false,
       "location": "Saint-Gilles, 45 Rue de Suède - Zwedenstraat, Saint-Gilles",
-      "description": "Demain Apprendre Homophobie et transphobie au travail Vendredi 11 décembre 2026 à 09:00 Saint-Gilles - 1060",
+      "description": "dans 12h Apprendre Homophobie et transphobie au travail Vendredi 11 décembre 2026 à 09:00 Saint-Gilles - 1060",
       "url": "https://protestbase.be/event/bc2cfef5-370f-48f1-9d9f-d36513a2215d",
       "image": "https://protestbase.be/og.jpg",
       "source": "Protestbase Bruxelles",
       "price_min": null,
       "price_max": null,
-      "uid": "cd11f8f89475fdf5",
+      "uid": "0f096cce035330cc",
       "colour": "#E07A00",
       "detail_checked": 4,
       "category": "other",
@@ -2851,7 +2283,7 @@
       "all_day": false,
       "location": "",
       "description": "11 Formation d’aide-ménagèr.e Titres services",
-      "url": "https://anderlecht.be/index.php/fr/agenda/formation-d-aide-menagere-titres-services-1",
+      "url": "https://anderlecht.be/fr/agenda/formation-d-aide-menagere-titres-services-1",
       "image": null,
       "source": "Anderlecht (commune agenda)",
       "price_min": null,
@@ -2869,7 +2301,7 @@
       "all_day": false,
       "location": "",
       "description": "11 Découverte Métiers Informatique / Réseau et Système",
-      "url": "https://anderlecht.be/index.php/fr/agenda/decouverte-metiers-informatique-reseau-et-systeme",
+      "url": "https://anderlecht.be/fr/agenda/decouverte-metiers-informatique-reseau-et-systeme",
       "image": null,
       "source": "Anderlecht (commune agenda)",
       "price_min": null,
@@ -2905,7 +2337,7 @@
       "all_day": false,
       "location": "",
       "description": "11 Visite des Musées Maison d'Erasme & Béguinage",
-      "url": "https://anderlecht.be/index.php/fr/agenda/visite-des-musees-maison-d-erasme-beguinage",
+      "url": "https://anderlecht.be/fr/agenda/visite-des-musees-maison-d-erasme-beguinage",
       "image": null,
       "source": "Anderlecht (commune agenda)",
       "price_min": null,
@@ -2923,7 +2355,7 @@
       "all_day": false,
       "location": "",
       "description": "11 Go Away Sorrow of the World - Robbert&Frank Frank&Robbert",
-      "url": "https://anderlecht.be/index.php/fr/agenda/go-away-sorrow-world-robbertfrank-frankrobbert",
+      "url": "https://anderlecht.be/fr/agenda/go-away-sorrow-world-robbertfrank-frankrobbert",
       "image": null,
       "source": "Anderlecht (commune agenda)",
       "price_min": null,
@@ -2941,7 +2373,7 @@
       "all_day": false,
       "location": "",
       "description": "11 Hatha yoga matin",
-      "url": "https://anderlecht.be/index.php/fr/agenda/hatha-yoga-matin",
+      "url": "https://anderlecht.be/fr/agenda/hatha-yoga-matin",
       "image": null,
       "source": "Anderlecht (commune agenda)",
       "price_min": null,
@@ -2971,18 +2403,54 @@
       "tags": []
     },
     {
-      "title": "Demain Apprendre Le changement commence avec vous Vendredi 11 décembre 2026 à 15:00 Saint-Josse-ten-Noode - 1210",
+      "title": "Accalmie",
+      "start": "2026-12-11T12:30:00+01:00",
+      "end": null,
+      "all_day": false,
+      "location": "",
+      "description": "11 Accalmie",
+      "url": "https://anderlecht.be/fr/agenda/accalmie",
+      "image": null,
+      "source": "Anderlecht (commune agenda)",
+      "price_min": null,
+      "price_max": null,
+      "uid": "4262deed6a417f73",
+      "colour": "#8A7500",
+      "detail_checked": 4,
+      "category": "other",
+      "tags": []
+    },
+    {
+      "title": "Yoga Prénatal",
+      "start": "2026-12-11T13:30:00+01:00",
+      "end": null,
+      "all_day": false,
+      "location": "",
+      "description": "11 Yoga Prénatal",
+      "url": "https://anderlecht.be/fr/agenda/yoga-prenatal",
+      "image": null,
+      "source": "Anderlecht (commune agenda)",
+      "price_min": null,
+      "price_max": null,
+      "uid": "3103814d1d5ee821",
+      "colour": "#8A7500",
+      "detail_checked": 4,
+      "category": "sport-wellbeing",
+      "tags": []
+    },
+    {
+      "title": "dans 18h Apprendre Le changement commence avec vous Vendredi 11 décembre 2026 à 15:00 Saint-Josse-ten-Noode - 1210",
       "start": "2026-12-11T15:00:00+01:00",
       "end": null,
       "all_day": false,
       "location": "Saint-Josse-ten-Noode, 199 Rue Royale - Koningsstraat, Saint-Josse-ten-Noode",
-      "description": "Demain Apprendre Le changement commence avec vous Vendredi 11 décembre 2026 à 15:00 Saint-Josse-ten-Noode - 1210",
+      "description": "dans 18h Apprendre Le changement commence avec vous Vendredi 11 décembre 2026 à 15:00 Saint-Josse-ten-Noode - 1210",
       "url": "https://protestbase.be/event/caf861bd-df40-4304-b98f-9d7a87188627",
       "image": "https://protestbase.be/og.jpg",
       "source": "Protestbase Bruxelles",
       "price_min": null,
       "price_max": null,
-      "uid": "b913140466f3d018",
+      "uid": "7db4f4949aa285d9",
       "colour": "#E07A00",
       "detail_checked": 4,
       "category": "other",
@@ -3031,8 +2499,27 @@
       "colour": "#1B6FE0",
       "detail_checked": 4,
       "category": "film-cinema",
-      "tags": [],
-      "stale": true
+      "tags": []
+    },
+    {
+      "title": "Visites de la Brasserie de l'Ermitage",
+      "start": "2026-12-11T17:00:00+01:00",
+      "end": null,
+      "all_day": false,
+      "location": "",
+      "description": "11 Visites de la Brasserie de l'Ermitage",
+      "url": "https://anderlecht.be/fr/agenda/visites-de-la-brasserie-de-l-ermitage",
+      "image": null,
+      "source": "Anderlecht (commune agenda)",
+      "price_min": null,
+      "price_max": null,
+      "uid": "b7b4821e2f7d76e7",
+      "colour": "#8A7500",
+      "detail_checked": 4,
+      "category": "food-drink",
+      "tags": [
+        "evening"
+      ]
     },
     {
       "title": "🌟EuroMeet: Connecting with International Friends in Brussels Every Friday🍻🎉",
@@ -3055,18 +2542,18 @@
       ]
     },
     {
-      "title": "Demain Apprendre Defend the Defenders: samen nadenken over verzet, met vreugde Vendredi 11 décembre 2026 à 17:30 Saint-Gilles - 1060",
+      "title": "dans 20h Apprendre Defend the Defenders: samen nadenken over verzet, met vreugde Vendredi 11 décembre 2026 à 17:30 Saint-Gilles - 1060",
       "start": "2026-12-11T17:30:00+01:00",
       "end": null,
       "all_day": false,
       "location": "Saint-Gilles, 190 Théodore Verhaegenstraat, Saint-Gilles",
-      "description": "Demain Apprendre Defend the Defenders: samen nadenken over verzet, met vreugde Vendredi 11 décembre 2026 à 17:30 Saint-Gilles - 1060",
+      "description": "dans 20h Apprendre Defend the Defenders: samen nadenken over verzet, met vreugde Vendredi 11 décembre 2026 à 17:30 Saint-Gilles - 1060",
       "url": "https://protestbase.be/event/a7cca6a7-a8bf-409e-bb6e-6c934c7b2331",
       "image": "https://protestbase.be/og.jpg",
       "source": "Protestbase Bruxelles",
       "price_min": null,
       "price_max": null,
-      "uid": "da56c0ef242140d2",
+      "uid": "8ad252edac0b6fb7",
       "colour": "#E07A00",
       "detail_checked": 4,
       "category": "other",
@@ -3075,18 +2562,18 @@
       ]
     },
     {
-      "title": "Demain Manifestation Les Vendredis de la Palestine Vendredi 11 décembre 2026 à 18:00 Bruxelles - 1000",
+      "title": "dans 21h Manifestation Les Vendredis de la Palestine Vendredi 11 décembre 2026 à 18:00 Bruxelles - 1000",
       "start": "2026-12-11T18:00:00+01:00",
       "end": null,
       "all_day": false,
       "location": "Bruxelles, Ravensteinstraat, Bruxelles",
-      "description": "Demain Manifestation Les Vendredis de la Palestine Vendredi 11 décembre 2026 à 18:00 Bruxelles - 1000",
+      "description": "dans 21h Manifestation Les Vendredis de la Palestine Vendredi 11 décembre 2026 à 18:00 Bruxelles - 1000",
       "url": "https://protestbase.be/event/541a824e-2aaa-465b-ac58-a2e28134465c",
       "image": "https://protestbase.be/og.jpg",
       "source": "Protestbase Bruxelles",
       "price_min": null,
       "price_max": null,
-      "uid": "9a5785318a8cd28b",
+      "uid": "ffba16448734e555",
       "colour": "#E07A00",
       "detail_checked": 4,
       "category": "activism-justice",
@@ -3112,8 +2599,7 @@
       "category": "film-cinema",
       "tags": [
         "evening"
-      ],
-      "stale": true
+      ]
     },
     {
       "title": "Ravage tout court (Adeline Rosenstein / Maison Ravage)",
@@ -3163,21 +2649,41 @@
       ]
     },
     {
-      "title": "Demain Soutien Keffiyeh Noise Club Brussels Vendredi 11 décembre 2026 à 19:00 Etterbeek - 1040",
+      "title": "dans 22h Soutien Keffiyeh Noise Club Brussels Vendredi 11 décembre 2026 à 19:00 Etterbeek - 1040",
       "start": "2026-12-11T19:00:00+01:00",
       "end": null,
       "all_day": false,
       "location": "Etterbeek, 210 Sint-Pieterssteenweg, Etterbeek",
-      "description": "Demain Soutien Keffiyeh Noise Club Brussels Vendredi 11 décembre 2026 à 19:00 Etterbeek - 1040",
+      "description": "dans 22h Soutien Keffiyeh Noise Club Brussels Vendredi 11 décembre 2026 à 19:00 Etterbeek - 1040",
       "url": "https://protestbase.be/event/458f5083-030b-425e-b689-f26c28062a16",
       "image": "https://protestbase.be/og.jpg",
       "source": "Protestbase Bruxelles",
       "price_min": 20.0,
       "price_max": 20.0,
-      "uid": "cc9b1e059e83c0b7",
+      "uid": "3734d66b55d41330",
       "colour": "#E07A00",
       "detail_checked": 4,
       "category": "other",
+      "tags": [
+        "evening"
+      ]
+    },
+    {
+      "title": "Satan Day Night Fever",
+      "start": "2026-12-11T19:00:00+01:00",
+      "end": null,
+      "all_day": false,
+      "location": "",
+      "description": "Satan Day Night Fever ven 11/12 - 19:00 Festival",
+      "url": "http://forest.brussels/fr/agenda/festival/2026/satan-day-night-fever",
+      "image": null,
+      "source": "Forest (commune agenda)",
+      "price_min": null,
+      "price_max": null,
+      "uid": "d8e99b0963a247c4",
+      "colour": "#7B49D6",
+      "detail_checked": 4,
+      "category": "festivals-celebrations",
       "tags": [
         "evening"
       ]
@@ -3203,21 +2709,21 @@
       ]
     },
     {
-      "title": "Satan Day Night Fever",
-      "start": "2026-12-11T19:00:00+01:00",
+      "title": "Hatha yoga soirée",
+      "start": "2026-12-11T19:15:00+01:00",
       "end": null,
       "all_day": false,
       "location": "",
-      "description": "Satan Day Night Fever ven 11/12 - 19:00 Festival",
-      "url": "http://forest.brussels/fr/agenda/festival/2026/satan-day-night-fever",
+      "description": "11 Hatha yoga soirée",
+      "url": "https://anderlecht.be/fr/agenda/hatha-yoga-soiree",
       "image": null,
-      "source": "Forest (commune agenda)",
+      "source": "Anderlecht (commune agenda)",
       "price_min": null,
       "price_max": null,
-      "uid": "d8e99b0963a247c4",
-      "colour": "#7B49D6",
+      "uid": "d1198ef82084ab56",
+      "colour": "#8A7500",
       "detail_checked": 4,
-      "category": "festivals-celebrations",
+      "category": "sport-wellbeing",
       "tags": [
         "evening"
       ]
@@ -3251,18 +2757,18 @@
       "tags_llm_done": true
     },
     {
-      "title": "GREEN/ORANGE/RED Tickets",
+      "title": "GREEN/ORANGE/RED Last tickets",
       "start": "2026-12-11T20:00:00+01:00",
       "end": null,
       "all_day": false,
       "location": "Grande halle / Les Halles de Schaerbeek, rue Royale Sainte-Marie 22a 1030 Schaerbeek",
-      "description": "FRI 11 DEC 20:00 GREEN/ORANGE/RED Tickets",
+      "description": "FRI 11 DEC 20:00 GREEN/ORANGE/RED Last tickets",
       "url": "https://www.halles.be/en/ap/2114-greenorangered-collectif-esac-side-show",
       "image": "https://www.halles.be/en/image/og/image/1",
       "source": "Halles de Schaerbeek",
       "price_min": 5.0,
       "price_max": 5.0,
-      "uid": "0e58f45095f5814f",
+      "uid": "3cfc0196db1b30ae",
       "colour": "#00937A",
       "detail_checked": 4,
       "category": "other",
@@ -3308,8 +2814,27 @@
       "category": "film-cinema",
       "tags": [
         "evening"
-      ],
-      "stale": true
+      ]
+    },
+    {
+      "title": "Bex Burch 'As Yet Untitled'",
+      "start": "2026-12-11T21:15:00+01:00",
+      "end": null,
+      "all_day": false,
+      "location": "",
+      "description": "11 Bex Burch 'As Yet Untitled'",
+      "url": "https://anderlecht.be/fr/agenda/bex-burch-yet-untitled",
+      "image": null,
+      "source": "Anderlecht (commune agenda)",
+      "price_min": null,
+      "price_max": null,
+      "uid": "dfcc12e58ff395ed",
+      "colour": "#8A7500",
+      "detail_checked": 4,
+      "category": "other",
+      "tags": [
+        "evening"
+      ]
     },
     {
       "title": "Une traversée (Cie Tchaïka)",
@@ -3567,6 +3092,24 @@
       "tags": []
     },
     {
+      "title": "Kasba Houariyat 12 déc 2026 Concerts Pop / Rock / Pop-Rock Le Senghor Etterbeek - Bruxelles Le cœur battant, de la médina de Marrakech arr",
+      "start": "2026-12-12T00:00:00+01:00",
+      "end": null,
+      "all_day": true,
+      "location": "Le Senghor, Chaussée de Wavre 366, 1040 Etterbeek, Bruxelles, Belgique, Etterbeek",
+      "description": "Kasba Houariyat 12 déc 2026 Concerts Pop / Rock / Pop-Rock Le Senghor Etterbeek - Bruxelles Le cœur battant, de la médina de Marrakech arrive sur scène. Né au sein de la kasbah, ce groupe 100 % féminin joue ensemble depuis près de dix ans. Mariages, festivals, grands événements, Kasba Houari",
+      "url": "https://www.out.be/fr/evenements/224096_kasba-houariyat.html",
+      "image": "https://www.out.be/assets/img/logo-outbe.svg",
+      "source": "Out.be",
+      "price_min": null,
+      "price_max": null,
+      "uid": "0f96751886d77d1e",
+      "colour": "#8A7500",
+      "detail_checked": 4,
+      "category": "music",
+      "tags": []
+    },
+    {
       "title": "12 déc",
       "start": "2026-12-12T00:00:00+01:00",
       "end": null,
@@ -3716,6 +3259,42 @@
       "tags": []
     },
     {
+      "title": "Visite des Musées Maison d'Erasme & Béguinage",
+      "start": "2026-12-12T11:00:00+01:00",
+      "end": null,
+      "all_day": false,
+      "location": "",
+      "description": "12 Visite des Musées Maison d'Erasme & Béguinage",
+      "url": "https://anderlecht.be/fr/agenda/visite-des-musees-maison-d-erasme-beguinage",
+      "image": null,
+      "source": "Anderlecht (commune agenda)",
+      "price_min": null,
+      "price_max": null,
+      "uid": "6f803f03dbab8319",
+      "colour": "#8A7500",
+      "detail_checked": 4,
+      "category": "other",
+      "tags": []
+    },
+    {
+      "title": "Go Away Sorrow of the World - Robbert&Frank Frank&Robbert",
+      "start": "2026-12-12T11:00:00+01:00",
+      "end": null,
+      "all_day": false,
+      "location": "",
+      "description": "12 Go Away Sorrow of the World - Robbert&Frank Frank&Robbert",
+      "url": "https://anderlecht.be/fr/agenda/go-away-sorrow-world-robbertfrank-frankrobbert",
+      "image": null,
+      "source": "Anderlecht (commune agenda)",
+      "price_min": null,
+      "price_max": null,
+      "uid": "386876c6cbe27a92",
+      "colour": "#8A7500",
+      "detail_checked": 4,
+      "category": "other",
+      "tags": []
+    },
+    {
       "title": "Vertelspel",
       "start": "2026-12-12T11:30:00+01:00",
       "end": null,
@@ -3749,8 +3328,7 @@
       "colour": "#1B6FE0",
       "detail_checked": 4,
       "category": "film-cinema",
-      "tags": [],
-      "stale": true
+      "tags": []
     },
     {
       "title": "La Gradiva",
@@ -3768,8 +3346,7 @@
       "colour": "#1B6FE0",
       "detail_checked": 4,
       "category": "film-cinema",
-      "tags": [],
-      "stale": true
+      "tags": []
     },
     {
       "title": "Solah + Daisy Gual",
@@ -3823,6 +3400,26 @@
       "colour": "#00937A",
       "detail_checked": 4,
       "category": "other",
+      "tags": [
+        "evening"
+      ]
+    },
+    {
+      "title": "Fjord",
+      "start": "2026-12-12T18:25:00+01:00",
+      "end": null,
+      "all_day": false,
+      "location": "Flagey, Flagey",
+      "description": "Fjord Sat 12 Dec - Fri 1 Jan Studio 5 cinema new release € 7,00–€ 10,50 dates dates Sat 12 Dec 18:25 tickets Sun 13 Dec 20:40 tickets Fri 18 Dec 18:15 tickets Sat 19 Dec 14:00 tickets Mon 21 Dec 14:00 tickets Wed 23 Dec 16:30 tickets Sat 26 Dec 21:15 tickets Fri 1 Jan 15:00 tickets Wed 9 Dec 20:30 P",
+      "url": "https://www.flagey.be/en/agenda/fjord-5qr9",
+      "image": null,
+      "source": "Flagey",
+      "price_min": 7.0,
+      "price_max": 10.5,
+      "uid": "9cbe049d83b21f7e",
+      "colour": "#1B6FE0",
+      "detail_checked": 4,
+      "category": "film-cinema",
       "tags": [
         "evening"
       ]
@@ -3940,8 +3537,7 @@
       "category": "film-cinema",
       "tags": [
         "evening"
-      ],
-      "stale": true
+      ]
     },
     {
       "title": "ILLEGAAL DJIPSIES #15 - BIRTHDAYZ EDITION",
@@ -4015,24 +3611,6 @@
       "price_max": 15.0,
       "uid": "b42b7ad7bd57191d",
       "colour": "#7B49D6",
-      "detail_checked": 4,
-      "category": "other",
-      "tags": []
-    },
-    {
-      "title": "Restless Stones - Ellen Vermeulen",
-      "start": "2026-12-13T00:00:00+01:00",
-      "end": null,
-      "all_day": true,
-      "location": "",
-      "description": "Restless Stones - Ellen Vermeulen Sold out Cancelled Postponed Last Tickets Films New release In the presence of the director Restless Stones - Ellen Vermeulen Now → 13 Dec.'26 From 8 €",
-      "url": "https://www.bozar.be/en/calendar/restless-stones-ellen-vermeulen",
-      "image": "https://www.bozar.be/sites/default/files/styles/open_graph_style/public/media/images/Bozarlogo_1200x630px.png?h=ec041e41&itok=DFgMlSMT",
-      "source": "BOZAR",
-      "price_min": 8.0,
-      "price_max": 8.0,
-      "uid": "01ebe09a314888e4",
-      "colour": "#00937A",
       "detail_checked": 4,
       "category": "other",
       "tags": []
@@ -4221,8 +3799,7 @@
       "colour": "#1B6FE0",
       "detail_checked": 4,
       "category": "film-cinema",
-      "tags": [],
-      "stale": true
+      "tags": []
     },
     {
       "title": "Sunday Electronics Workshop 038",
@@ -4297,6 +3874,64 @@
       "tags": []
     },
     {
+      "title": "Du Fioul dans les Artères",
+      "start": "2026-12-13T16:40:00+01:00",
+      "end": null,
+      "all_day": false,
+      "location": "Flagey, Flagey",
+      "description": "Du Fioul dans les Artères Sun 13 Dec - Wed 23 Dec Studio 5 cinema new release € 7,00–€ 10,50 dates dates Sun 13 Dec 16:40 tickets Sat 19 Dec 16:45 tickets Wed 23 Dec 19:15 tickets Wed 2 Dec 21:05 Past event Fri 4 Dec 17:00 Past event Sun 6 Dec 18:40 Past event Thu 10 Dec 21:15 Past event",
+      "url": "https://www.flagey.be/en/agenda/du-fioul-dans-les-arteres-zpmg",
+      "image": null,
+      "source": "Flagey",
+      "price_min": 7.0,
+      "price_max": 10.5,
+      "uid": "30b4f409b3bc8882",
+      "colour": "#1B6FE0",
+      "detail_checked": 4,
+      "category": "film-cinema",
+      "tags": []
+    },
+    {
+      "title": "dans 3 jours Soutien Ste Acab Dimanche 13 décembre 2026 à 17:00 Bruxelles - 1000",
+      "start": "2026-12-13T17:00:00+01:00",
+      "end": null,
+      "all_day": false,
+      "location": "Bruxelles, 117 Rue Terre-Neuve - Nieuwland, Bruxelles",
+      "description": "dans 3 jours Soutien Ste Acab Dimanche 13 décembre 2026 à 17:00 Bruxelles - 1000",
+      "url": "https://protestbase.be/event/03d6892d-3105-4c0a-9ed8-3da1afca1ea5",
+      "image": "https://protestbase.be/og.jpg",
+      "source": "Protestbase Bruxelles",
+      "price_min": null,
+      "price_max": null,
+      "uid": "9227f4586d436182",
+      "colour": "#E07A00",
+      "detail_checked": 4,
+      "category": "other",
+      "tags": [
+        "evening"
+      ]
+    },
+    {
+      "title": "dans 3 jours Soutien AG La Qafa Dimanche 13 décembre 2026 à 17:00 Forest - 1190",
+      "start": "2026-12-13T17:00:00+01:00",
+      "end": null,
+      "all_day": false,
+      "location": "Forest, 145 Avenue Wielemans Ceuppens - Wielemans Ceuppenslaan, Forest",
+      "description": "dans 3 jours Soutien AG La Qafa Dimanche 13 décembre 2026 à 17:00 Forest - 1190",
+      "url": "https://protestbase.be/event/a54c396b-7ab2-49a8-b842-7e05cb380eb0",
+      "image": "https://protestbase.be/og.jpg",
+      "source": "Protestbase Bruxelles",
+      "price_min": null,
+      "price_max": null,
+      "uid": "2d3578a85182ff2e",
+      "colour": "#E07A00",
+      "detail_checked": 4,
+      "category": "other",
+      "tags": [
+        "evening"
+      ]
+    },
+    {
       "title": "On vous croit",
       "start": "2026-12-13T18:00:00+01:00",
       "end": null,
@@ -4335,8 +3970,7 @@
       "category": "film-cinema",
       "tags": [
         "evening"
-      ],
-      "stale": true
+      ]
     },
     {
       "title": "Retrouvailles",
@@ -4413,24 +4047,6 @@
       "tags": [
         "evening"
       ]
-    },
-    {
-      "title": "A beginner's guide to Charles Mingus door Guy Peters 14 déc 2026 Concerts Pop / Rock / Pop-Rock Ancienne Belgique (AB) Bruxelles - Bruxell",
-      "start": "2026-12-14T00:00:00+01:00",
-      "end": null,
-      "all_day": true,
-      "location": "Ancienne Belgique, 110 Boulevard Anspachlaan, 1000 Bruxelles, Bruxelles, Belgique, 1000 Bruxelles, Bruxelles, Belgique, Bruxelles",
-      "description": "A beginner's guide to Charles Mingus door Guy Peters 14 déc 2026 Concerts Pop / Rock / Pop-Rock Ancienne Belgique (AB) Bruxelles - Bruxelles La conférence se déroulera en néerlandais.",
-      "url": "https://www.out.be/fr/evenements/223188_a-beginner-s-guide-to-charles-mingus-door-guy-peters.html",
-      "image": "https://www.out.be/assets/img/logo-outbe.svg",
-      "source": "Out.be",
-      "price_min": 14.0,
-      "price_max": 14.0,
-      "uid": "50f06e52fe3435a8",
-      "colour": "#8A7500",
-      "detail_checked": 4,
-      "category": "talks-discussions",
-      "tags": []
     },
     {
       "title": "Ateliers Altérité (Collectif Sanguin) - writing course",
@@ -4559,18 +4175,56 @@
       "tags_llm_done": true
     },
     {
-      "title": "Les Grands Ducs de Patrice Leconte et Serge Frydman 15 déc 31 déc Théatre / Spectacles Centre Culturel d'Uccle - CCU Uccle - Bruxelles Tro",
+      "title": "Humanité du soin - Ôdewa",
+      "start": "2026-12-15T00:00:00+01:00",
+      "end": null,
+      "all_day": false,
+      "location": "",
+      "description": "Humanité du soin - Ôdewa mar 15/12 - 00:00 Exposition",
+      "url": "http://forest.brussels/fr/agenda/exposition/2026/humanite-du-soin-odewa",
+      "image": null,
+      "source": "Forest (commune agenda)",
+      "price_min": null,
+      "price_max": null,
+      "uid": "094fad9f1c3c45a5",
+      "colour": "#7B49D6",
+      "detail_checked": 4,
+      "category": "culture-arts",
+      "tags": [
+        "late-night"
+      ]
+    },
+    {
+      "title": "Grigory Sokolov 15 déc 2026 Concerts Classique / Contemporain / Baroque / Carillons Palais des Beaux-Arts de Bruxelles - Bozar Bruxelles -",
       "start": "2026-12-15T00:00:00+01:00",
       "end": null,
       "all_day": true,
-      "location": "Centre Culturel d'Uccle - CCU, 47 Rue Rouge, 1180 Uccle, Bruxelles, Belgique, Uccle",
-      "description": "Les Grands Ducs de Patrice Leconte et Serge Frydman 15 déc 31 déc Théatre / Spectacles Centre Culturel d'Uccle - CCU Uccle - Bruxelles Trois acteurs sur la touche entreprennent une tournée théâtrale pleine d’imprévus et de rebondissements. Georges Cox, Victor Vialat et Eddie Carpentier sont de vie",
-      "url": "https://www.out.be/fr/evenements/210789_les-grands-ducs-de-patrice-leconte-et-serge-frydman.html",
+      "location": "Palais des Beaux-Arts de Bruxelles - Bozar, Rue Ravenstein 23, 1000 Bruxelles, Belgique, Bruxelles",
+      "description": "Grigory Sokolov 15 déc 2026 Concerts Classique / Contemporain / Baroque / Carillons Palais des Beaux-Arts de Bruxelles - Bozar Bruxelles - Bruxelles Heureusement, il existe encore des certitudes dans la vie. Et dans le domaine pianistique, Grigory Sokolov en est une. Le maestro russe est une légen",
+      "url": "https://www.out.be/fr/evenements/220241_grigory-sokolov.html",
       "image": "https://www.out.be/assets/img/logo-outbe.svg",
       "source": "Out.be",
       "price_min": null,
       "price_max": null,
-      "uid": "880046f329277e4c",
+      "uid": "950c2c0c8ecb1595",
+      "colour": "#8A7500",
+      "detail_checked": 4,
+      "category": "music",
+      "tags": []
+    },
+    {
+      "title": "Comme les gens qui ont peur de l'eau 15 déc 2026 Théatre / Spectacles La Roseraie Uccle - Bruxelles Avez-vous peur de l'eau ? Des araignée",
+      "start": "2026-12-15T00:00:00+01:00",
+      "end": null,
+      "all_day": true,
+      "location": "La Roseraie, Chau. d'Alsemberg 1299, 1180 Uccle, Belgique, 1180 Uccle, Bruxelles, Belgique, Uccle",
+      "description": "Comme les gens qui ont peur de l'eau 15 déc 2026 Théatre / Spectacles La Roseraie Uccle - Bruxelles Avez-vous peur de l'eau ? Des araignées ? Des pigeons ? Et le gaz, vous l'avez coupé ? Et si vous alliez louper votre vie ? Oubliez vos angoisses et prenez le temps de rire de vos peurs quotidiennes",
+      "url": "https://www.out.be/fr/evenements/226971_comme-les-gens-qui-ont-peur-de-l-eau.html",
+      "image": "https://www.out.be/assets/img/logo-outbe.svg",
+      "source": "Out.be",
+      "price_min": null,
+      "price_max": null,
+      "uid": "e5eac7533a03806f",
       "colour": "#8A7500",
       "detail_checked": 4,
       "category": "culture-arts",
@@ -4721,24 +4375,6 @@
       "tags_llm_done": true
     },
     {
-      "title": "La Parabole du Seum • Rébecca Chaillon 16 déc 19 déc Théatre / Spectacles Théâtre National Wallonie-Bruxelles Bruxelles - Bruxelles Face à",
-      "start": "2026-12-16T00:00:00+01:00",
-      "end": null,
-      "all_day": true,
-      "location": "Théâtre National, Boulevard Emile Jacqmain, 111-115, 1000 Bruxelles, Bruxelles, Belgique, Bruxelles",
-      "description": "La Parabole du Seum • Rébecca Chaillon 16 déc 19 déc Théatre / Spectacles Théâtre National Wallonie-Bruxelles Bruxelles - Bruxelles Face à la fascisation galopante du monde, Rébecca Chaillon insuffle un nouvel imaginaire avec une fable de science-fiction où survie rime avec magie. Après Plutôt vom",
-      "url": "https://www.out.be/fr/evenements/211996_la-parabole-du-seum-rebecca-chaillon.html",
-      "image": "https://www.out.be/assets/img/logo-outbe.svg",
-      "source": "Out.be",
-      "price_min": null,
-      "price_max": null,
-      "uid": "2ecff7e65a5e3cc1",
-      "colour": "#8A7500",
-      "detail_checked": 4,
-      "category": "culture-arts",
-      "tags": []
-    },
-    {
       "title": "Dec 16 LINOCUT - ON FABRICS Ixelles , Belgium Cours régulier Get Tickets",
       "start": "2026-12-16T00:00:00+01:00",
       "end": null,
@@ -4752,6 +4388,24 @@
       "price_max": 40.0,
       "uid": "08ba6faaf3274519",
       "colour": "#1B6FE0",
+      "detail_checked": 4,
+      "category": "other",
+      "tags": []
+    },
+    {
+      "title": "dans 6 jours Apprendre Rights to the city: Counter expo @Beguinage (contre Canal) Mercredi 16 décembre 2026 à 11:00 Bruxelles - 1000",
+      "start": "2026-12-16T11:00:00+01:00",
+      "end": null,
+      "all_day": false,
+      "location": "Bruxelles, Begijnhof, Bruxelles",
+      "description": "dans 6 jours Apprendre Rights to the city: Counter expo @Beguinage (contre Canal) Mercredi 16 décembre 2026 à 11:00 Bruxelles - 1000",
+      "url": "https://protestbase.be/event/1eda9b00-76ea-48b1-8beb-a5db34e52e78",
+      "image": "https://protestbase.be/og.jpg",
+      "source": "Protestbase Bruxelles",
+      "price_min": null,
+      "price_max": null,
+      "uid": "14e305e6ecb1441d",
+      "colour": "#E07A00",
       "detail_checked": 4,
       "category": "other",
       "tags": []
@@ -4786,6 +4440,26 @@
       "tags_llm_done": true
     },
     {
+      "title": "La Bola Negra",
+      "start": "2026-12-16T17:30:00+01:00",
+      "end": null,
+      "all_day": false,
+      "location": "Flagey, Flagey",
+      "description": "La Bola Negra Wed 16 Dec - Sat 2 Jan Studio 5 cinema € 7,00–€ 10,50 dates dates Wed 16 Dec 17:30 tickets Fri 18 Dec 21:00 tickets Sun 20 Dec 20:30 tickets Tue 22 Dec 20:15 tickets Sat 26 Dec 16:00 tickets Mon 28 Dec 21:00 tickets Fri 1 Jan 20:30 tickets Sat 2 Jan 16:55 tickets",
+      "url": "https://www.flagey.be/en/agenda/la-bola-negra-q1sq",
+      "image": null,
+      "source": "Flagey",
+      "price_min": 7.0,
+      "price_max": 10.5,
+      "uid": "1291cf259ccaf4f2",
+      "colour": "#1B6FE0",
+      "detail_checked": 4,
+      "category": "film-cinema",
+      "tags": [
+        "evening"
+      ]
+    },
+    {
       "title": "Gathering: Back to la Bourse for Palestine!",
       "start": "2026-12-16T18:00:00+00:00",
       "end": "2026-12-16T19:00:00+00:00",
@@ -4808,6 +4482,26 @@
         "evening"
       ],
       "tags_llm_done": true
+    },
+    {
+      "title": "dans 6 jours Soutien J'ai deux passions - une bonne soupe et la révolution Mercredi 16 décembre 2026 à 18:00 Molenbeek-Saint-Jean - 1080",
+      "start": "2026-12-16T18:00:00+01:00",
+      "end": null,
+      "all_day": false,
+      "location": "Molenbeek-Saint-Jean, 2 Liverpoolstraat, Molenbeek-Saint-Jean",
+      "description": "dans 6 jours Soutien J'ai deux passions - une bonne soupe et la révolution Mercredi 16 décembre 2026 à 18:00 Molenbeek-Saint-Jean - 1080",
+      "url": "https://protestbase.be/event/c0b0833c-6afa-4c08-8afc-7c59b462d1d6",
+      "image": "https://protestbase.be/og.jpg",
+      "source": "Protestbase Bruxelles",
+      "price_min": null,
+      "price_max": null,
+      "uid": "54f28bcfe0806481",
+      "colour": "#E07A00",
+      "detail_checked": 4,
+      "category": "other",
+      "tags": [
+        "evening"
+      ]
     },
     {
       "title": "wo 16.12.26 19:00 Rébecca Chaillon La Parabole du Seum",
@@ -4889,6 +4583,24 @@
       "tags": []
     },
     {
+      "title": "SURVIVRE — Loubna Jaouhari Stand up jeudi 17 déc.",
+      "start": "2026-12-17T00:00:00+01:00",
+      "end": null,
+      "all_day": true,
+      "location": "",
+      "description": "SURVIVRE — Loubna Jaouhari Stand up jeudi 17 déc. Réserver",
+      "url": "https://lejacquesfranck.be/event/survivre-loubna-jaouhari/2026-12-17/",
+      "image": "https://lejacquesfranck.be/resources/assets/img/logo-og.png",
+      "source": "Le Jacques Franck",
+      "price_min": 33.0,
+      "price_max": 33.0,
+      "uid": "38863efe758ae5fd",
+      "colour": "#7B49D6",
+      "detail_checked": 4,
+      "category": "other",
+      "tags": []
+    },
+    {
       "title": "Free Workshop 01.10 17.12.2026 Cooking Workshop: Community In Residence",
       "start": "2026-12-17T11:00:00+01:00",
       "end": null,
@@ -4947,6 +4659,42 @@
       "tags": [
         "evening"
       ]
+    },
+    {
+      "title": "Plain Jane 17 déc 2026 Concerts Pop / Rock / Pop-Rock Ancienne Belgique (AB) Bruxelles - Bruxelles Un sourire rayonnant et une frange blon",
+      "start": "2026-12-17T00:00:00+01:00",
+      "end": null,
+      "all_day": true,
+      "location": "Ancienne Belgique, 110 Boulevard Anspachlaan, 1000 Bruxelles, Bruxelles, Belgique, 1000 Bruxelles, Bruxelles, Belgique, Bruxelles",
+      "description": "Plain Jane 17 déc 2026 Concerts Pop / Rock / Pop-Rock Ancienne Belgique (AB) Bruxelles - Bruxelles Un sourire rayonnant et une frange blonde intemporelle, PLAIN JANE incarne l'authenticité.Son inspiration puise dans ceux qui donnent une cadence particulière à sa vie : Fleetwood Mac, Chris Stapleto",
+      "url": "https://www.out.be/fr/evenements/209774_plain-jane.html",
+      "image": "https://www.out.be/assets/img/logo-outbe.svg",
+      "source": "Out.be",
+      "price_min": null,
+      "price_max": null,
+      "uid": "bd1cbd6f6acc0ffe",
+      "colour": "#8A7500",
+      "detail_checked": 4,
+      "category": "music",
+      "tags": []
+    },
+    {
+      "title": "Carrier - 33 17 déc 2026 Concerts Electronique Palais des Beaux-Arts de Bruxelles - Bozar Bruxelles - Bruxelles 33 Ce qui a commencé comme",
+      "start": "2026-12-17T00:00:00+01:00",
+      "end": null,
+      "all_day": true,
+      "location": "Palais des Beaux-Arts de Bruxelles - Bozar, Rue Ravenstein 23, 1000 Bruxelles, Belgique, Bruxelles",
+      "description": "Carrier - 33 17 déc 2026 Concerts Electronique Palais des Beaux-Arts de Bruxelles - Bozar Bruxelles - Bruxelles 33 Ce qui a commencé comme une collaboration artistique informelle autour du compositeur expérimental et performeur Billy Bultheel et de l'artiste, cinéaste et musicien Alexander Iezzi,",
+      "url": "https://www.out.be/fr/evenements/220245_carrier-33.html",
+      "image": "https://www.out.be/assets/img/logo-outbe.svg",
+      "source": "Out.be",
+      "price_min": null,
+      "price_max": null,
+      "uid": "751aa1a16b61c57b",
+      "colour": "#8A7500",
+      "detail_checked": 4,
+      "category": "music",
+      "tags": []
     },
     {
       "title": "Dec 17 LIFE DRAWING NIGHT Ixelles , Belgium Cours régulier Event Get Tickets",
@@ -5059,24 +4807,6 @@
       "tags": [
         "evening"
       ]
-    },
-    {
-      "title": "Herhalde queer text reading event",
-      "start": "2026-12-18T00:00:00+01:00",
-      "end": "2026-12-18T00:00:00+01:00",
-      "all_day": true,
-      "location": "",
-      "description": "<!-- wp:paragraph --> <p>More to be announced </p> <!-- /wp:paragraph --> <!-- wp:paragraph --> <p>Plus d'infos sur leurs réseaux :</p> <!-- /wp:paragraph --> <!-- wp:paragraph --> <p><a href=\"https://www.instagram.com/p/DYR4L2kjC3T/?img_index=5&exln=ajh3YnMzYmM0YXNi\">https://www.instagram.com/p/DYR4L2kjC3T/?img_index=5&exln=ajh3YnMzYmM0YXNi</a></p> <!-- /wp:paragraph --> <!-- wp:paragraph --> <p><a href=\"https://www.instagram.com/herhaldebxl\">https://www.instagram.com/herhaldebxl</a></p> <!-- /wp:paragraph --> <!-- wp:paragraph --> <div class=\"figure\"></div> <!-- /wp:paragraph -->",
-      "url": "https://chechette.be/events/herhalde-queer-text-reading-event/",
-      "image": null,
-      "source": "La Vieille Chéchette",
-      "price_min": null,
-      "price_max": null,
-      "uid": "8dd7b531d253afd7",
-      "colour": "#E8336D",
-      "detail_checked": 4,
-      "category": "other",
-      "tags": []
     },
     {
       "title": "18 décembre 2026",
@@ -5706,18 +5436,36 @@
       "tags": []
     },
     {
-      "title": "Consulter",
+      "title": "CONSULTER",
       "start": "2026-12-26T00:00:00+01:00",
       "end": null,
       "all_day": true,
       "location": "",
-      "description": "Publication institutionnelle Study on the payment attitudes of consumers in the euro area - SPACE 2026 Décembre 2026 Consulter",
-      "url": "https://www.financite.be/publication/study-payment-attitudes-consumers-euro-area-space-2026",
+      "description": "Etude Rapport sur l'investissement socialement responsable en Belgique 2026 Décembre 2026 CONSULTER",
+      "url": "https://www.financite.be/sites/default/files/references/images/Rapport%20ISR%202026.pdf",
       "image": null,
       "source": "Financité",
       "price_min": null,
       "price_max": null,
       "uid": "90159a0fed39b4d1",
+      "colour": "#00937A",
+      "detail_checked": 4,
+      "category": "other",
+      "tags": []
+    },
+    {
+      "title": "December 27",
+      "start": "2026-12-27T00:00:00+01:00",
+      "end": null,
+      "all_day": true,
+      "location": "",
+      "description": "December 27",
+      "url": "https://www.bozar.be/en/calendar?from=2027-12-01&to=2027-12-31",
+      "image": "https://www.bozar.be/sites/default/files/styles/open_graph_style/public/media/images/Bozarlogo_1200x630px.png?h=ec041e41&itok=DFgMlSMT",
+      "source": "BOZAR",
+      "price_min": null,
+      "price_max": null,
+      "uid": "43f016e73fbfb963",
       "colour": "#00937A",
       "detail_checked": 4,
       "category": "other",
@@ -6259,6 +6007,24 @@
       ]
     },
     {
+      "title": "Jan 13 FLORAL EMBROIDERY Ixelles , Belgium Atelier ponctuel Get Tickets",
+      "start": "2027-01-13T00:00:00+01:00",
+      "end": null,
+      "all_day": true,
+      "location": "",
+      "description": "Jan 13 FLORAL EMBROIDERY Ixelles , Belgium Atelier ponctuel Get Tickets",
+      "url": "https://www.craft-studios.be/en/event/floral-embroidery-371/register",
+      "image": "https://www.craft-studios.be/web/image/website/1/social_default_image",
+      "source": "Craft Studios",
+      "price_min": 30.0,
+      "price_max": 30.0,
+      "uid": "af4cb28fadea2491",
+      "colour": "#1B6FE0",
+      "detail_checked": 4,
+      "category": "workshops-creative",
+      "tags": []
+    },
+    {
       "title": "Pour un vieillissement digne",
       "start": "2027-01-14T08:00:00+01:00",
       "end": "2027-01-14T17:00:00+01:00",
@@ -6561,6 +6327,26 @@
       "tags": []
     },
     {
+      "title": "Surveillée et Punie Tickets",
+      "start": "2027-01-22T20:00:00+01:00",
+      "end": null,
+      "all_day": false,
+      "location": "Grande halle / Les Halles de Schaerbeek, rue Royale Sainte-Marie 22a 1030 Schaerbeek",
+      "description": "FRI 22 JAN 20:00 Surveillée et Punie Tickets",
+      "url": "https://www.halles.be/en/ap/2117-surveillee-et-punie-philippe-cyr-safia-nolin-theatre-prospero",
+      "image": "https://www.halles.be/en/image/og/image/1",
+      "source": "Halles de Schaerbeek",
+      "price_min": 11.0,
+      "price_max": 24.0,
+      "uid": "767c806f5b3aad00",
+      "colour": "#00937A",
+      "detail_checked": 4,
+      "category": "other",
+      "tags": [
+        "evening"
+      ]
+    },
+    {
       "title": "Fuse presents: Colin Benders (live all night long)",
       "start": "2027-01-23T00:00:00+01:00",
       "end": null,
@@ -6633,6 +6419,26 @@
       "tags": []
     },
     {
+      "title": "Surveillée et Punie Tickets",
+      "start": "2027-01-23T18:00:00+01:00",
+      "end": null,
+      "all_day": false,
+      "location": "Grande halle / Les Halles de Schaerbeek, rue Royale Sainte-Marie 22a 1030 Schaerbeek",
+      "description": "SAT 23 JAN 18:00 Surveillée et Punie Tickets",
+      "url": "https://www.halles.be/en/ap/2117-surveillee-et-punie-philippe-cyr-safia-nolin-theatre-prospero",
+      "image": "https://www.halles.be/en/image/og/image/1",
+      "source": "Halles de Schaerbeek",
+      "price_min": 11.0,
+      "price_max": 24.0,
+      "uid": "c190396bfdbb10ec",
+      "colour": "#00937A",
+      "detail_checked": 4,
+      "category": "other",
+      "tags": [
+        "evening"
+      ]
+    },
+    {
       "title": "Bulie Jordeaux RELEASE PARTY + Stephanie Lotion + Deep Triskell + Moli del Tro",
       "start": "2027-01-23T19:30:00+01:00",
       "end": null,
@@ -6670,24 +6476,6 @@
       "tags": [
         "evening"
       ]
-    },
-    {
-      "title": "Central. Never Alone",
-      "start": "2027-01-24T00:00:00+01:00",
-      "end": null,
-      "all_day": true,
-      "location": "",
-      "description": "Central. Never Alone Sold out Cancelled Postponed Last Tickets Exhibitions Architecture & Urbanism Central. Never Alone Now → 24 Jan.'27 From 10 €",
-      "url": "https://www.bozar.be/en/calendar/central-never-alone",
-      "image": "https://www.bozar.be/sites/default/files/styles/open_graph_style/public/media/images/Bozarlogo_1200x630px.png?h=ec041e41&itok=DFgMlSMT",
-      "source": "BOZAR",
-      "price_min": 10.0,
-      "price_max": 10.0,
-      "uid": "cd2ccbade6956f60",
-      "colour": "#00937A",
-      "detail_checked": 4,
-      "category": "culture-arts",
-      "tags": []
     },
     {
       "title": "Sunday Electronics Workshop 042",
@@ -6789,6 +6577,24 @@
       ]
     },
     {
+      "title": "January 27",
+      "start": "2027-01-27T00:00:00+01:00",
+      "end": null,
+      "all_day": true,
+      "location": "",
+      "description": "January 27",
+      "url": "https://www.bozar.be/en/calendar?from=2027-01-01&to=2027-01-31",
+      "image": "https://www.bozar.be/sites/default/files/styles/open_graph_style/public/media/images/Bozarlogo_1200x630px.png?h=ec041e41&itok=DFgMlSMT",
+      "source": "BOZAR",
+      "price_min": 8.0,
+      "price_max": 20.0,
+      "uid": "aeafd099d29b9571",
+      "colour": "#00937A",
+      "detail_checked": 4,
+      "category": "other",
+      "tags": []
+    },
+    {
       "title": "Soirée Stand-up",
       "start": "2027-01-27T19:30:00+01:00",
       "end": "2027-01-27T22:00:00+01:00",
@@ -6806,6 +6612,42 @@
       "tags": [
         "evening"
       ]
+    },
+    {
+      "title": "January 28",
+      "start": "2027-01-28T00:00:00+01:00",
+      "end": null,
+      "all_day": true,
+      "location": "",
+      "description": "January 28",
+      "url": "https://www.bozar.be/en/calendar?from=2028-01-01&to=2028-01-31",
+      "image": "https://www.bozar.be/sites/default/files/styles/open_graph_style/public/media/images/Bozarlogo_1200x630px.png?h=ec041e41&itok=DFgMlSMT",
+      "source": "BOZAR",
+      "price_min": null,
+      "price_max": null,
+      "uid": "f4561b7e9a79a980",
+      "colour": "#00937A",
+      "detail_checked": 4,
+      "category": "other",
+      "tags": []
+    },
+    {
+      "title": "Actu du 10 décembre 2026 , Bruxelles Les problèmes d’accès des personnes analphabètes aux services communaux bruxellois Petit déjeuner de la",
+      "start": "2027-01-28T09:00:00+01:00",
+      "end": null,
+      "all_day": false,
+      "location": "",
+      "description": "Actu du 10 décembre 2026 , Bruxelles Les problèmes d’accès des personnes analphabètes aux services communaux bruxellois Petit déjeuner de la recherche, le 28 janvier 2027 de 9h à 12h à Bruxelles Se rendre à la maison communale, y entrer et s’y orienter, trouver le bon service, prendre rendez-vous pa",
+      "url": "https://lire-et-ecrire.be/PetitDej",
+      "image": "https://lire-et-ecrire.be/IMG/logo/siteon0.png?1582567287",
+      "source": "Lire et Écrire",
+      "price_min": null,
+      "price_max": null,
+      "uid": "35c74316c6def53d",
+      "colour": "#0F8CA8",
+      "detail_checked": 4,
+      "category": "other",
+      "tags": []
     },
     {
       "title": "NextCloud hackathon and plugin workshops",
@@ -6989,42 +6831,6 @@
       "tags": [
         "evening"
       ]
-    },
-    {
-      "title": "Jean Brusselmans",
-      "start": "2027-01-31T00:00:00+01:00",
-      "end": null,
-      "all_day": true,
-      "location": "",
-      "description": "Jean Brusselmans Sold out Cancelled Postponed Last Tickets Exhibitions Modern Art Highly Recommended Jean Brusselmans Painter by Nature Now → 31 Jan.'27 From 20 €",
-      "url": "https://www.bozar.be/en/calendar/jean-brusselmans",
-      "image": "https://www.bozar.be/sites/default/files/styles/open_graph_style/public/media/images/Bozarlogo_1200x630px.png?h=ec041e41&itok=DFgMlSMT",
-      "source": "BOZAR",
-      "price_min": 20.0,
-      "price_max": 20.0,
-      "uid": "0e91b2f76b87adc6",
-      "colour": "#00937A",
-      "detail_checked": 4,
-      "category": "culture-arts",
-      "tags": []
-    },
-    {
-      "title": "Edith Dekyndt x Cristóbal Balenciaga",
-      "start": "2027-01-31T00:00:00+01:00",
-      "end": null,
-      "all_day": true,
-      "location": "",
-      "description": "Edith Dekyndt x Cristóbal Balenciaga Sold out Cancelled Postponed Last Tickets Exhibitions Contemporary Art Highly Recommended Edith Dekyndt x Cristóbal Balenciaga The Fabric Decides Now → 31 Jan.'27 From 10 €",
-      "url": "https://www.bozar.be/en/calendar/edith-dekyndt-x-cristobal-balenciaga",
-      "image": "https://www.bozar.be/sites/default/files/styles/open_graph_style/public/media/images/Bozarlogo_1200x630px.png?h=ec041e41&itok=DFgMlSMT",
-      "source": "BOZAR",
-      "price_min": 10.0,
-      "price_max": 10.0,
-      "uid": "26f97ebdd93c84b6",
-      "colour": "#00937A",
-      "detail_checked": 4,
-      "category": "culture-arts",
-      "tags": []
     },
     {
       "title": "Sunday Electronics Workshop 043 - CANCELLED",
@@ -7867,6 +7673,24 @@
       "tags": []
     },
     {
+      "title": "February 27",
+      "start": "2027-02-27T00:00:00+01:00",
+      "end": null,
+      "all_day": true,
+      "location": "",
+      "description": "February 27",
+      "url": "https://www.bozar.be/en/calendar?from=2027-02-01&to=2027-02-28",
+      "image": "https://www.bozar.be/sites/default/files/styles/open_graph_style/public/media/images/Bozarlogo_1200x630px.png?h=ec041e41&itok=DFgMlSMT",
+      "source": "BOZAR",
+      "price_min": 8.0,
+      "price_max": 22.0,
+      "uid": "65fef12b0061e79f",
+      "colour": "#00937A",
+      "detail_checked": 4,
+      "category": "other",
+      "tags": []
+    },
+    {
       "title": "Hors ligne",
       "start": "2027-02-27T11:00:00+01:00",
       "end": "2027-02-27T14:00:00+01:00",
@@ -7880,6 +7704,24 @@
       "price_max": null,
       "uid": "4d8dabaee8b300ec",
       "colour": "#7B49D6",
+      "category": "other",
+      "tags": []
+    },
+    {
+      "title": "February 28",
+      "start": "2027-02-28T00:00:00+01:00",
+      "end": null,
+      "all_day": true,
+      "location": "",
+      "description": "February 28",
+      "url": "https://www.bozar.be/en/calendar?from=2028-02-01&to=2028-02-29",
+      "image": "https://www.bozar.be/sites/default/files/styles/open_graph_style/public/media/images/Bozarlogo_1200x630px.png?h=ec041e41&itok=DFgMlSMT",
+      "source": "BOZAR",
+      "price_min": null,
+      "price_max": null,
+      "uid": "25381474e2eeade1",
+      "colour": "#00937A",
+      "detail_checked": 4,
       "category": "other",
       "tags": []
     },
@@ -7955,24 +7797,6 @@
       "colour": "#E8336D",
       "detail_checked": 4,
       "category": "other",
-      "tags": []
-    },
-    {
-      "title": "Accès aux personnes à mobilité réduite Spécial adultes Spécial familles Spécial enfants Spécial étudiants Be Witness - Concert de louange -",
-      "start": "2027-03-06T00:00:00+01:00",
-      "end": null,
-      "all_day": true,
-      "location": "",
-      "description": "Accès aux personnes à mobilité réduite Spécial adultes Spécial familles Spécial enfants Spécial étudiants Be Witness - Concert de louange - Spécial Noël 06 mars 2027 Concerts Chanson française Eglise Saint-Joseph La Louvière - Hainaut Invitez vos amis et familles pour des moments inoubliables dans",
-      "url": "https://www.out.be/fr/evenements/222033_be-witness-concert-de-louange-special-noel.html",
-      "image": "https://www.out.be/assets/img/logo-outbe.svg",
-      "source": "Out.be",
-      "price_min": 12.0,
-      "price_max": 15.0,
-      "uid": "10e4da4efe41b1d2",
-      "colour": "#8A7500",
-      "detail_checked": 4,
-      "category": "family-children",
       "tags": []
     },
     {
@@ -8332,6 +8156,59 @@
       "tags": []
     },
     {
+      "title": "March 27",
+      "start": "2027-03-27T00:00:00+01:00",
+      "end": null,
+      "all_day": true,
+      "location": "",
+      "description": "March 27",
+      "url": "https://www.bozar.be/en/calendar?from=2027-03-01&to=2027-03-31",
+      "image": "https://www.bozar.be/sites/default/files/styles/open_graph_style/public/media/images/Bozarlogo_1200x630px.png?h=ec041e41&itok=DFgMlSMT",
+      "source": "BOZAR",
+      "price_min": 8.0,
+      "price_max": 32.0,
+      "uid": "c568f3b2a9dafaa7",
+      "colour": "#00937A",
+      "detail_checked": 4,
+      "category": "other",
+      "tags": []
+    },
+    {
+      "title": "Hors ligne",
+      "start": "2027-03-27T11:00:00+01:00",
+      "end": "2027-03-27T14:00:00+01:00",
+      "all_day": false,
+      "location": "Maison poème, Rue d'Écosse 30, 1060 Saint-Gilles",
+      "description": "",
+      "url": "https://maisonpoeme.be/",
+      "image": "https://maisonpoeme.be/wp-content/uploads/2026/11/hors-ligne-dec-2026-1024x1024.png",
+      "source": "Maison Poème",
+      "price_min": null,
+      "price_max": null,
+      "uid": "410e8e2ad122899b",
+      "colour": "#7B49D6",
+      "category": "other",
+      "tags": []
+    },
+    {
+      "title": "March 28",
+      "start": "2027-03-28T00:00:00+01:00",
+      "end": null,
+      "all_day": true,
+      "location": "",
+      "description": "March 28",
+      "url": "https://www.bozar.be/en/calendar?from=2028-03-01&to=2028-03-31",
+      "image": "https://www.bozar.be/sites/default/files/styles/open_graph_style/public/media/images/Bozarlogo_1200x630px.png?h=ec041e41&itok=DFgMlSMT",
+      "source": "BOZAR",
+      "price_min": null,
+      "price_max": null,
+      "uid": "2ed7777d49457a35",
+      "colour": "#00937A",
+      "detail_checked": 4,
+      "category": "other",
+      "tags": []
+    },
+    {
       "title": "Sunday Electronics Workshop 051",
       "start": "2027-03-28T14:00:00+02:00",
       "end": "2027-03-28T20:00:00+02:00",
@@ -8348,6 +8225,44 @@
       "detail_checked": 4,
       "category": "workshops-creative",
       "tags": []
+    },
+    {
+      "title": "Autour de White Spirit",
+      "start": "2027-03-29T18:00:00+02:00",
+      "end": "2027-03-29T20:00:00+02:00",
+      "all_day": false,
+      "location": "Maison poème, Rue d'Écosse 30, 1060 Saint-Gilles",
+      "description": "Un cercle de lecture animé par Mélanie Godin autour de White Spirit, présenté en lecture-spectacle le soir même. Ces nouveaux rendez-vous se veulent être autant d’instants chaleureux, où l’on vient partager ses pensées, apprendre des autres et discuter autour du livre en lien avec la programmation de la Maison poème. Un cercle de mots et […]",
+      "url": "https://maisonpoeme.be/",
+      "image": "https://maisonpoeme.be/wp-content/uploads/2026/01/dessin-Lila--1024x1024.jpg",
+      "source": "Maison Poème",
+      "price_min": null,
+      "price_max": null,
+      "uid": "78f033c621d345ae",
+      "colour": "#7B49D6",
+      "category": "culture-arts",
+      "tags": [
+        "evening"
+      ]
+    },
+    {
+      "title": "White Spirit",
+      "start": "2027-03-29T19:30:00+02:00",
+      "end": "2027-03-29T22:00:00+02:00",
+      "all_day": false,
+      "location": "Maison poème, Rue d'Écosse 30, 1060 Saint-Gilles",
+      "description": "Six autrices à la plume engagée et sensible, incisive et complexe. Certaines sont françaises ou doubles nationales, avec des familles issues de l’immigration ou des diasporas. D’autres viennent de pays colonisés par la France. Chacune a un rapport particulier à ce pays, à sa culture et à sa langue. Toutes connaissent la discrimination, la charge raciale et l’influence systémique […]",
+      "url": "https://maisonpoeme.be/",
+      "image": "https://maisonpoeme.be/wp-content/uploads/2026/12/WS-2©HeleneHarder-carre-1024x1024.jpg",
+      "source": "Maison Poème",
+      "price_min": null,
+      "price_max": null,
+      "uid": "cc1843c04e913178",
+      "colour": "#7B49D6",
+      "category": "family-children",
+      "tags": [
+        "evening"
+      ]
     },
     {
       "title": "Hors les murs Saison 26-27 30 mars — 3 avr. 2027 LES HÉROÏDES Compagnie Brutaflor Découvrir",
@@ -8441,7 +8356,8 @@
       "colour": "#C0392B",
       "detail_checked": 4,
       "category": "markets-fairs",
-      "tags": []
+      "tags": [],
+      "stale": true
     },
     {
       "title": "TechTuesday 881",
@@ -8502,6 +8418,24 @@
       "tags": [
         "recurring"
       ]
+    },
+    {
+      "title": "Open Coworking Day: Join and Cowork on Your Projects",
+      "start": "2027-04-09T09:30:00+02:00",
+      "end": "2027-04-09T18:00:00+02:00",
+      "all_day": false,
+      "location": "HSBXL",
+      "description": "https://hsbxl.be/events/open-coworking-day/187/",
+      "url": "https://hsbxl.be/events/open-coworking-day/187/",
+      "image": null,
+      "source": "Hackerspace Brussels (HSBXL)",
+      "price_min": null,
+      "price_max": null,
+      "uid": "92458f96a0a00cc0",
+      "colour": "#E8336D",
+      "detail_checked": 4,
+      "category": "other",
+      "tags": []
     }
   ]
 }
