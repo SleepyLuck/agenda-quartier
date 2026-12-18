@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18T11:59:39.919359+01:00",
+  "generated": "2026-12-18T21:27:26.860256+01:00",
   "timezone": "Europe/Brussels",
   "sources": [
     {
@@ -151,7 +151,7 @@
       "url": "https://www.senghor.be/agenda/",
       "colour": "#E8336D",
       "count": 8,
-      "method": "browser",
+      "method": "none",
       "stale": true,
       "last_ok": "2026-10-03"
     },
@@ -159,10 +159,10 @@
       "name": "Flagey",
       "url": "https://www.flagey.be/agenda",
       "colour": "#1B6FE0",
-      "count": 12,
-      "method": "none",
-      "stale": true,
-      "last_ok": "2026-12-17"
+      "count": 14,
+      "method": "recipe",
+      "stale": false,
+      "last_ok": "2026-12-18"
     },
     {
       "name": "BOZAR",
@@ -186,9 +186,9 @@
       "name": "Kaaitheater",
       "url": "https://kaaitheater.be/nl/agenda",
       "colour": "#7B49D6",
-      "count": 2,
+      "count": 0,
       "method": "recipe",
-      "stale": false,
+      "stale": true,
       "last_ok": "2026-12-18"
     },
     {
@@ -375,7 +375,7 @@
       "name": "Varia",
       "url": "https://varia.be/en",
       "colour": "#1B6FE0",
-      "count": 4,
+      "count": 5,
       "method": "recipe",
       "stale": false,
       "last_ok": "2026-12-18"
@@ -501,7 +501,7 @@
       "name": "Out.be",
       "url": "https://www.out.be/fr/",
       "colour": "#8A7500",
-      "count": 4,
+      "count": 7,
       "method": "recipe",
       "stale": false,
       "last_ok": "2026-12-18"
@@ -546,7 +546,7 @@
       "name": "CNCD-11.11.11",
       "url": "https://www.cncd.be/",
       "colour": "#7B49D6",
-      "count": 2,
+      "count": 3,
       "method": "recipe",
       "stale": false,
       "last_ok": "2026-12-18"
@@ -851,8 +851,8 @@
       "kept": 0,
       "carried": 0,
       "stale": true,
-      "error_class": "site",
-      "note": "browser: robots.txt disallows https://www.pianofabriek.be/activiteiten"
+      "error_class": "billing",
+      "note": "browser: 401 Unauthorized: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci9ojRKZzHLBw65nJxEm4\"}"
     },
     {
       "source": "La Tricoterie",
@@ -872,7 +872,7 @@
       "carried": 0,
       "stale": true,
       "error_class": "billing",
-      "note": "llm: 401 Unauthorized: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci94k86G5jHJRHmwZYkGU\"}"
+      "note": "llm: skipped (billing failure earlier this run)"
     },
     {
       "source": "Le Jacques Franck",
@@ -982,7 +982,7 @@
       "carried": 0,
       "stale": true,
       "error_class": "site",
-      "note": "impersonate: robots.txt disallows https://www.tenweyngaert.be/activiteiten"
+      "note": "impersonate: ModuleNotFoundError: No module named 'curl_cffi'"
     },
     {
       "source": "Park Poétik",
@@ -996,23 +996,23 @@
     },
     {
       "source": "Le Senghor",
-      "method": "browser",
-      "found": 9,
-      "kept": 0,
-      "carried": 8,
-      "stale": true,
-      "error_class": "",
-      "note": ""
-    },
-    {
-      "source": "Flagey",
       "method": "none",
       "found": 0,
       "kept": 0,
-      "carried": 12,
+      "carried": 8,
       "stale": true,
       "error_class": "billing",
-      "note": "llm: skipped (billing failure earlier this run)"
+      "note": "browser: jsonld/recipe empty, llm skipped (billing failure earlier this run)"
+    },
+    {
+      "source": "Flagey",
+      "method": "recipe",
+      "found": 14,
+      "kept": 14,
+      "carried": 0,
+      "stale": false,
+      "error_class": "",
+      "note": ""
     },
     {
       "source": "BOZAR",
@@ -1038,9 +1038,9 @@
       "source": "Kaaitheater",
       "method": "recipe",
       "found": 24,
-      "kept": 2,
+      "kept": 0,
       "carried": 0,
-      "stale": false,
+      "stale": true,
       "error_class": "",
       "note": ""
     },
@@ -1247,8 +1247,8 @@
     {
       "source": "Varia",
       "method": "recipe",
-      "found": 4,
-      "kept": 4,
+      "found": 5,
+      "kept": 5,
       "carried": 0,
       "stale": false,
       "error_class": "",
@@ -1388,7 +1388,7 @@
       "source": "Out.be",
       "method": "recipe",
       "found": 9,
-      "kept": 4,
+      "kept": 7,
       "carried": 0,
       "stale": false,
       "error_class": "",
@@ -1437,8 +1437,8 @@
     {
       "source": "CNCD-11.11.11",
       "method": "recipe",
-      "found": 13,
-      "kept": 2,
+      "found": 14,
+      "kept": 3,
       "carried": 0,
       "stale": false,
       "error_class": "",
@@ -1606,127 +1606,6 @@
       "tags_llm_done": true
     },
     {
-      "title": "Le Faux Soir",
-      "start": "2026-12-17T16:15:00+01:00",
-      "end": null,
-      "all_day": false,
-      "location": "Flagey, Flagey",
-      "description": "Le Faux Soir Thu 17 Dec - Wed 6 Jan Studio 5 cinema new release € 7,00–€ 10,50 dates dates Thu 17 Dec 16:15 tickets Sat 19 Dec 18:35 tickets Fri 25 Dec 18:00 tickets Mon 28 Dec 16:15 tickets Wed 6 Jan Not for sale Wed 2 Dec 16:30 Past event Fri 4 Dec 18:50 Past event Fri 11 Dec 18:45 Past event",
-      "url": "https://www.flagey.be/en/agenda/le-faux-soir-lzkh",
-      "image": null,
-      "source": "Flagey",
-      "price_min": 7.0,
-      "price_max": 10.5,
-      "uid": "9d55604502742200",
-      "colour": "#1B6FE0",
-      "detail_checked": 4,
-      "category": "film-cinema",
-      "tags": [],
-      "stale": true
-    },
-    {
-      "title": "Paper Tiger",
-      "start": "2026-12-17T18:50:00+01:00",
-      "end": null,
-      "all_day": false,
-      "location": "Flagey, Flagey",
-      "description": "Paper Tiger Thu 17 Dec - Tue 29 Dec Studio 5 cinema new release special screening € 7,00–€ 10,50 dates dates Thu 17 Dec 18:50 tickets Mon 21 Dec 19:05 tickets Tue 29 Dec 18:30 tickets Fri 20 Nov 19:00 Past event Premiere presented by the podcast ‘Les Filles qui en savaient trop’ Wed 25 Nov 19:00 Pas",
-      "url": "https://www.flagey.be/en/agenda/paper-tiger-syh5",
-      "image": null,
-      "source": "Flagey",
-      "price_min": 7.0,
-      "price_max": 10.5,
-      "uid": "e1ac96552abe20e0",
-      "colour": "#1B6FE0",
-      "detail_checked": 4,
-      "category": "film-cinema",
-      "tags": [
-        "evening"
-      ],
-      "stale": true
-    },
-    {
-      "title": "BOOK LAUNCH: There Is a Crack in Everything",
-      "start": "2026-12-17T19:00:00+01:00",
-      "end": null,
-      "all_day": false,
-      "location": "",
-      "description": "BOOK LAUNCH: There Is a Crack in Everything jeu 17/12 - 19:00 Divers",
-      "url": "http://forest.brussels/fr/agenda/divers/2026/book-launch-there-is-a-crack-in-everything",
-      "image": null,
-      "source": "Forest (commune agenda)",
-      "price_min": 25.0,
-      "price_max": 25.0,
-      "uid": "e236654d76e45b36",
-      "colour": "#7B49D6",
-      "detail_checked": 4,
-      "category": "other",
-      "tags": [
-        "evening"
-      ]
-    },
-    {
-      "title": "do 17.12.26 20:00 Rébecca Chaillon La Parabole du Seum",
-      "start": "2026-12-17T20:00:00+01:00",
-      "end": null,
-      "all_day": false,
-      "location": "Théâtre National, Emile Jacqmainlaan 111-115, Bruxelles",
-      "description": "do 17.12.26 20:00 Rébecca Chaillon La Parabole du Seum theater Théâtre National",
-      "url": "https://kaaitheater.be/nl/agenda/26-27/la-parabole-du-seum",
-      "image": null,
-      "source": "Kaaitheater",
-      "price_min": 20.0,
-      "price_max": 40.0,
-      "uid": "75dd5d3ba3c40e10",
-      "colour": "#7B49D6",
-      "detail_checked": 4,
-      "category": "culture-arts",
-      "tags": [
-        "evening"
-      ]
-    },
-    {
-      "title": "do 17.12.26 20:30 Khadija El Kharraz Alami SHRINE",
-      "start": "2026-12-17T20:30:00+01:00",
-      "end": null,
-      "all_day": false,
-      "location": "KVS BOX, Arduinkaai 7, Bruxelles",
-      "description": "do 17.12.26 20:30 Khadija El Kharraz Alami SHRINE theater KVS BOX",
-      "url": "https://kaaitheater.be/nl/agenda/26-27/shrine",
-      "image": null,
-      "source": "Kaaitheater",
-      "price_min": 14.0,
-      "price_max": 26.0,
-      "uid": "d61a043291240729",
-      "colour": "#7B49D6",
-      "detail_checked": 4,
-      "category": "culture-arts",
-      "tags": [
-        "evening"
-      ]
-    },
-    {
-      "title": "Dirty Dancing",
-      "start": "2026-12-17T21:00:00+01:00",
-      "end": null,
-      "all_day": false,
-      "location": "Flagey, Flagey",
-      "description": "Dirty Dancing Thu 17 Dec and Fri 25 Dec Studio 5 cinema cinema classics special screening € 7,00–€ 10,50 dates dates Thu 17 Dec 21:00 tickets Le ciné club des Sous-Entendu·e·s Fri 25 Dec 16:00 tickets",
-      "url": "https://www.flagey.be/en/agenda/dirty-dancing-nt7m",
-      "image": null,
-      "source": "Flagey",
-      "price_min": 7.0,
-      "price_max": 10.5,
-      "uid": "b2a37758b3dc8476",
-      "colour": "#1B6FE0",
-      "detail_checked": 4,
-      "category": "film-cinema",
-      "tags": [
-        "evening"
-      ],
-      "stale": true
-    },
-    {
       "title": "Fuse presents: Weval (DJ set) & NIKS",
       "start": "2026-12-18T00:00:00+01:00",
       "end": null,
@@ -1785,57 +1664,57 @@
       ]
     },
     {
-      "title": "Home Alone in Concert 18 déc 2026 Concerts Classique / Contemporain / Baroque / Carillons Forest National Forest - Bruxelles Home Alone in",
+      "title": "Noah Schmitz & Rafael Theissen 18 déc 2026 Concerts Classique / Contemporain / Baroque / Carillons Flagey Ixelles - Bruxelles Plus d'infor",
       "start": "2026-12-18T00:00:00+01:00",
       "end": null,
       "all_day": true,
-      "location": "Forest National, Av. Victor Rousseau 208, 1190 Forest, Belgique, Forest",
-      "description": "Home Alone in Concert 18 déc 2026 Concerts Classique / Contemporain / Baroque / Carillons Forest National Forest - Bruxelles Home Alone in Concert ramène le classique ultime de Noël sur grand écran. Lors de cette production festive, le film est projeté dans son intégralité, tandis que pas moins de",
-      "url": "https://www.out.be/fr/evenements/214458_home-alone-in-concert.html",
+      "location": "Flagey, Place Flagey Flageyplein, 1050 Ixelles, Bruxelles, Belgique, Ixelles",
+      "description": "Noah Schmitz & Rafael Theissen 18 déc 2026 Concerts Classique / Contemporain / Baroque / Carillons Flagey Ixelles - Bruxelles Plus d'informations bientôt...",
+      "url": "https://www.out.be/fr/evenements/212944_noah-schmitz-rafael-theissen.html",
       "image": "https://www.out.be/assets/img/logo-outbe.svg",
       "source": "Out.be",
-      "price_min": 100.0,
-      "price_max": 100.0,
-      "uid": "efb58386cdf50a7d",
+      "price_min": null,
+      "price_max": null,
+      "uid": "8c8772cd9b0cc0b2",
       "colour": "#8A7500",
       "detail_checked": 4,
       "category": "music",
       "tags": []
     },
     {
-      "title": "Dec 18 Sold Out LEATHER NOTEBOOK COVER Ixelles , Belgium Atelier ponctuel Event Sold Out Event Info",
+      "title": "Sassy Cabaret de Noël 18 déc 19 déc Théatre / Spectacles Performances Le 140 Schaerbeek - Bruxelles Ce qui est sûr c’est que Scroodgez est",
       "start": "2026-12-18T00:00:00+01:00",
       "end": null,
       "all_day": true,
-      "location": "",
-      "description": "Dec 18 Sold Out LEATHER NOTEBOOK COVER Ixelles , Belgium Atelier ponctuel Event Sold Out Event Info",
-      "url": "https://www.craft-studios.be/en/event/leather-notebook-cover-348/register",
-      "image": "https://www.craft-studios.be/web/image/website/1/social_default_image",
-      "source": "Craft Studios",
+      "location": "Théâtre 140, 140 Avenue Eugène Plasky, 1030 Schaerbeek, Bruxelles, Belgique, Schaerbeek",
+      "description": "Sassy Cabaret de Noël 18 déc 19 déc Théatre / Spectacles Performances Le 140 Schaerbeek - Bruxelles Ce qui est sûr c’est que Scroodgez est égoïste, aigri, individualiste.Il n’aime pas Noël et a refusé toutes les invitations qu’on lui a fait. Il est seul le soir de Noël et des esprits viennent lui",
+      "url": "https://www.out.be/fr/evenements/215773_sassy-cabaret-de-noel.html",
+      "image": "https://www.out.be/assets/img/logo-outbe.svg",
+      "source": "Out.be",
       "price_min": null,
       "price_max": null,
-      "uid": "5bc60eb99a886d88",
-      "colour": "#1B6FE0",
+      "uid": "266c0e6398cfedbf",
+      "colour": "#8A7500",
       "detail_checked": 4,
-      "category": "workshops-creative",
+      "category": "culture-arts",
       "tags": []
     },
     {
-      "title": "Dec 18 LINOCUT - POSTCARD Ixelles , Belgium Cours régulier Get Tickets",
+      "title": "« Qui a volé l’orange ? » : le théâtre participatif qui change la recette",
       "start": "2026-12-18T00:00:00+01:00",
       "end": null,
       "all_day": true,
       "location": "",
-      "description": "Dec 18 LINOCUT - POSTCARD Ixelles , Belgium Cours régulier Get Tickets",
-      "url": "https://www.craft-studios.be/en/event/linocut-postcard-309/register",
-      "image": "https://www.craft-studios.be/web/image/website/1/social_default_image",
-      "source": "Craft Studios",
-      "price_min": 35.0,
-      "price_max": 35.0,
-      "uid": "7cc093e6ee77b2f0",
-      "colour": "#1B6FE0",
+      "description": "« Qui a volé l’orange ? » : le théâtre participatif qui change la recette 18/12/2026 Une paysanne brésilienne, des oranges et les rouages du commerce mondial : dans le cadre de la campagne « Changeons la recette », une troupe de...",
+      "url": "https://www.cncd.be/qui-a-vole-l-orange-le-theatre-participatif-qui-change-la-recette",
+      "image": "https://www.cncd.be/IMG/logo/spip_fond_login.jpg",
+      "source": "CNCD-11.11.11",
+      "price_min": null,
+      "price_max": null,
+      "uid": "89af0730b36043ef",
+      "colour": "#7B49D6",
       "detail_checked": 4,
-      "category": "other",
+      "category": "culture-arts",
       "tags": []
     },
     {
@@ -2037,42 +1916,6 @@
       "tags": []
     },
     {
-      "title": "Accalmie",
-      "start": "2026-12-18T12:30:00+01:00",
-      "end": null,
-      "all_day": false,
-      "location": "",
-      "description": "18 Accalmie",
-      "url": "https://anderlecht.be/fr/agenda/accalmie",
-      "image": null,
-      "source": "Anderlecht (commune agenda)",
-      "price_min": null,
-      "price_max": null,
-      "uid": "32a2591230e4538f",
-      "colour": "#8A7500",
-      "detail_checked": 4,
-      "category": "other",
-      "tags": []
-    },
-    {
-      "title": "dans 1h Manifestation Soutien à Karim ! Vendredi 18 décembre 2026 à 13:00 Bruxelles - 1000",
-      "start": "2026-12-18T13:00:00+01:00",
-      "end": null,
-      "all_day": false,
-      "location": "Bruxelles, Place Poelaert - Poelaertplein, Bruxelles",
-      "description": "dans 1h Manifestation Soutien à Karim ! Vendredi 18 décembre 2026 à 13:00 Bruxelles - 1000",
-      "url": "https://protestbase.be/event/896f012c-4db9-4afa-81a7-724bada5719e",
-      "image": "https://protestbase.be/og.jpg",
-      "source": "Protestbase Bruxelles",
-      "price_min": null,
-      "price_max": null,
-      "uid": "840418076f529f69",
-      "colour": "#E07A00",
-      "detail_checked": 4,
-      "category": "activism-justice",
-      "tags": []
-    },
-    {
       "title": "Rassemblement de soutien à Karim, photoreporter de rue indépendant",
       "start": "2026-12-18T13:00:00+01:00",
       "end": null,
@@ -2109,24 +1952,6 @@
       "tags": []
     },
     {
-      "title": "Yoga Prénatal",
-      "start": "2026-12-18T13:30:00+01:00",
-      "end": null,
-      "all_day": false,
-      "location": "",
-      "description": "18 Yoga Prénatal",
-      "url": "https://anderlecht.be/fr/agenda/yoga-prenatal",
-      "image": null,
-      "source": "Anderlecht (commune agenda)",
-      "price_min": null,
-      "price_max": null,
-      "uid": "41b16c3069822897",
-      "colour": "#8A7500",
-      "detail_checked": 4,
-      "category": "sport-wellbeing",
-      "tags": []
-    },
-    {
       "title": "Marché de Noël à prix libre",
       "start": "2026-12-18T14:00:00+01:00",
       "end": null,
@@ -2143,25 +1968,6 @@
       "detail_checked": 4,
       "category": "markets-fairs",
       "tags": []
-    },
-    {
-      "title": "Wild Horse Nine",
-      "start": "2026-12-18T16:00:00+01:00",
-      "end": null,
-      "all_day": false,
-      "location": "Flagey, Flagey",
-      "description": "Wild Horse Nine Fri 18 Dec - Mon 28 Dec Studio 5 cinema new release € 7,00–€ 10,50 dates dates Fri 18 Dec 16:00 tickets Thu 24 Dec 16:15 tickets Mon 28 Dec 14:00 tickets Wed 4 Nov 21:05 Past event Fri 6 Nov 18:50 Past event Sat 7 Nov 19:00 Past event Fri 13 Nov 21:25 Past event Sat 14 Nov 18:50 Past",
-      "url": "https://www.flagey.be/en/agenda/wild-horse-nine-8jg3",
-      "image": null,
-      "source": "Flagey",
-      "price_min": 7.0,
-      "price_max": 10.5,
-      "uid": "659e63378da9b615",
-      "colour": "#1B6FE0",
-      "detail_checked": 4,
-      "category": "film-cinema",
-      "tags": [],
-      "stale": true
     },
     {
       "title": "[Rencontre] Frontex : L’antiquiz !",
@@ -2197,26 +2003,6 @@
       "colour": "#7B49D6",
       "detail_checked": 4,
       "category": "other",
-      "tags": [
-        "evening"
-      ]
-    },
-    {
-      "title": "Visites de la Brasserie de l'Ermitage",
-      "start": "2026-12-18T17:00:00+01:00",
-      "end": null,
-      "all_day": false,
-      "location": "",
-      "description": "18 Visites de la Brasserie de l'Ermitage",
-      "url": "https://anderlecht.be/fr/agenda/visites-de-la-brasserie-de-l-ermitage",
-      "image": null,
-      "source": "Anderlecht (commune agenda)",
-      "price_min": null,
-      "price_max": null,
-      "uid": "8e757adba4123626",
-      "colour": "#8A7500",
-      "detail_checked": 4,
-      "category": "food-drink",
       "tags": [
         "evening"
       ]
@@ -2271,26 +2057,6 @@
       ]
     },
     {
-      "title": "dans 6h Manifestation Les Vendredis de la Palestine Vendredi 18 décembre 2026 à 18:00 Bruxelles - 1000",
-      "start": "2026-12-18T18:00:00+01:00",
-      "end": null,
-      "all_day": false,
-      "location": "Bruxelles, Ravensteinstraat, Bruxelles",
-      "description": "dans 6h Manifestation Les Vendredis de la Palestine Vendredi 18 décembre 2026 à 18:00 Bruxelles - 1000",
-      "url": "https://protestbase.be/event/2d17d7c2-7582-40a2-9acd-5e6551ff7bc3",
-      "image": "https://protestbase.be/og.jpg",
-      "source": "Protestbase Bruxelles",
-      "price_min": null,
-      "price_max": null,
-      "uid": "c22af078437baec4",
-      "colour": "#E07A00",
-      "detail_checked": 4,
-      "category": "activism-justice",
-      "tags": [
-        "evening"
-      ]
-    },
-    {
       "title": "AG festive Commune Colère",
       "start": "2026-12-18T18:00:00+01:00",
       "end": null,
@@ -2311,27 +2077,6 @@
       ]
     },
     {
-      "title": "Fjord",
-      "start": "2026-12-18T18:15:00+01:00",
-      "end": null,
-      "all_day": false,
-      "location": "Flagey, Flagey",
-      "description": "Fjord Fri 18 Dec - Sat 9 Jan Studio 5 cinema new release € 7,00–€ 10,50 dates dates Fri 18 Dec 18:15 tickets Sat 19 Dec 14:00 tickets Mon 21 Dec 14:00 tickets Wed 23 Dec 16:30 tickets Sat 26 Dec 21:15 tickets Fri 1 Jan 15:00 tickets Sat 9 Jan Not for sale Wed 9 Dec 20:30 Past event Sat 12 Dec 18:25",
-      "url": "https://www.flagey.be/en/agenda/fjord-5qr9",
-      "image": null,
-      "source": "Flagey",
-      "price_min": 7.0,
-      "price_max": 10.5,
-      "uid": "e2844fa329bbc244",
-      "colour": "#1B6FE0",
-      "detail_checked": 4,
-      "category": "film-cinema",
-      "tags": [
-        "evening"
-      ],
-      "stale": true
-    },
-    {
       "title": "Don Vitalski’s Legendarische Dinsdagclub",
       "start": "2026-12-18T19:00:00+01:00",
       "end": null,
@@ -2350,47 +2095,6 @@
       "tags": [
         "evening"
       ]
-    },
-    {
-      "title": "Hatha yoga soirée",
-      "start": "2026-12-18T19:15:00+01:00",
-      "end": null,
-      "all_day": false,
-      "location": "",
-      "description": "18 Hatha yoga soirée",
-      "url": "https://anderlecht.be/fr/agenda/hatha-yoga-soiree",
-      "image": null,
-      "source": "Anderlecht (commune agenda)",
-      "price_min": null,
-      "price_max": null,
-      "uid": "8d993d7d74b9165a",
-      "colour": "#8A7500",
-      "detail_checked": 4,
-      "category": "sport-wellbeing",
-      "tags": [
-        "evening"
-      ]
-    },
-    {
-      "title": "La Bola Negra",
-      "start": "2026-12-18T21:00:00+01:00",
-      "end": null,
-      "all_day": false,
-      "location": "Flagey, Flagey",
-      "description": "La Bola Negra Fri 18 Dec - Sun 17 Jan Studio 5 cinema € 7,00–€ 10,50 dates dates Fri 18 Dec 21:00 last tickets Sun 20 Dec 20:30 tickets Tue 22 Dec 20:15 tickets Sat 26 Dec 16:00 tickets Mon 28 Dec 21:00 tickets Fri 1 Jan 20:30 tickets Sat 2 Jan 16:55 tickets Wed 6 Jan Not for sale Fri 8 Jan Not for",
-      "url": "https://www.flagey.be/en/agenda/la-bola-negra-q1sq",
-      "image": null,
-      "source": "Flagey",
-      "price_min": 7.0,
-      "price_max": 10.5,
-      "uid": "b4d87f990efdf133",
-      "colour": "#1B6FE0",
-      "detail_checked": 4,
-      "category": "film-cinema",
-      "tags": [
-        "evening"
-      ],
-      "stale": true
     },
     {
       "title": "La Reine des Mousquetaires",
@@ -2505,18 +2209,54 @@
       "tags": []
     },
     {
-      "title": "Impro 'Night Aladar 19 déc 2026 Concerts Pop / Rock / Pop-Rock Ancienne Belgique (AB) Bruxelles - Bruxelles Impro'Nights est un concept d'",
+      "title": "The Lord of the Rings: The Fellowship of the Ring in Concert - #1 19 déc 20 déc Concerts Classique / Contemporain / Baroque / Carillons Fore",
+      "start": "2026-12-19T00:00:00+01:00",
+      "end": null,
+      "all_day": true,
+      "location": "Forest National, Av. Victor Rousseau 208, 1190 Forest, Belgique, Forest",
+      "description": "The Lord of the Rings: The Fellowship of the Ring in Concert - #1 19 déc 20 déc Concerts Classique / Contemporain / Baroque / Carillons Forest National Forest - Bruxelles The Lord of the Rings: The Fellowship of the Ring in Concert, en live à Forest National ! Le ciné-concert sera interprété en dé",
+      "url": "https://www.out.be/fr/evenements/211330_the-lord-of-the-rings-the-fellowship-of-the-ring-in-concert-1.html",
+      "image": "https://www.out.be/assets/img/logo-outbe.svg",
+      "source": "Out.be",
+      "price_min": null,
+      "price_max": null,
+      "uid": "7fd5d6afa07a89b7",
+      "colour": "#8A7500",
+      "detail_checked": 4,
+      "category": "music",
+      "tags": []
+    },
+    {
+      "title": "Tommigun 19 déc 2026 Concerts Pop / Rock / Pop-Rock Ancienne Belgique (AB) Bruxelles - Bruxelles Un nouvel album de Tommigun. Dix ans aprè",
       "start": "2026-12-19T00:00:00+01:00",
       "end": null,
       "all_day": true,
       "location": "Ancienne Belgique, 110 Boulevard Anspachlaan, 1000 Bruxelles, Bruxelles, Belgique, 1000 Bruxelles, Bruxelles, Belgique, Bruxelles",
-      "description": "Impro 'Night Aladar 19 déc 2026 Concerts Pop / Rock / Pop-Rock Ancienne Belgique (AB) Bruxelles - Bruxelles Impro'Nights est un concept d'ALADAR qui allie open mic et jam sessions.En début de soirée, le public est libre d'utiliser la scène pour une brève prestation dans son domaine d'expression :",
-      "url": "https://www.out.be/fr/evenements/219413_impro-night-aladar.html",
+      "description": "Tommigun 19 déc 2026 Concerts Pop / Rock / Pop-Rock Ancienne Belgique (AB) Bruxelles - Bruxelles Un nouvel album de Tommigun. Dix ans après le précédent : « Wooden Son ».Rentrer chez soi après toutes sortes de pérégrinations ? Est-ce cela ? Rentrer chez soi dans cette ville à la fois laide et bel",
+      "url": "https://www.out.be/fr/evenements/220249_tommigun.html",
       "image": "https://www.out.be/assets/img/logo-outbe.svg",
       "source": "Out.be",
       "price_min": 20.99,
       "price_max": 27.99,
-      "uid": "8984fed56171d402",
+      "uid": "ceb45df50d13e697",
+      "colour": "#8A7500",
+      "detail_checked": 4,
+      "category": "music",
+      "tags": []
+    },
+    {
+      "title": "Rumba Na Lola 19 déc 2026 Concerts Palais des Beaux-Arts de Bruxelles - Bozar Bruxelles - Bruxelles La rumba congolaise est un mélange dyn",
+      "start": "2026-12-19T00:00:00+01:00",
+      "end": null,
+      "all_day": true,
+      "location": "Palais des Beaux-Arts de Bruxelles - Bozar, Rue Ravenstein 23, 1000 Bruxelles, Belgique, Bruxelles",
+      "description": "Rumba Na Lola 19 déc 2026 Concerts Palais des Beaux-Arts de Bruxelles - Bozar Bruxelles - Bruxelles La rumba congolaise est un mélange dynamique de musique et de danse, profondément ancré dans la culture urbaine du Congo et transmis au fil des générations et de la diaspora dans des communautés à t",
+      "url": "https://www.out.be/fr/evenements/220248_rumba-na-lola.html",
+      "image": "https://www.out.be/assets/img/logo-outbe.svg",
+      "source": "Out.be",
+      "price_min": null,
+      "price_max": null,
+      "uid": "b866b00dd24344ad",
       "colour": "#8A7500",
       "detail_checked": 4,
       "category": "music",
@@ -2637,6 +2377,24 @@
       "tags": []
     },
     {
+      "title": "Fjord",
+      "start": "2026-12-19T14:00:00+01:00",
+      "end": null,
+      "all_day": false,
+      "location": "Flagey, Flagey",
+      "description": "Fjord Sat 19 Dec - Sat 9 Jan Studio 5 cinema new release € 7,00–€ 10,50 dates dates Sat 19 Dec 14:00 tickets Mon 21 Dec 14:00 tickets Wed 23 Dec 16:30 tickets Sat 26 Dec 21:15 tickets Fri 1 Jan 15:00 tickets Sat 9 Jan 15:00 tickets Wed 9 Dec 20:30 Past event Sat 12 Dec 18:25 Past event Sun 13 Dec 20",
+      "url": "https://www.flagey.be/en/agenda/fjord-5qr9",
+      "image": null,
+      "source": "Flagey",
+      "price_min": 7.0,
+      "price_max": 10.5,
+      "uid": "647efd7898fe5c10",
+      "colour": "#1B6FE0",
+      "detail_checked": 4,
+      "category": "film-cinema",
+      "tags": []
+    },
+    {
       "title": "Visites de la Brasserie de l'Ermitage",
       "start": "2026-12-19T15:00:00+01:00",
       "end": null,
@@ -2670,8 +2428,7 @@
       "colour": "#1B6FE0",
       "detail_checked": 4,
       "category": "film-cinema",
-      "tags": [],
-      "stale": true
+      "tags": []
     },
     {
       "title": "Dîner de Noël Inclusif",
@@ -2694,6 +2451,26 @@
       ]
     },
     {
+      "title": "Le Faux Soir",
+      "start": "2026-12-19T18:35:00+01:00",
+      "end": null,
+      "all_day": false,
+      "location": "Flagey, Flagey",
+      "description": "Le Faux Soir Sat 19 Dec - Wed 6 Jan Studio 5 cinema new release € 7,00–€ 10,50 dates dates Sat 19 Dec 18:35 tickets Fri 25 Dec 18:00 tickets Mon 28 Dec 16:15 tickets Wed 6 Jan 16:20 tickets Wed 2 Dec 16:30 Past event Fri 4 Dec 18:50 Past event Fri 11 Dec 18:45 Past event Thu 17 Dec 16:15 Past event",
+      "url": "https://www.flagey.be/en/agenda/le-faux-soir-lzkh",
+      "image": null,
+      "source": "Flagey",
+      "price_min": 7.0,
+      "price_max": 10.5,
+      "uid": "ea9e14478c832268",
+      "colour": "#1B6FE0",
+      "detail_checked": 4,
+      "category": "film-cinema",
+      "tags": [
+        "evening"
+      ]
+    },
+    {
       "title": "The Lost City of Z",
       "start": "2026-12-19T21:05:00+01:00",
       "end": null,
@@ -2711,8 +2488,7 @@
       "category": "film-cinema",
       "tags": [
         "evening"
-      ],
-      "stale": true
+      ]
     },
     {
       "title": "Dimanche Gourmand",
@@ -2831,7 +2607,7 @@
       "end": null,
       "all_day": false,
       "location": "Flagey, Flagey",
-      "description": "Metropolis 2010 / complete restored version Sun 20 Dec - Sat 16 Jan Studio 5 cinema cinema classics € 7,00–€ 10,50 dates dates Sun 20 Dec 15:00 tickets Tue 29 Dec 20:40 tickets Thu 7 Jan Not for sale Sat 16 Jan Not for sale Wed 9 Dec 16:00 Past event",
+      "description": "Metropolis 2010 / complete restored version Sun 20 Dec - Sat 16 Jan Studio 5 cinema cinema classics € 7,00–€ 10,50 dates dates Sun 20 Dec 15:00 tickets Tue 29 Dec 20:40 tickets Thu 7 Jan 16:15 tickets Sat 16 Jan 15:15 tickets Wed 9 Dec 16:00 Past event",
       "url": "https://www.flagey.be/en/agenda/metropolis-9frt",
       "image": null,
       "source": "Flagey",
@@ -2841,8 +2617,25 @@
       "colour": "#1B6FE0",
       "detail_checked": 4,
       "category": "film-cinema",
-      "tags": [],
-      "stale": true
+      "tags": []
+    },
+    {
+      "title": "Raj'een Dabke Danse - Niveau avancé",
+      "start": "2026-12-20T16:30:00+01:00",
+      "end": null,
+      "all_day": false,
+      "location": "",
+      "description": "20 Raj'een Dabke Danse - Niveau avancé",
+      "url": "https://anderlecht.be/fr/agenda/raj-een-dabke-danse-niveau-avance",
+      "image": null,
+      "source": "Anderlecht (commune agenda)",
+      "price_min": null,
+      "price_max": null,
+      "uid": "578e13bac1b13989",
+      "colour": "#8A7500",
+      "detail_checked": 4,
+      "category": "culture-arts",
+      "tags": []
     },
     {
       "title": "La Gradiva",
@@ -2862,8 +2655,7 @@
       "category": "film-cinema",
       "tags": [
         "evening"
-      ],
-      "stale": true
+      ]
     },
     {
       "title": "All We Imagine As Light",
@@ -2887,6 +2679,26 @@
       "detail_checked": 4
     },
     {
+      "title": "Raj'een Dabke Danse - Debutants",
+      "start": "2026-12-20T18:30:00+01:00",
+      "end": null,
+      "all_day": false,
+      "location": "",
+      "description": "20 Raj'een Dabke Danse - Debutants",
+      "url": "https://anderlecht.be/fr/agenda/raj-een-dabke-danse-debutants",
+      "image": null,
+      "source": "Anderlecht (commune agenda)",
+      "price_min": null,
+      "price_max": null,
+      "uid": "45475fc7ce710293",
+      "colour": "#8A7500",
+      "detail_checked": 4,
+      "category": "culture-arts",
+      "tags": [
+        "evening"
+      ]
+    },
+    {
       "title": "Retrouvailles",
       "start": "2026-12-20T20:00:00+01:00",
       "end": null,
@@ -2902,6 +2714,26 @@
       "colour": "#7B49D6",
       "detail_checked": 4,
       "category": "culture-arts",
+      "tags": [
+        "evening"
+      ]
+    },
+    {
+      "title": "La Bola Negra",
+      "start": "2026-12-20T20:30:00+01:00",
+      "end": null,
+      "all_day": false,
+      "location": "Flagey, Flagey",
+      "description": "La Bola Negra Sun 20 Dec - Sun 17 Jan Studio 5 cinema € 7,00–€ 10,50 dates dates Sun 20 Dec 20:30 tickets Tue 22 Dec 20:15 tickets Sat 26 Dec 16:00 tickets Mon 28 Dec 21:00 tickets Fri 1 Jan 20:30 tickets Sat 2 Jan 16:55 tickets Wed 6 Jan 21:05 tickets Fri 8 Jan 21:00 tickets Sun 17 Jan 15:35 ticket",
+      "url": "https://www.flagey.be/en/agenda/la-bola-negra-q1sq",
+      "image": null,
+      "source": "Flagey",
+      "price_min": 7.0,
+      "price_max": 10.5,
+      "uid": "d1d24ffd634768c7",
+      "colour": "#1B6FE0",
+      "detail_checked": 4,
+      "category": "film-cinema",
       "tags": [
         "evening"
       ]
@@ -2925,6 +2757,42 @@
       "tags": []
     },
     {
+      "title": "Formation d’aide-ménagèr.e Titres services",
+      "start": "2026-12-21T10:00:00+01:00",
+      "end": null,
+      "all_day": false,
+      "location": "",
+      "description": "21 Formation d’aide-ménagèr.e Titres services",
+      "url": "https://anderlecht.be/fr/agenda/formation-d-aide-menagere-titres-services-1",
+      "image": null,
+      "source": "Anderlecht (commune agenda)",
+      "price_min": null,
+      "price_max": null,
+      "uid": "68c83a05f3e26438",
+      "colour": "#8A7500",
+      "detail_checked": 4,
+      "category": "other",
+      "tags": []
+    },
+    {
+      "title": "Zootopie",
+      "start": "2026-12-21T15:00:00+01:00",
+      "end": null,
+      "all_day": false,
+      "location": "",
+      "description": "21 Zootopie",
+      "url": "https://anderlecht.be/fr/agenda/zootopie",
+      "image": null,
+      "source": "Anderlecht (commune agenda)",
+      "price_min": null,
+      "price_max": null,
+      "uid": "ce575a0ac34dd896",
+      "colour": "#8A7500",
+      "detail_checked": 4,
+      "category": "other",
+      "tags": []
+    },
+    {
       "title": "A 'Soir' Full of Joy",
       "start": "2026-12-21T16:45:00+01:00",
       "end": null,
@@ -2940,8 +2808,7 @@
       "colour": "#1B6FE0",
       "detail_checked": 4,
       "category": "film-cinema",
-      "tags": [],
-      "stale": true
+      "tags": []
     },
     {
       "title": "dans 3 jours Soutien 🇵🇸 SOIRÉE SOLIDAIRE POUR GAZA ❤️ Lundi 21 décembre 2026 à 19:00 Ixelles - 1050",
@@ -2964,6 +2831,26 @@
       ]
     },
     {
+      "title": "Paper Tiger",
+      "start": "2026-12-21T19:05:00+01:00",
+      "end": null,
+      "all_day": false,
+      "location": "Flagey, Flagey",
+      "description": "Paper Tiger Mon 21 Dec and Tue 29 Dec Studio 5 cinema new release special screening € 7,00–€ 10,50 dates dates Mon 21 Dec 19:05 tickets Tue 29 Dec 18:30 tickets Fri 20 Nov 19:00 Past event Premiere presented by the podcast ‘Les Filles qui en savaient trop’ Wed 25 Nov 19:00 Past event Fri 27 Nov 21:1",
+      "url": "https://www.flagey.be/en/agenda/paper-tiger-syh5",
+      "image": null,
+      "source": "Flagey",
+      "price_min": 7.0,
+      "price_max": 10.5,
+      "uid": "3802e80ad8c9e5be",
+      "colour": "#1B6FE0",
+      "detail_checked": 4,
+      "category": "film-cinema",
+      "tags": [
+        "evening"
+      ]
+    },
+    {
       "title": "Little Odessa",
       "start": "2026-12-21T21:15:00+01:00",
       "end": null,
@@ -2981,8 +2868,7 @@
       "category": "film-cinema",
       "tags": [
         "evening"
-      ],
-      "stale": true
+      ]
     },
     {
       "title": "17h-19h paniers « bio » Ferme de Nadir",
@@ -3000,6 +2886,42 @@
       "colour": "#E8336D",
       "detail_checked": 4,
       "category": "other",
+      "tags": []
+    },
+    {
+      "title": "Lucy Lost",
+      "start": "2026-12-22T14:00:00+01:00",
+      "end": null,
+      "all_day": false,
+      "location": "Flagey, Flagey",
+      "description": "Lucy Lost Tue 22 Dec and Wed 30 Dec Studio 5 cinema animation € 7,00–€ 10,50 dates dates Tue 22 Dec 14:00 tickets Wed 30 Dec 16:10 tickets Wed 28 Oct 14:45 Past event Fri 30 Oct 14:00 Past event Sun 8 Nov 14:00 Past event",
+      "url": "https://www.flagey.be/en/agenda/lucy-lost-b55c",
+      "image": null,
+      "source": "Flagey",
+      "price_min": 7.0,
+      "price_max": 10.5,
+      "uid": "c494ab1d7bc708f2",
+      "colour": "#1B6FE0",
+      "detail_checked": 4,
+      "category": "film-cinema",
+      "tags": []
+    },
+    {
+      "title": "Armageddon Time",
+      "start": "2026-12-22T15:45:00+01:00",
+      "end": null,
+      "all_day": false,
+      "location": "Flagey, Flagey",
+      "description": "Armageddon Time Tue 22 Dec and Wed 30 Dec Studio 5 cinema € 7,00–€ 10,50 dates dates Tue 22 Dec 15:45 tickets Wed 30 Dec 14:00 tickets Sun 13 Dec 18:30 Past event",
+      "url": "https://www.flagey.be/en/agenda/armageddon-time-fc8d",
+      "image": null,
+      "source": "Flagey",
+      "price_min": 7.0,
+      "price_max": 10.5,
+      "uid": "cc22731250349527",
+      "colour": "#1B6FE0",
+      "detail_checked": 4,
+      "category": "film-cinema",
       "tags": []
     },
     {
@@ -3046,6 +2968,26 @@
       "tags_llm_done": true
     },
     {
+      "title": "Donnie Darko",
+      "start": "2026-12-22T18:00:00+01:00",
+      "end": null,
+      "all_day": false,
+      "location": "Flagey, Flagey",
+      "description": "Donnie Darko Tue 22 Dec 18:00 Studio 5 cinema € 7,00–€ 10,50 dates dates Tue 22 Dec 18:00 tickets Wed 18 Nov 21:15 Past event Fri 20 Nov 21:10 Past event Thu 26 Nov 20:50 Past event Sun 29 Nov 21:15 Past event Sun 6 Dec 20:30 Past event",
+      "url": "https://www.flagey.be/en/agenda/donnie-darko-rsyg",
+      "image": null,
+      "source": "Flagey",
+      "price_min": 7.0,
+      "price_max": 10.5,
+      "uid": "9c13698c7ba604ff",
+      "colour": "#1B6FE0",
+      "detail_checked": 4,
+      "category": "film-cinema",
+      "tags": [
+        "evening"
+      ]
+    },
+    {
       "title": "TechTuesday 866",
       "start": "2026-12-22T19:00:00+01:00",
       "end": "2026-12-22T22:00:00+01:00",
@@ -3064,6 +3006,24 @@
       "tags": [
         "evening"
       ]
+    },
+    {
+      "title": "Viva Carmen !",
+      "start": "2026-12-23T14:45:00+01:00",
+      "end": null,
+      "all_day": false,
+      "location": "Flagey, Flagey",
+      "description": "Viva Carmen ! Wed 23 Dec - Sun 10 Jan Studio 5 cinema new release € 7,00–€ 10,50 dates dates Wed 23 Dec 14:45 tickets Sat 26 Dec 14:15 tickets Tue 29 Dec 14:00 tickets Thu 31 Dec 14:00 tickets Sun 10 Jan 13:45 tickets",
+      "url": "https://www.flagey.be/en/agenda/viva-carmen-rslt",
+      "image": null,
+      "source": "Flagey",
+      "price_min": 7.0,
+      "price_max": 10.5,
+      "uid": "5e9c207efb01f34c",
+      "colour": "#1B6FE0",
+      "detail_checked": 4,
+      "category": "film-cinema",
+      "tags": []
     },
     {
       "title": "Gathering: Back to la Bourse for Palestine!",
@@ -4149,6 +4109,26 @@
       "detail_checked": 4
     },
     {
+      "title": "Exposition de dessins de Marat – Humour et décalage",
+      "start": "2027-01-11T00:00:00+01:00",
+      "end": null,
+      "all_day": false,
+      "location": "MangiaSempre, rue des Alliés 196, 1190 Forest, Bruxelles",
+      "description": "Exposition de dessins de Marat – Humour et décalage lun 11/01 - 00:00 Exposition",
+      "url": "http://forest.brussels/fr/agenda/exposition/2027/exposition-de-dessins-de-marat-humour-et-decalage",
+      "image": null,
+      "source": "Forest (commune agenda)",
+      "price_min": null,
+      "price_max": null,
+      "uid": "a93832b45200fb0c",
+      "colour": "#7B49D6",
+      "detail_checked": 4,
+      "category": "workshops-creative",
+      "tags": [
+        "late-night"
+      ]
+    },
+    {
       "title": "La honte. Quand le regard de l’autre nous façonne",
       "start": "2027-01-11T19:30:00+01:00",
       "end": "2027-01-11T21:00:00+01:00",
@@ -4253,18 +4233,18 @@
       ]
     },
     {
-      "title": "Écouter Pause general mer 13 janv '27 AB Club Lelee + Jelena Petošević Double bill Slovène riche en énergie et en émotions intenses Concert",
+      "title": "Écouter Pause general mer 13 janv '27 Lelee + Jelena Petošević Double bill Slovène riche en énergie et en émotions intenses Concert Liveurop",
       "start": "2027-01-13T19:00:00+01:00",
       "end": null,
       "all_day": false,
       "location": "",
-      "description": "Écouter Pause general mer 13 janv '27 AB Club Lelee + Jelena Petošević Double bill Slovène riche en énergie et en émotions intenses Concert Liveurope Acheter",
+      "description": "Écouter Pause general mer 13 janv '27 Lelee + Jelena Petošević Double bill Slovène riche en énergie et en émotions intenses Concert Liveurope Acheter",
       "url": "https://www.abconcerts.be/fr/agenda/lelee/a10Qw00000J3IS6IAN",
       "image": "https://abconcerts.be/assets/website/components/images/og-image.1c2180e4.png",
       "source": "Ancienne Belgique",
       "price_min": 3.6,
       "price_max": 27.0,
-      "uid": "847668061d9513c7",
+      "uid": "0c3bf21bec534e08",
       "colour": "#C0392B",
       "detail_checked": 4,
       "category": "music",
@@ -4331,18 +4311,18 @@
       ]
     },
     {
-      "title": "Écouter Pause general jeu 14 janv '27 AB Club Joe Yorke + Mad Codiouf Maître du dub, chanteur et compositeur britannique, inspiré par le pos",
+      "title": "Écouter Pause general jeu 14 janv '27 Joe Yorke + Mad Codiouf Maître du dub, chanteur et compositeur britannique, inspiré par le post-punk,",
       "start": "2027-01-14T19:00:00+01:00",
       "end": null,
       "all_day": false,
       "location": "",
-      "description": "Écouter Pause general jeu 14 janv '27 AB Club Joe Yorke + Mad Codiouf Maître du dub, chanteur et compositeur britannique, inspiré par le post-punk, la new wave et la scène club mancunienne des années 80 Concert Acheter",
+      "description": "Écouter Pause general jeu 14 janv '27 Joe Yorke + Mad Codiouf Maître du dub, chanteur et compositeur britannique, inspiré par le post-punk, la new wave et la scène club mancunienne des années 80 Concert Acheter",
       "url": "https://www.abconcerts.be/fr/agenda/joe-yorke/a10Qw00000PRtYHIA1",
       "image": "https://abconcerts.be/assets/website/components/images/og-image.1c2180e4.png",
       "source": "Ancienne Belgique",
       "price_min": 4.4,
       "price_max": 27.0,
-      "uid": "0526b6d61be93287",
+      "uid": "209ffa05efefb1f6",
       "colour": "#C0392B",
       "detail_checked": 4,
       "category": "music",
@@ -4608,6 +4588,26 @@
       "detail_checked": 4,
       "category": "other",
       "tags": []
+    },
+    {
+      "title": "K2-18b",
+      "start": "2027-01-16T20:30:00+01:00",
+      "end": null,
+      "all_day": false,
+      "location": "Hors les murs",
+      "description": "K2-18b Theater Danse K2-18b Alessandro Bernardeschi, Mauro Paccagnella 08—16.01.2027 08—16.01.2027 Création Hors les murs The Wooshing Machine’s latest creation draws its inspiration from the power of community and togetherness to soothe the world’s turmoil.",
+      "url": "https://varia.be/en/programme/2026-2027/alessandro-bernardeschi-mauro-paccagnella/k2-18b",
+      "image": "https://varia.be/themes/_custom/frontend/assets/css/images/logo/TheatreVaria.png",
+      "source": "Varia",
+      "price_min": null,
+      "price_max": null,
+      "uid": "7e13c691adbf8779",
+      "colour": "#1B6FE0",
+      "detail_checked": 4,
+      "category": "culture-arts",
+      "tags": [
+        "evening"
+      ]
     },
     {
       "title": "samedi 16 janvier 2027 Apprendre Le droit à la ville - quand les quartiers populaires s’organisent Samedi 16 janvier 2027 à 16:00 Anderlecht",
@@ -5102,6 +5102,24 @@
       ]
     },
     {
+      "title": "Jan 24 BRUSSELS HOUSES IN COLLAGE Ixelles , Belgium Atelier ponctuel Get Tickets",
+      "start": "2027-01-24T00:00:00+01:00",
+      "end": null,
+      "all_day": true,
+      "location": "",
+      "description": "Jan 24 BRUSSELS HOUSES IN COLLAGE Ixelles , Belgium Atelier ponctuel Get Tickets",
+      "url": "https://www.craft-studios.be/en/event/brussels-houses-in-collage-392/register",
+      "image": "https://www.craft-studios.be/web/image/website/1/social_default_image",
+      "source": "Craft Studios",
+      "price_min": 30.0,
+      "price_max": 30.0,
+      "uid": "1609c1ca16a8c7eb",
+      "colour": "#1B6FE0",
+      "detail_checked": 4,
+      "category": "workshops-creative",
+      "tags": []
+    },
+    {
       "title": "Sunday Electronics Workshop 042",
       "start": "2027-01-24T14:00:00+01:00",
       "end": "2027-01-24T20:00:00+01:00",
@@ -5257,6 +5275,26 @@
       "tags": []
     },
     {
+      "title": "mercredi 27 janvier 2027 Manifestation Weekly Protest Bourse Brussels Mercredi 27 janvier 2027 à 18:00 Bruxelles - 1000",
+      "start": "2027-01-27T18:00:00+01:00",
+      "end": null,
+      "all_day": false,
+      "location": "Bruxelles, Bourse, 1000 Brussels, Bruxelles",
+      "description": "mercredi 27 janvier 2027 Manifestation Weekly Protest Bourse Brussels Mercredi 27 janvier 2027 à 18:00 Bruxelles - 1000",
+      "url": "https://protestbase.be/event/64185757-f010-4a77-b87a-b6c97da3e288",
+      "image": "https://protestbase.be/og.jpg",
+      "source": "Protestbase Bruxelles",
+      "price_min": null,
+      "price_max": null,
+      "uid": "f956167d66c2ad70",
+      "colour": "#E07A00",
+      "detail_checked": 4,
+      "category": "activism-justice",
+      "tags": [
+        "evening"
+      ]
+    },
+    {
       "title": "Soirée Stand-up",
       "start": "2027-01-27T19:30:00+01:00",
       "end": "2027-01-27T22:00:00+01:00",
@@ -5291,6 +5329,24 @@
       "colour": "#00937A",
       "detail_checked": 4,
       "category": "other",
+      "tags": []
+    },
+    {
+      "title": "Jan 28 BEADS FLOWER RING Ixelles , Belgium Atelier ponctuel Get Tickets",
+      "start": "2027-01-28T00:00:00+01:00",
+      "end": null,
+      "all_day": true,
+      "location": "",
+      "description": "Jan 28 BEADS FLOWER RING Ixelles , Belgium Atelier ponctuel Get Tickets",
+      "url": "https://www.craft-studios.be/en/event/beads-flower-ring-355/register",
+      "image": "https://www.craft-studios.be/web/image/website/1/social_default_image",
+      "source": "Craft Studios",
+      "price_min": 25.0,
+      "price_max": 25.0,
+      "uid": "c07cbbd5f34f2ed1",
+      "colour": "#1B6FE0",
+      "detail_checked": 4,
+      "category": "workshops-creative",
       "tags": []
     },
     {
@@ -5329,6 +5385,26 @@
       "detail_checked": 4,
       "category": "workshops-creative",
       "tags": []
+    },
+    {
+      "title": "jeudi 28 janvier 2027 Apprendre Conférence gesticulée participative Jeudi 28 janvier 2027 à 18:30 Anderlecht - 1070",
+      "start": "2027-01-28T18:30:00+01:00",
+      "end": null,
+      "all_day": false,
+      "location": "Anderlecht, 11 Rue du Broeck - Broekstraat, Anderlecht",
+      "description": "jeudi 28 janvier 2027 Apprendre Conférence gesticulée participative Jeudi 28 janvier 2027 à 18:30 Anderlecht - 1070",
+      "url": "https://protestbase.be/event/1b64c798-667a-4c64-b1ad-d24873104d65",
+      "image": "https://protestbase.be/og.jpg",
+      "source": "Protestbase Bruxelles",
+      "price_min": null,
+      "price_max": null,
+      "uid": "d0c4156cb774cc96",
+      "colour": "#E07A00",
+      "detail_checked": 4,
+      "category": "talks-discussions",
+      "tags": [
+        "evening"
+      ]
     },
     {
       "title": "Nimble Tickets",
@@ -5803,21 +5879,21 @@
       "tags": []
     },
     {
-      "title": "04.02.27 ― 06.02.27 Moussem Cities Festival 2027 Darling(s) MOYA MICHAEL & IGOR SHYSHKO / KVS",
+      "title": "04.02.27 ― 06.02.27 Moussem Cities Johannesburg Darling(s) MOYA MICHAEL & IGOR SHYSHKO / KVS",
       "start": "2027-02-04T00:00:00+01:00",
       "end": null,
       "all_day": true,
       "location": "",
-      "description": "04.02.27 ― 06.02.27 Moussem Cities Festival 2027 Darling(s) MOYA MICHAEL & IGOR SHYSHKO / KVS performance dans Acheter des billets",
+      "description": "04.02.27 ― 06.02.27 Moussem Cities Johannesburg Darling(s) MOYA MICHAEL & IGOR SHYSHKO / KVS performance dans Acheter des billets",
       "url": "https://www.kvs.be/fr/Evenement/darling-s-2",
       "image": "https://www.kvs.be/assets/website/images/og-image.775ea487.png",
       "source": "KVS",
       "price_min": null,
       "price_max": null,
-      "uid": "e02145386b532205",
+      "uid": "d32d06133af81a31",
       "colour": "#E07A00",
       "detail_checked": 4,
-      "category": "festivals-celebrations",
+      "category": "other",
       "tags": []
     },
     {
@@ -6162,21 +6238,21 @@
       "tags": []
     },
     {
-      "title": "11.02.27 ― 12.02.27 Moussem Cities Festival 2027 The Black Circus of The Republic of Bantu Albert Ibokwe Khoza Langue: EN Surtitrage: NL • F",
+      "title": "11.02.27 ― 12.02.27 Moussem Cities Johannesburg The Black Circus of The Republic of Bantu Albert Ibokwe Khoza Langue: EN Surtitrage: NL • FR",
       "start": "2027-02-11T00:00:00+01:00",
       "end": null,
       "all_day": true,
       "location": "",
-      "description": "11.02.27 ― 12.02.27 Moussem Cities Festival 2027 The Black Circus of The Republic of Bantu Albert Ibokwe Khoza Langue: EN Surtitrage: NL • FR performance Acheter des billets",
+      "description": "11.02.27 ― 12.02.27 Moussem Cities Johannesburg The Black Circus of The Republic of Bantu Albert Ibokwe Khoza Langue: EN Surtitrage: NL • FR performance Acheter des billets",
       "url": "https://www.kvs.be/fr/Evenement/the-black-circus-of-the-republic-of-bantu-2",
       "image": "https://www.kvs.be/assets/website/images/og-image.775ea487.png",
       "source": "KVS",
       "price_min": null,
       "price_max": null,
-      "uid": "ec8b6be7e8cd4568",
+      "uid": "6b81bbdbc0274228",
       "colour": "#E07A00",
       "detail_checked": 4,
-      "category": "festivals-celebrations",
+      "category": "culture-arts",
       "tags": []
     },
     {
@@ -6424,21 +6500,21 @@
       ]
     },
     {
-      "title": "17.02.27 ― 19.02.27 Moussem Cities Festival 2027 Die Before You Die Junior Mthombeni / theater arsenaal, Moussem, Socha & KVS Langue: NL Sur",
+      "title": "17.02.27 ― 19.02.27 Moussem Cities Johannesburg Die Before You Die Junior Mthombeni / theater arsenaal, Moussem, Socha & KVS Langue: NL Surt",
       "start": "2027-02-17T00:00:00+01:00",
       "end": null,
       "all_day": true,
       "location": "",
-      "description": "17.02.27 ― 19.02.27 Moussem Cities Festival 2027 Die Before You Die Junior Mthombeni / theater arsenaal, Moussem, Socha & KVS Langue: NL Surtitrage: FR • EN theater Infos et billets",
+      "description": "17.02.27 ― 19.02.27 Moussem Cities Johannesburg Die Before You Die Junior Mthombeni / theater arsenaal, Moussem, Socha & KVS Langue: NL Surtitrage: FR • EN theater Infos et billets",
       "url": "https://www.kvs.be/fr/Evenement/die-before-you-die-2",
       "image": "https://www.kvs.be/assets/website/images/og-image.775ea487.png",
       "source": "KVS",
       "price_min": null,
       "price_max": null,
-      "uid": "f4b40f4ce753fa59",
+      "uid": "342505284cd4d521",
       "colour": "#E07A00",
       "detail_checked": 4,
-      "category": "festivals-celebrations",
+      "category": "culture-arts",
       "tags": []
     },
     {
