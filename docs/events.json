@@ -1,15 +1,15 @@
 {
-  "generated": "2026-12-17T21:35:00.674244+01:00",
+  "generated": "2026-12-18T11:59:39.919359+01:00",
   "timezone": "Europe/Brussels",
   "sources": [
     {
       "name": "La Vieille Chéchette",
       "url": "https://chechette.be/lagenda/",
       "colour": "#E8336D",
-      "count": 5,
+      "count": 4,
       "method": "jsonld",
       "stale": false,
-      "last_ok": "2026-12-17"
+      "last_ok": "2026-12-18"
     },
     {
       "name": "GC Pianofabriek",
@@ -27,7 +27,7 @@
       "count": 3,
       "method": "recipe",
       "stale": false,
-      "last_ok": "2026-12-17"
+      "last_ok": "2026-12-18"
     },
     {
       "name": "Recyclart",
@@ -45,7 +45,7 @@
       "count": 6,
       "method": "recipe",
       "stale": false,
-      "last_ok": "2026-12-17"
+      "last_ok": "2026-12-18"
     },
     {
       "name": "Fuse",
@@ -54,7 +54,7 @@
       "count": 12,
       "method": "recipe",
       "stale": false,
-      "last_ok": "2026-12-17"
+      "last_ok": "2026-12-18"
     },
     {
       "name": "Goudblommeke in Papier",
@@ -63,7 +63,7 @@
       "count": 3,
       "method": "wordpress",
       "stale": false,
-      "last_ok": "2026-12-17"
+      "last_ok": "2026-12-18"
     },
     {
       "name": "Le Poche",
@@ -72,7 +72,7 @@
       "count": 6,
       "method": "recipe",
       "stale": false,
-      "last_ok": "2026-12-17"
+      "last_ok": "2026-12-18"
     },
     {
       "name": "Sounds Jazz Club",
@@ -97,9 +97,9 @@
       "url": "https://www.lebrass.be/",
       "colour": "#00937A",
       "count": 4,
-      "method": "none",
-      "stale": true,
-      "last_ok": "2026-12-17"
+      "method": "recipe",
+      "stale": false,
+      "last_ok": "2026-12-18"
     },
     {
       "name": "WIELS",
@@ -108,7 +108,7 @@
       "count": 4,
       "method": "browser",
       "stale": false,
-      "last_ok": "2026-12-17"
+      "last_ok": "2026-12-18"
     },
     {
       "name": "Maison Poème",
@@ -117,7 +117,7 @@
       "count": 27,
       "method": "jsonld",
       "stale": false,
-      "last_ok": "2026-12-17"
+      "last_ok": "2026-12-18"
     },
     {
       "name": "CCLJ",
@@ -171,7 +171,7 @@
       "count": 7,
       "method": "recipe",
       "stale": false,
-      "last_ok": "2026-12-17"
+      "last_ok": "2026-12-18"
     },
     {
       "name": "KVS",
@@ -180,43 +180,43 @@
       "count": 8,
       "method": "recipe",
       "stale": false,
-      "last_ok": "2026-12-17"
+      "last_ok": "2026-12-18"
     },
     {
       "name": "Kaaitheater",
       "url": "https://kaaitheater.be/nl/agenda",
       "colour": "#7B49D6",
-      "count": 1,
-      "method": "none",
-      "stale": true,
-      "last_ok": "2026-12-17"
+      "count": 2,
+      "method": "recipe",
+      "stale": false,
+      "last_ok": "2026-12-18"
     },
     {
       "name": "Ancienne Belgique",
       "url": "https://www.abconcerts.be/fr/agenda",
       "colour": "#C0392B",
-      "count": 4,
+      "count": 6,
       "method": "recipe",
       "stale": false,
-      "last_ok": "2026-12-17"
+      "last_ok": "2026-12-18"
     },
     {
       "name": "Demosphere Bruxelles",
       "url": "https://bxl.demosphere.net/events.ics",
       "colour": "#0F8CA8",
-      "count": 7,
+      "count": 6,
       "method": "ics",
       "stale": false,
-      "last_ok": "2026-12-17"
+      "last_ok": "2026-12-18"
     },
     {
       "name": "CBCS (Brussels social sector agenda)",
       "url": "https://cbcs.be/agenda/?ical=1",
       "colour": "#8A7500",
       "count": 5,
-      "method": "none",
-      "stale": true,
-      "last_ok": "2026-12-17"
+      "method": "ics",
+      "stale": false,
+      "last_ok": "2026-12-18"
     },
     {
       "name": "Quefaire.be brocantes (Brussels region)",
@@ -225,7 +225,7 @@
       "count": 1,
       "method": "jsonld",
       "stale": false,
-      "last_ok": "2026-12-17"
+      "last_ok": "2026-12-18"
     },
     {
       "name": "Brocabrac Belgique",
@@ -243,7 +243,7 @@
       "count": 4,
       "method": "jsonld",
       "stale": false,
-      "last_ok": "2026-12-17"
+      "last_ok": "2026-12-18"
     },
     {
       "name": "Brussels International Hub Events (Meetup)",
@@ -252,7 +252,7 @@
       "count": 4,
       "method": "jsonld",
       "stale": false,
-      "last_ok": "2026-12-17"
+      "last_ok": "2026-12-18"
     },
     {
       "name": "Saint-Gilles brocantes & braderies (commune)",
@@ -288,16 +288,16 @@
       "count": 16,
       "method": "recipe",
       "stale": false,
-      "last_ok": "2026-12-17"
+      "last_ok": "2026-12-18"
     },
     {
       "name": "La Bellone",
       "url": "https://bellone.be/",
       "colour": "#E8336D",
       "count": 3,
-      "method": "none",
-      "stale": true,
-      "last_ok": "2026-12-17"
+      "method": "recipe",
+      "stale": false,
+      "last_ok": "2026-12-18"
     },
     {
       "name": "FTI Brussel (programme page)",
@@ -324,16 +324,16 @@
       "count": 12,
       "method": "recipe",
       "stale": false,
-      "last_ok": "2026-12-17"
+      "last_ok": "2026-12-18"
     },
     {
       "name": "Stuut",
       "url": "https://stuut.info/",
       "colour": "#7B49D6",
-      "count": 4,
-      "method": "none",
-      "stale": true,
-      "last_ok": "2026-12-17"
+      "count": 5,
+      "method": "recipe",
+      "stale": false,
+      "last_ok": "2026-12-18"
     },
     {
       "name": "Centre d'Action Laïque events",
@@ -369,16 +369,16 @@
       "count": 17,
       "method": "recipe",
       "stale": false,
-      "last_ok": "2026-12-17"
+      "last_ok": "2026-12-18"
     },
     {
       "name": "Varia",
       "url": "https://varia.be/en",
       "colour": "#1B6FE0",
       "count": 4,
-      "method": "none",
-      "stale": true,
-      "last_ok": "2026-12-17"
+      "method": "recipe",
+      "stale": false,
+      "last_ok": "2026-12-18"
     },
     {
       "name": "Halles de Schaerbeek",
@@ -387,34 +387,34 @@
       "count": 10,
       "method": "recipe",
       "stale": false,
-      "last_ok": "2026-12-17"
+      "last_ok": "2026-12-18"
     },
     {
       "name": "La Maison du Livre",
       "url": "https://www.lamaisondulivre.be/agenda/",
       "colour": "#E07A00",
-      "count": 5,
-      "method": "none",
-      "stale": true,
-      "last_ok": "2026-12-17"
+      "count": 6,
+      "method": "recipe",
+      "stale": false,
+      "last_ok": "2026-12-18"
     },
     {
       "name": "Forest (commune agenda)",
       "url": "https://forest.brussels/fr/agenda",
       "colour": "#7B49D6",
       "count": 23,
-      "method": "none",
-      "stale": true,
-      "last_ok": "2026-12-17"
+      "method": "recipe",
+      "stale": false,
+      "last_ok": "2026-12-18"
     },
     {
       "name": "Brocantes 1060 (Saint-Gilles)",
       "url": "https://www.brocantes1060.be/",
       "colour": "#C0392B",
       "count": 1,
-      "method": "none",
-      "stale": true,
-      "last_ok": "2026-12-17"
+      "method": "recipe",
+      "stale": false,
+      "last_ok": "2026-12-18"
     },
     {
       "name": "Lire et Écrire",
@@ -432,7 +432,7 @@
       "count": 12,
       "method": "recipe",
       "stale": false,
-      "last_ok": "2026-12-17"
+      "last_ok": "2026-12-18"
     },
     {
       "name": "Latin Clubbing",
@@ -450,7 +450,7 @@
       "count": 1,
       "method": "browser",
       "stale": false,
-      "last_ok": "2026-12-17"
+      "last_ok": "2026-12-18"
     },
     {
       "name": "Les Riches-Claires",
@@ -501,10 +501,10 @@
       "name": "Out.be",
       "url": "https://www.out.be/fr/",
       "colour": "#8A7500",
-      "count": 3,
+      "count": 4,
       "method": "recipe",
       "stale": false,
-      "last_ok": "2026-12-17"
+      "last_ok": "2026-12-18"
     },
     {
       "name": "Brasserie Illegaal",
@@ -522,16 +522,16 @@
       "count": 12,
       "method": "recipe",
       "stale": false,
-      "last_ok": "2026-12-17"
+      "last_ok": "2026-12-18"
     },
     {
       "name": "Financité",
       "url": "https://www.financite.be/",
       "colour": "#00937A",
-      "count": 1,
-      "method": "none",
-      "stale": true,
-      "last_ok": "2026-12-17"
+      "count": 4,
+      "method": "recipe",
+      "stale": false,
+      "last_ok": "2026-12-18"
     },
     {
       "name": "Inter-Environnement Bruxelles (IEB)",
@@ -546,17 +546,17 @@
       "name": "CNCD-11.11.11",
       "url": "https://www.cncd.be/",
       "colour": "#7B49D6",
-      "count": 3,
-      "method": "none",
-      "stale": true,
-      "last_ok": "2026-12-17"
+      "count": 2,
+      "method": "recipe",
+      "stale": false,
+      "last_ok": "2026-12-18"
     },
     {
       "name": "Gresea",
       "url": "https://gresea.be/",
       "colour": "#C0392B",
       "count": 0,
-      "method": "none",
+      "method": "recipe",
       "stale": true,
       "last_ok": "2026-12-16"
     },
@@ -574,7 +574,7 @@
       "url": "https://klimaatcoalitie-coalitionclimat.be/events/?ical=1",
       "colour": "#8A7500",
       "count": 0,
-      "method": "none",
+      "method": "ics",
       "stale": true,
       "last_ok": "2026-11-27"
     },
@@ -585,7 +585,7 @@
       "count": 49,
       "method": "ics",
       "stale": false,
-      "last_ok": "2026-12-17"
+      "last_ok": "2026-12-18"
     },
     {
       "name": "FTI Brussel",
@@ -594,7 +594,7 @@
       "count": 0,
       "method": "manual",
       "stale": false,
-      "last_ok": "2026-12-17"
+      "last_ok": "2026-12-18"
     },
     {
       "name": "Midis de la Poesie",
@@ -603,7 +603,7 @@
       "count": 2,
       "method": "manual",
       "stale": false,
-      "last_ok": "2026-12-17"
+      "last_ok": "2026-12-18"
     },
     {
       "name": "CRUSH festival",
@@ -612,7 +612,7 @@
       "count": 0,
       "method": "manual",
       "stale": false,
-      "last_ok": "2026-12-17"
+      "last_ok": "2026-12-18"
     },
     {
       "name": "Neighbourhood flyer",
@@ -621,7 +621,7 @@
       "count": 0,
       "method": "manual",
       "stale": false,
-      "last_ok": "2026-12-17"
+      "last_ok": "2026-12-18"
     },
     {
       "name": "Surgir asbl (Brasserie Atlas)",
@@ -630,7 +630,7 @@
       "count": 0,
       "method": "manual",
       "stale": false,
-      "last_ok": "2026-12-17"
+      "last_ok": "2026-12-18"
     },
     {
       "name": "Mazette",
@@ -639,7 +639,7 @@
       "count": 1,
       "method": "manual",
       "stale": false,
-      "last_ok": "2026-12-17"
+      "last_ok": "2026-12-18"
     },
     {
       "name": "Welzijnszorg / BOP",
@@ -648,7 +648,7 @@
       "count": 0,
       "method": "manual",
       "stale": false,
-      "last_ok": "2026-12-17"
+      "last_ok": "2026-12-18"
     },
     {
       "name": "ANTE Festival",
@@ -657,7 +657,7 @@
       "count": 0,
       "method": "manual",
       "stale": false,
-      "last_ok": "2026-12-17"
+      "last_ok": "2026-12-18"
     },
     {
       "name": "The Bridge Theatre",
@@ -666,7 +666,7 @@
       "count": 0,
       "method": "manual",
       "stale": false,
-      "last_ok": "2026-12-17"
+      "last_ok": "2026-12-18"
     }
   ],
   "categories": [
@@ -838,7 +838,7 @@
       "source": "La Vieille Chéchette",
       "method": "jsonld",
       "found": 16,
-      "kept": 5,
+      "kept": 4,
       "carried": 0,
       "stale": false,
       "error_class": "",
@@ -851,8 +851,8 @@
       "kept": 0,
       "carried": 0,
       "stale": true,
-      "error_class": "billing",
-      "note": "browser: 401 Unauthorized: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci7uWgGZp8faef45d1TWc\"}"
+      "error_class": "site",
+      "note": "browser: robots.txt disallows https://www.pianofabriek.be/activiteiten"
     },
     {
       "source": "La Tricoterie",
@@ -872,7 +872,7 @@
       "carried": 0,
       "stale": true,
       "error_class": "billing",
-      "note": "llm: skipped (billing failure earlier this run)"
+      "note": "llm: 401 Unauthorized: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci94k86G5jHJRHmwZYkGU\"}"
     },
     {
       "source": "Le Jacques Franck",
@@ -936,13 +936,13 @@
     },
     {
       "source": "BRASS",
-      "method": "none",
-      "found": 0,
-      "kept": 0,
-      "carried": 4,
-      "stale": true,
-      "error_class": "billing",
-      "note": "llm: skipped (billing failure earlier this run)"
+      "method": "recipe",
+      "found": 4,
+      "kept": 4,
+      "carried": 0,
+      "stale": false,
+      "error_class": "",
+      "note": ""
     },
     {
       "source": "WIELS",
@@ -982,7 +982,7 @@
       "carried": 0,
       "stale": true,
       "error_class": "site",
-      "note": "impersonate: ModuleNotFoundError: No module named 'curl_cffi'"
+      "note": "impersonate: robots.txt disallows https://www.tenweyngaert.be/activiteiten"
     },
     {
       "source": "Park Poétik",
@@ -1036,19 +1036,19 @@
     },
     {
       "source": "Kaaitheater",
-      "method": "none",
-      "found": 0,
-      "kept": 0,
-      "carried": 1,
-      "stale": true,
-      "error_class": "billing",
-      "note": "llm: skipped (billing failure earlier this run)"
+      "method": "recipe",
+      "found": 24,
+      "kept": 2,
+      "carried": 0,
+      "stale": false,
+      "error_class": "",
+      "note": ""
     },
     {
       "source": "Ancienne Belgique",
       "method": "recipe",
-      "found": 4,
-      "kept": 4,
+      "found": 6,
+      "kept": 6,
       "carried": 0,
       "stale": false,
       "error_class": "",
@@ -1057,8 +1057,8 @@
     {
       "source": "Demosphere Bruxelles",
       "method": "ics",
-      "found": 8,
-      "kept": 7,
+      "found": 7,
+      "kept": 6,
       "carried": 0,
       "stale": false,
       "error_class": "",
@@ -1066,13 +1066,13 @@
     },
     {
       "source": "CBCS (Brussels social sector agenda)",
-      "method": "none",
-      "found": 0,
-      "kept": 0,
-      "carried": 5,
-      "stale": true,
-      "error_class": "site",
-      "note": "ics: ConnectionError: HTTPSConnectionPool(host='cbcs.be', port=443): Max retries exceeded with url: /agenda/?ical=1 (Caused by NewConnectionError(\"HTTPSConnection(host='cbcs.be', port=443): Failed to "
+      "method": "ics",
+      "found": 6,
+      "kept": 5,
+      "carried": 0,
+      "stale": false,
+      "error_class": "",
+      "note": ""
     },
     {
       "source": "Quefaire.be brocantes (Brussels region)",
@@ -1156,13 +1156,13 @@
     },
     {
       "source": "La Bellone",
-      "method": "none",
-      "found": 0,
-      "kept": 0,
-      "carried": 3,
-      "stale": true,
-      "error_class": "site",
-      "note": "recipe: ConnectionError: HTTPSConnectionPool(host='bellone.be', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='bellone.be', port=443): Failed to estab"
+      "method": "recipe",
+      "found": 3,
+      "kept": 3,
+      "carried": 0,
+      "stale": false,
+      "error_class": "",
+      "note": ""
     },
     {
       "source": "FTI Brussel (programme page)",
@@ -1196,13 +1196,13 @@
     },
     {
       "source": "Stuut",
-      "method": "none",
-      "found": 0,
-      "kept": 0,
-      "carried": 4,
-      "stale": true,
-      "error_class": "site",
-      "note": "recipe: ConnectionError: HTTPSConnectionPool(host='stuut.info', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='stuut.info', port=443): Failed to estab"
+      "method": "recipe",
+      "found": 5,
+      "kept": 5,
+      "carried": 0,
+      "stale": false,
+      "error_class": "",
+      "note": ""
     },
     {
       "source": "Centre d'Action Laïque events",
@@ -1246,13 +1246,13 @@
     },
     {
       "source": "Varia",
-      "method": "none",
-      "found": 0,
-      "kept": 0,
-      "carried": 4,
-      "stale": true,
-      "error_class": "billing",
-      "note": "llm: skipped (billing failure earlier this run)"
+      "method": "recipe",
+      "found": 4,
+      "kept": 4,
+      "carried": 0,
+      "stale": false,
+      "error_class": "",
+      "note": ""
     },
     {
       "source": "Halles de Schaerbeek",
@@ -1266,33 +1266,33 @@
     },
     {
       "source": "La Maison du Livre",
-      "method": "none",
-      "found": 0,
-      "kept": 0,
-      "carried": 5,
-      "stale": true,
-      "error_class": "billing",
-      "note": "llm: skipped (billing failure earlier this run)"
+      "method": "recipe",
+      "found": 7,
+      "kept": 6,
+      "carried": 0,
+      "stale": false,
+      "error_class": "",
+      "note": ""
     },
     {
       "source": "Forest (commune agenda)",
-      "method": "none",
-      "found": 0,
-      "kept": 0,
-      "carried": 23,
-      "stale": true,
-      "error_class": "billing",
-      "note": "llm: skipped (billing failure earlier this run)"
+      "method": "recipe",
+      "found": 23,
+      "kept": 23,
+      "carried": 0,
+      "stale": false,
+      "error_class": "",
+      "note": ""
     },
     {
       "source": "Brocantes 1060 (Saint-Gilles)",
-      "method": "none",
-      "found": 0,
-      "kept": 0,
-      "carried": 1,
-      "stale": true,
-      "error_class": "billing",
-      "note": "llm: skipped (billing failure earlier this run)"
+      "method": "recipe",
+      "found": 10,
+      "kept": 1,
+      "carried": 0,
+      "stale": false,
+      "error_class": "",
+      "note": ""
     },
     {
       "source": "Lire et Écrire",
@@ -1387,8 +1387,8 @@
     {
       "source": "Out.be",
       "method": "recipe",
-      "found": 8,
-      "kept": 3,
+      "found": 9,
+      "kept": 4,
       "carried": 0,
       "stale": false,
       "error_class": "",
@@ -1416,13 +1416,13 @@
     },
     {
       "source": "Financité",
-      "method": "none",
-      "found": 0,
-      "kept": 0,
-      "carried": 1,
-      "stale": true,
-      "error_class": "site",
-      "note": "recipe: ConnectionError: HTTPSConnectionPool(host='www.financite.be', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='www.financite.be', port=443): Fai"
+      "method": "recipe",
+      "found": 4,
+      "kept": 4,
+      "carried": 0,
+      "stale": false,
+      "error_class": "",
+      "note": ""
     },
     {
       "source": "Inter-Environnement Bruxelles (IEB)",
@@ -1436,23 +1436,23 @@
     },
     {
       "source": "CNCD-11.11.11",
-      "method": "none",
-      "found": 0,
-      "kept": 0,
-      "carried": 3,
-      "stale": true,
-      "error_class": "parse",
-      "note": "recipe: nothing found"
+      "method": "recipe",
+      "found": 13,
+      "kept": 2,
+      "carried": 0,
+      "stale": false,
+      "error_class": "",
+      "note": ""
     },
     {
       "source": "Gresea",
-      "method": "none",
-      "found": 0,
+      "method": "recipe",
+      "found": 12,
       "kept": 0,
       "carried": 0,
       "stale": true,
-      "error_class": "parse",
-      "note": "recipe: nothing found"
+      "error_class": "",
+      "note": ""
     },
     {
       "source": "POUR.press",
@@ -1466,13 +1466,13 @@
     },
     {
       "source": "Klimaatcoalitie (Climate Coalition Belgium)",
-      "method": "none",
-      "found": 0,
+      "method": "ics",
+      "found": 2,
       "kept": 0,
       "carried": 0,
       "stale": true,
-      "error_class": "parse",
-      "note": "ics: nothing found"
+      "error_class": "",
+      "note": ""
     },
     {
       "source": "Hackerspace Brussels (HSBXL)",
@@ -1606,213 +1606,6 @@
       "tags_llm_done": true
     },
     {
-      "title": "19h30 Les ami.es du Monde Diplomatique",
-      "start": "2026-12-17T00:00:00+01:00",
-      "end": "2026-12-17T00:00:00+01:00",
-      "all_day": true,
-      "location": "",
-      "description": "<!-- wp:image {\"id\":8177,\"sizeSlug\":\"full\",\"linkDestination\":\"none\"} --> <figure class=\"wp-block-image size-full\"><img src=\"https://chechette.be/wp-content/uploads/2026/11/image-7.png\" alt=\"\" class=\"wp-image-8177\"/></figure> <!-- /wp:image -->",
-      "url": "https://chechette.be/events/19h30-les-ami-es-du-monde-diplomatique/",
-      "image": null,
-      "source": "La Vieille Chéchette",
-      "price_min": null,
-      "price_max": null,
-      "uid": "edfbed980d176096",
-      "colour": "#E8336D",
-      "detail_checked": 4,
-      "category": "other",
-      "tags": []
-    },
-    {
-      "title": "Humour : SURVIVRE / Loubna Jaouhari 17 déc. 2026 > 17 déc. 2026",
-      "start": "2026-12-17T00:00:00+01:00",
-      "end": null,
-      "all_day": true,
-      "location": "",
-      "description": "Humour : SURVIVRE / Loubna Jaouhari 17 déc. 2026 > 17 déc. 2026",
-      "url": "https://www.saintgillesculture.brussels/agenda/events/humour-survivre/loubna-jaouhari",
-      "image": "https://eu-central-1-shared-euc1-02.graphassets.com/cltzz8zxz00pl08ldetw872jo/clvp37dgu118707uv4fiwip43",
-      "source": "Saint-Gilles Culture (agenda)",
-      "price_min": null,
-      "price_max": null,
-      "uid": "d93ebb03b1d694f9",
-      "colour": "#1B6FE0",
-      "detail_checked": 4,
-      "category": "other",
-      "tags": []
-    },
-    {
-      "title": "Slameke 17 déc 2026 Concerts Pianofabriek Saint-Gilles - Bruxelles Tous les troisièmes jeudis du mois, une scène ouverte de slam par Slame",
-      "start": "2026-12-17T20:00:00+01:00",
-      "end": null,
-      "all_day": false,
-      "location": "Pianofabriek, Fortstraat 35, 1060 Sint-Gillis, Bruxelles, Belgique, Saint-Gilles",
-      "description": "Slameke 17 déc 2026 Concerts Pianofabriek Saint-Gilles - Bruxelles Tous les troisièmes jeudis du mois, une scène ouverte de slam par Slameke. Venez partager vos textes et/ou découvrir différents artistes talentueux ! Le format open-mic de Slameke est ouvert à toutes",
-      "url": "https://www.out.be/fr/evenements/221067_slameke.html",
-      "image": "https://www.out.be/assets/img/logo-outbe.svg",
-      "source": "Out.be",
-      "price_min": null,
-      "price_max": null,
-      "uid": "47720c600313d976",
-      "colour": "#8A7500",
-      "detail_checked": 4,
-      "category": "music",
-      "tags": [
-        "evening"
-      ]
-    },
-    {
-      "title": "17 déc",
-      "start": "2026-12-17T00:00:00+01:00",
-      "end": null,
-      "all_day": true,
-      "location": "",
-      "description": "17 déc Bruxelles 17/12/2026 Le Règlement Retour : quels impacts pour les travailleur·euses et les droits... Adopté malgré l'opposition des syndicats et des associations, le nouveau règlement européen sur le retour vise à faciliter les expulsions des personnes sous ordre de quitter le territoire, au",
-      "url": "https://www.cncd.be/conference-reglement-retour-droits-sociaux-bruxelles-17-decembre-2026",
-      "image": "https://www.cncd.be/IMG/logo/spip_fond_login.jpg",
-      "source": "CNCD-11.11.11",
-      "price_min": null,
-      "price_max": null,
-      "uid": "bffe91267c7a1f76",
-      "colour": "#7B49D6",
-      "detail_checked": 4,
-      "category": "other",
-      "tags": [],
-      "stale": true
-    },
-    {
-      "title": "Quand la parole circule… créer les conditions d’un véritable échange",
-      "start": "2026-12-17T09:00:00+00:00",
-      "end": "2026-12-17T10:00:00+00:00",
-      "all_day": false,
-      "location": "1060 Saint-Gilles, Centre Librex Rue Coenraets 66",
-      "description": "plus d'infos sur : https://bxl.demosphere.net/rv/18852",
-      "url": "https://bxl.demosphere.net/rv/18852",
-      "image": null,
-      "source": "Demosphere Bruxelles",
-      "price_min": 10.0,
-      "price_max": 10.0,
-      "uid": "c9b9116fa2eea5d2",
-      "colour": "#0F8CA8",
-      "detail_checked": 4,
-      "category": "other",
-      "tags": []
-    },
-    {
-      "title": "Expo TW - Collectief le 180",
-      "start": "2026-12-17T09:00:00+01:00",
-      "end": null,
-      "all_day": false,
-      "location": "",
-      "description": "Expo TW - Collectief le 180 jeu 17/12 - 09:00 Exposition",
-      "url": "http://forest.brussels/fr/agenda/exposition/2026/expo-tw-collectief-le-180-1",
-      "image": null,
-      "source": "Forest (commune agenda)",
-      "price_min": null,
-      "price_max": null,
-      "uid": "942481c39dd464a4",
-      "colour": "#7B49D6",
-      "detail_checked": 4,
-      "category": "culture-arts",
-      "tags": [],
-      "stale": true
-    },
-    {
-      "title": "Visite collective de l’exposition Postcolonial",
-      "start": "2026-12-17T10:00:00+01:00",
-      "end": null,
-      "all_day": false,
-      "location": "135, rue Belliard, 1000 Bruxelles (dans le parc léopold)",
-      "description": "déc. 17 Visite collective de l’exposition Postcolonial 10h00 - 12h30",
-      "url": "https://stuut.info/Visite-collective-de-l-exposition-Postcolonial-14814",
-      "image": "https://stuut.info/squelettes/images/stuut_lin_fb_1200x627.jpeg",
-      "source": "Stuut",
-      "price_min": 4.0,
-      "price_max": 15.0,
-      "uid": "953bb7e381c86682",
-      "colour": "#7B49D6",
-      "detail_checked": 4,
-      "category": "culture-arts",
-      "tags": [],
-      "stale": true
-    },
-    {
-      "title": "Ali Cherri: Pray, Lips of Clay",
-      "start": "2026-12-17T11:00:00+01:00",
-      "end": null,
-      "all_day": false,
-      "location": "",
-      "description": "Ali Cherri: Pray, Lips of Clay jeu 17/12 - 11:00 Exposition",
-      "url": "http://forest.brussels/fr/agenda/exposition/2026/ali-cherri-pray-lips-of-clay",
-      "image": null,
-      "source": "Forest (commune agenda)",
-      "price_min": null,
-      "price_max": null,
-      "uid": "7632e91ae14d55f4",
-      "colour": "#7B49D6",
-      "detail_checked": 4,
-      "category": "culture-arts",
-      "tags": [],
-      "stale": true
-    },
-    {
-      "title": "Portia Zvavahera: Kuzviramba Mamuri",
-      "start": "2026-12-17T11:00:00+01:00",
-      "end": null,
-      "all_day": false,
-      "location": "",
-      "description": "Portia Zvavahera: Kuzviramba Mamuri jeu 17/12 - 11:00 Exposition",
-      "url": "http://forest.brussels/fr/agenda/exposition/2026/portia-zvavahera-kuzviramba-mamuri",
-      "image": null,
-      "source": "Forest (commune agenda)",
-      "price_min": null,
-      "price_max": null,
-      "uid": "0948153749d29e15",
-      "colour": "#7B49D6",
-      "detail_checked": 4,
-      "category": "culture-arts",
-      "tags": [],
-      "stale": true
-    },
-    {
-      "title": "Lost and Found. La photographie japonaise",
-      "start": "2026-12-17T13:00:00+01:00",
-      "end": null,
-      "all_day": false,
-      "location": "",
-      "description": "Lost and Found. La photographie japonaise jeu 17/12 - 13:00 Exposition",
-      "url": "http://forest.brussels/fr/agenda/exposition/2026/lost-and-found-la-photographie-japonaise",
-      "image": null,
-      "source": "Forest (commune agenda)",
-      "price_min": null,
-      "price_max": null,
-      "uid": "a176119c86dfc91a",
-      "colour": "#7B49D6",
-      "detail_checked": 4,
-      "category": "culture-arts",
-      "tags": [],
-      "stale": true
-    },
-    {
-      "title": "Dernières permanences de l’année !",
-      "start": "2026-12-17T16:00:00+01:00",
-      "end": null,
-      "all_day": false,
-      "location": "La Fleur en papier doré – Rue des Alexiens 55, 1000 Bruxelles",
-      "description": "déc. 17 Dernières permanences de l’année ! 16h00 - 19h00 Bruxelles",
-      "url": "https://stuut.info/Dernieres-permanences-de-l-annee-14746",
-      "image": "https://stuut.info/squelettes/images/stuut_lin_fb_1200x627.jpeg",
-      "source": "Stuut",
-      "price_min": null,
-      "price_max": null,
-      "uid": "88ecb2356eb7d8e9",
-      "colour": "#7B49D6",
-      "detail_checked": 4,
-      "category": "other",
-      "tags": [],
-      "stale": true
-    },
-    {
       "title": "Le Faux Soir",
       "start": "2026-12-17T16:15:00+01:00",
       "end": null,
@@ -1829,69 +1622,6 @@
       "detail_checked": 4,
       "category": "film-cinema",
       "tags": [],
-      "stale": true
-    },
-    {
-      "title": "Chorale militante",
-      "start": "2026-12-17T18:00:00+01:00",
-      "end": null,
-      "all_day": false,
-      "location": "",
-      "description": "déc. 17 Chorale militante 18h00 - 21h30 Bruxelles",
-      "url": "https://stuut.info/Chorale-militante-13548",
-      "image": "https://stuut.info/squelettes/images/stuut_lin_fb_1200x627.jpeg",
-      "source": "Stuut",
-      "price_min": null,
-      "price_max": null,
-      "uid": "361fda4081aa60b5",
-      "colour": "#7B49D6",
-      "detail_checked": 4,
-      "category": "music",
-      "tags": [
-        "evening"
-      ],
-      "stale": true
-    },
-    {
-      "title": "Tai chi avondcursus 1",
-      "start": "2026-12-17T18:00:00+01:00",
-      "end": null,
-      "all_day": false,
-      "location": "",
-      "description": "Tai chi avondcursus 1 jeu 17/12 - 18:00 Sport",
-      "url": "http://forest.brussels/fr/agenda/tai-chi-avondcursus-1",
-      "image": null,
-      "source": "Forest (commune agenda)",
-      "price_min": null,
-      "price_max": null,
-      "uid": "56aa93b8f5c93ccf",
-      "colour": "#7B49D6",
-      "detail_checked": 4,
-      "category": "sport-wellbeing",
-      "tags": [
-        "evening"
-      ],
-      "stale": true
-    },
-    {
-      "title": "Camille Pier 17.12.2026 Scène hiverte Scène-ouverte",
-      "start": "2026-12-17T18:30:00+01:00",
-      "end": null,
-      "all_day": false,
-      "location": "",
-      "description": "Camille Pier 17.12.2026 Scène hiverte Scène-ouverte",
-      "url": "https://www.lamaisondulivre.be/programme/scene-hiverte/",
-      "image": "https://www.lamaisondulivre.be/wp-content/uploads/2025/08/calendar_ssfond.png",
-      "source": "La Maison du Livre",
-      "price_min": null,
-      "price_max": null,
-      "uid": "e5891e260023776a",
-      "colour": "#E07A00",
-      "detail_checked": 4,
-      "category": "other",
-      "tags": [
-        "evening"
-      ],
       "stale": true
     },
     {
@@ -1933,92 +1663,47 @@
       "category": "other",
       "tags": [
         "evening"
-      ],
-      "stale": true
+      ]
     },
     {
-      "title": "Hobby Club Vorst",
-      "start": "2026-12-17T19:30:00+01:00",
-      "end": null,
-      "all_day": false,
-      "location": "",
-      "description": "Hobby Club Vorst jeu 17/12 - 19:30 Cours, Stages et Ateliers",
-      "url": "http://forest.brussels/fr/agenda/hobby-club-vorst",
-      "image": null,
-      "source": "Forest (commune agenda)",
-      "price_min": null,
-      "price_max": null,
-      "uid": "e835a7498273a4ca",
-      "colour": "#7B49D6",
-      "detail_checked": 4,
-      "category": "workshops-creative",
-      "tags": [
-        "evening"
-      ],
-      "stale": true
-    },
-    {
-      "title": "Tai chi avondcursus 2",
-      "start": "2026-12-17T19:30:00+01:00",
-      "end": null,
-      "all_day": false,
-      "location": "",
-      "description": "Tai chi avondcursus 2 jeu 17/12 - 19:30 Sport",
-      "url": "http://forest.brussels/fr/agenda/tai-chi-avondcursus-2",
-      "image": null,
-      "source": "Forest (commune agenda)",
-      "price_min": null,
-      "price_max": null,
-      "uid": "6c9f44d4f4f40be3",
-      "colour": "#7B49D6",
-      "detail_checked": 4,
-      "category": "sport-wellbeing",
-      "tags": [
-        "evening"
-      ],
-      "stale": true
-    },
-    {
-      "title": "Yoga en meditatie",
-      "start": "2026-12-17T19:30:00+01:00",
-      "end": null,
-      "all_day": false,
-      "location": "",
-      "description": "Yoga en meditatie jeu 17/12 - 19:30 Sport",
-      "url": "http://forest.brussels/fr/agenda/yoga-en-meditatie",
-      "image": null,
-      "source": "Forest (commune agenda)",
-      "price_min": null,
-      "price_max": null,
-      "uid": "0e014a18cbaf75f7",
-      "colour": "#7B49D6",
-      "detail_checked": 4,
-      "category": "sport-wellbeing",
-      "tags": [
-        "evening"
-      ],
-      "stale": true
-    },
-    {
-      "title": "Conférence gesticulée « UNE RÉVOLTE NOMMÉE DÉSIR »",
+      "title": "do 17.12.26 20:00 Rébecca Chaillon La Parabole du Seum",
       "start": "2026-12-17T20:00:00+01:00",
       "end": null,
       "all_day": false,
-      "location": "La Fleur en papier doré – Rue des Alexiens 55, 1000 Bruxelles",
-      "description": "déc. 17 Conférence gesticulée « UNE RÉVOLTE NOMMÉE DÉSIR » 20h00 - 22h30 Bruxelles",
-      "url": "https://stuut.info/Conference-gesticulee-UNE-REVOLTE-NOMMEE-DESIR-14820",
-      "image": "https://stuut.info/squelettes/images/stuut_lin_fb_1200x627.jpeg",
-      "source": "Stuut",
-      "price_min": null,
-      "price_max": null,
-      "uid": "889d8c680aa32537",
+      "location": "Théâtre National, Emile Jacqmainlaan 111-115, Bruxelles",
+      "description": "do 17.12.26 20:00 Rébecca Chaillon La Parabole du Seum theater Théâtre National",
+      "url": "https://kaaitheater.be/nl/agenda/26-27/la-parabole-du-seum",
+      "image": null,
+      "source": "Kaaitheater",
+      "price_min": 20.0,
+      "price_max": 40.0,
+      "uid": "75dd5d3ba3c40e10",
       "colour": "#7B49D6",
       "detail_checked": 4,
-      "category": "talks-discussions",
+      "category": "culture-arts",
       "tags": [
         "evening"
-      ],
-      "stale": true
+      ]
+    },
+    {
+      "title": "do 17.12.26 20:30 Khadija El Kharraz Alami SHRINE",
+      "start": "2026-12-17T20:30:00+01:00",
+      "end": null,
+      "all_day": false,
+      "location": "KVS BOX, Arduinkaai 7, Bruxelles",
+      "description": "do 17.12.26 20:30 Khadija El Kharraz Alami SHRINE theater KVS BOX",
+      "url": "https://kaaitheater.be/nl/agenda/26-27/shrine",
+      "image": null,
+      "source": "Kaaitheater",
+      "price_min": 14.0,
+      "price_max": 26.0,
+      "uid": "d61a043291240729",
+      "colour": "#7B49D6",
+      "detail_checked": 4,
+      "category": "culture-arts",
+      "tags": [
+        "evening"
+      ]
     },
     {
       "title": "Dirty Dancing",
@@ -2060,24 +1745,62 @@
       "tags": []
     },
     {
-      "title": "Écouter Pause abatnight ven 18 déc '26 AB Grande salle braindance_2026: DJ HEARTSTRING + echofarmer, Effy, BOY&GIRL, KŌMA, Fafi Abdel Nour,",
-      "start": "2026-12-18T21:30:00+01:00",
+      "title": "L'appel des mutantes",
+      "start": "2026-12-18T20:30:00+01:00",
       "end": null,
       "all_day": false,
-      "location": "",
-      "description": "Écouter Pause abatnight ven 18 déc '26 AB Grande salle braindance_2026: DJ HEARTSTRING + echofarmer, Effy, BOY&GIRL, KŌMA, Fafi Abdel Nour, Helena Lauwaert, offcircuit, Saidah, JEKKAMAÏ DJ Heartstring aux commandes d’une nuit club exclusive pour les cinq ans de braindance_ Party Derniers tickets",
-      "url": "https://www.abconcerts.be/fr/agenda/braindance2026-dj-heartstring/a10Qw000001sLi1IAE",
-      "image": "https://abconcerts.be/assets/website/components/images/og-image.1c2180e4.png",
-      "source": "Ancienne Belgique",
-      "price_min": 6.8,
-      "price_max": 35.0,
-      "uid": "bafae120006d1d06",
-      "colour": "#C0392B",
+      "location": "Studio Varia, 154, rue Gray, Bruxelles",
+      "description": "L'appel des mutantes Singing Theater Performance CRUSH L'appel des mutantes Lucile Charnier 10—18.12.2026 10—18.12.2026 Studio Varia A funny and uplifting one-woman show that playfully explores – with incredible tenderness – the unspoken issues surrounding the onset of illness within a family.",
+      "url": "https://varia.be/en/programme/2026-2027/lucile-charnier/lappel-des-mutantes",
+      "image": "https://varia.be/themes/_custom/frontend/assets/css/images/logo/TheatreVaria.png",
+      "source": "Varia",
+      "price_min": 10.0,
+      "price_max": 27.0,
+      "uid": "1fb071356aceee7a",
+      "colour": "#1B6FE0",
       "detail_checked": 4,
       "category": "culture-arts",
       "tags": [
         "evening"
       ]
+    },
+    {
+      "title": "Le Mauvais sort",
+      "start": "2026-12-18T20:00:00+01:00",
+      "end": null,
+      "all_day": false,
+      "location": "Théâtre Varia, Rue du Sceptre 78, Ixelles",
+      "description": "Le Mauvais sort Theater Le Mauvais sort Céline Champinot 16—18.12.2026 16—18.12.2026 Théâtre Varia Following *Juliette and Romeo Are Dead*, Céline Champinot continues her series on *Love and the West*. The director explores how desire can be a driving and political force in our societies, focusing o",
+      "url": "https://varia.be/en/programme/2026-2027/celine-champinot/le-mauvais-sort",
+      "image": "https://varia.be/themes/_custom/frontend/assets/css/images/logo/TheatreVaria.png",
+      "source": "Varia",
+      "price_min": 13.0,
+      "price_max": 36.0,
+      "uid": "214ba5723c278644",
+      "colour": "#1B6FE0",
+      "detail_checked": 4,
+      "category": "culture-arts",
+      "tags": [
+        "evening"
+      ]
+    },
+    {
+      "title": "Home Alone in Concert 18 déc 2026 Concerts Classique / Contemporain / Baroque / Carillons Forest National Forest - Bruxelles Home Alone in",
+      "start": "2026-12-18T00:00:00+01:00",
+      "end": null,
+      "all_day": true,
+      "location": "Forest National, Av. Victor Rousseau 208, 1190 Forest, Belgique, Forest",
+      "description": "Home Alone in Concert 18 déc 2026 Concerts Classique / Contemporain / Baroque / Carillons Forest National Forest - Bruxelles Home Alone in Concert ramène le classique ultime de Noël sur grand écran. Lors de cette production festive, le film est projeté dans son intégralité, tandis que pas moins de",
+      "url": "https://www.out.be/fr/evenements/214458_home-alone-in-concert.html",
+      "image": "https://www.out.be/assets/img/logo-outbe.svg",
+      "source": "Out.be",
+      "price_min": 100.0,
+      "price_max": 100.0,
+      "uid": "efb58386cdf50a7d",
+      "colour": "#8A7500",
+      "detail_checked": 4,
+      "category": "music",
+      "tags": []
     },
     {
       "title": "Dec 18 Sold Out LEATHER NOTEBOOK COVER Ixelles , Belgium Atelier ponctuel Event Sold Out Event Info",
@@ -2116,23 +1839,58 @@
       "tags": []
     },
     {
-      "title": "18 déc",
+      "title": "Désarmer l’ISDS avant qu’il nous désarme",
       "start": "2026-12-18T00:00:00+01:00",
       "end": null,
       "all_day": true,
       "location": "",
-      "description": "18 déc Bertrix 18/12/2026 Journée internationale des personnes migrantes - Théâtre, souper 11.11.11, et... Cette année, la la Coordination Luxembourgeoise Asile Migration (Coluxam) vous invite à Bertrix, pour découvrir la pièce 'Frontera', à l'occasion de la journée internationale des personnes migr",
-      "url": "https://www.cncd.be/Journee-internationale-des",
+      "description": "Désarmer l’ISDS avant qu’il nous désarme Arnaud Zacharie 18/12/2026 Les accords internationaux de protection des investissements, comme l’arbitrage investisseur-État (ISDS), constituent un risque financier...",
+      "url": "https://www.cncd.be/desarmer-l-isds-avant-qu-il-nous-desarme",
       "image": "https://www.cncd.be/IMG/logo/spip_fond_login.jpg",
       "source": "CNCD-11.11.11",
-      "price_min": 5.0,
-      "price_max": 10.0,
-      "uid": "8586d1954e98e979",
+      "price_min": null,
+      "price_max": null,
+      "uid": "484bd98ae93b44f1",
+      "colour": "#7B49D6",
+      "detail_checked": 4,
+      "category": "other",
+      "tags": []
+    },
+    {
+      "title": "Violences basées sur le genre : un enjeu de solidarité internationale",
+      "start": "2026-12-18T00:00:00+01:00",
+      "end": null,
+      "all_day": true,
+      "location": "",
+      "description": "Violences basées sur le genre : un enjeu de solidarité internationale Alice Beck 18/12/2026 Dans un contexte mondial marqué par les conflits armés, les crises liées au dérèglement climatique et la montée des discours masculinistes, les...",
+      "url": "https://www.cncd.be/violences-basees-sur-le-genre-un-enjeu-de-solidarite-internationale",
+      "image": "https://www.cncd.be/IMG/logo/spip_fond_login.jpg",
+      "source": "CNCD-11.11.11",
+      "price_min": null,
+      "price_max": null,
+      "uid": "d67de03a43ff605d",
+      "colour": "#7B49D6",
+      "detail_checked": 4,
+      "category": "activism-justice",
+      "tags": []
+    },
+    {
+      "title": "Expo TW - Collectief le 180",
+      "start": "2026-12-18T09:00:00+01:00",
+      "end": null,
+      "all_day": false,
+      "location": "",
+      "description": "Expo TW - Collectief le 180 ven 18/12 - 09:00 Exposition",
+      "url": "http://forest.brussels/fr/agenda/exposition/2026/expo-tw-collectief-le-180-1",
+      "image": null,
+      "source": "Forest (commune agenda)",
+      "price_min": null,
+      "price_max": null,
+      "uid": "a5d826ef74699f8b",
       "colour": "#7B49D6",
       "detail_checked": 4,
       "category": "culture-arts",
-      "tags": [],
-      "stale": true
+      "tags": []
     },
     {
       "title": "Pilates 2",
@@ -2150,8 +1908,7 @@
       "colour": "#7B49D6",
       "detail_checked": 4,
       "category": "sport-wellbeing",
-      "tags": [],
-      "stale": true
+      "tags": []
     },
     {
       "title": "Open Coworking Day: Join and Cowork on Your Projects",
@@ -2172,19 +1929,19 @@
       "tags": []
     },
     {
-      "title": "Formation d’aide-ménagèr.e Titres services",
+      "title": "P’tit dej. solidaire + accueil",
       "start": "2026-12-18T10:00:00+01:00",
       "end": null,
       "all_day": false,
-      "location": "",
-      "description": "18 Formation d’aide-ménagèr.e Titres services",
-      "url": "https://anderlecht.be/fr/agenda/formation-d-aide-menagere-titres-services-1",
-      "image": null,
-      "source": "Anderlecht (commune agenda)",
-      "price_min": null,
-      "price_max": null,
-      "uid": "ff37ecb06d66bd3a",
-      "colour": "#8A7500",
+      "location": "à la Maison de la Paix à Bruxelles – rue van Elewyck n°35 (quartier Flagey)",
+      "description": "déc. 18 P’tit dej. solidaire + accueil 10h00 - 13h00 Bruxelles",
+      "url": "https://stuut.info/P-tit-dej-solidaire-accueil-13732",
+      "image": "https://stuut.info/squelettes/images/stuut_lin_fb_1200x627.jpeg",
+      "source": "Stuut",
+      "price_min": 4.0,
+      "price_max": 15.0,
+      "uid": "f00c75fe28abf348",
+      "colour": "#7B49D6",
       "detail_checked": 4,
       "category": "other",
       "tags": []
@@ -2205,61 +1962,42 @@
       "colour": "#7B49D6",
       "detail_checked": 4,
       "category": "sport-wellbeing",
-      "tags": [],
-      "stale": true
+      "tags": []
     },
     {
-      "title": "Visite des Musées Maison d'Erasme & Béguinage",
+      "title": "Portia Zvavahera: Kuzviramba Mamuri",
       "start": "2026-12-18T11:00:00+01:00",
       "end": null,
       "all_day": false,
       "location": "",
-      "description": "18 Visite des Musées Maison d'Erasme & Béguinage",
-      "url": "https://anderlecht.be/fr/agenda/visite-des-musees-maison-d-erasme-beguinage",
+      "description": "Portia Zvavahera: Kuzviramba Mamuri ven 18/12 - 11:00 Exposition",
+      "url": "http://forest.brussels/fr/agenda/exposition/2026/portia-zvavahera-kuzviramba-mamuri",
       "image": null,
-      "source": "Anderlecht (commune agenda)",
+      "source": "Forest (commune agenda)",
       "price_min": null,
       "price_max": null,
-      "uid": "0829773ef4c88012",
-      "colour": "#8A7500",
+      "uid": "b7fbe6ca3810fd34",
+      "colour": "#7B49D6",
       "detail_checked": 4,
-      "category": "other",
+      "category": "culture-arts",
       "tags": []
     },
     {
-      "title": "Go Away Sorrow of the World - Robbert&Frank Frank&Robbert",
+      "title": "Ali Cherri: Pray, Lips of Clay",
       "start": "2026-12-18T11:00:00+01:00",
       "end": null,
       "all_day": false,
       "location": "",
-      "description": "18 Go Away Sorrow of the World - Robbert&Frank Frank&Robbert",
-      "url": "https://anderlecht.be/fr/agenda/go-away-sorrow-world-robbertfrank-frankrobbert",
+      "description": "Ali Cherri: Pray, Lips of Clay ven 18/12 - 11:00 Exposition",
+      "url": "http://forest.brussels/fr/agenda/exposition/2026/ali-cherri-pray-lips-of-clay",
       "image": null,
-      "source": "Anderlecht (commune agenda)",
+      "source": "Forest (commune agenda)",
       "price_min": null,
       "price_max": null,
-      "uid": "93e40b58ec3de8bd",
-      "colour": "#8A7500",
+      "uid": "aa7482e98d9e7d40",
+      "colour": "#7B49D6",
       "detail_checked": 4,
-      "category": "other",
-      "tags": []
-    },
-    {
-      "title": "Hatha yoga matin",
-      "start": "2026-12-18T11:15:00+01:00",
-      "end": null,
-      "all_day": false,
-      "location": "",
-      "description": "18 Hatha yoga matin",
-      "url": "https://anderlecht.be/fr/agenda/hatha-yoga-matin",
-      "image": null,
-      "source": "Anderlecht (commune agenda)",
-      "price_min": null,
-      "price_max": null,
-      "uid": "7b26e51d94dcc8b5",
-      "colour": "#8A7500",
-      "detail_checked": 4,
-      "category": "sport-wellbeing",
+      "category": "culture-arts",
       "tags": []
     },
     {
@@ -2278,8 +2016,7 @@
       "colour": "#7B49D6",
       "detail_checked": 4,
       "category": "sport-wellbeing",
-      "tags": [],
-      "stale": true
+      "tags": []
     },
     {
       "title": "Rassemblement : Soutien à Karim, photoreporter de rue indépendant",
@@ -2318,21 +2055,57 @@
       "tags": []
     },
     {
-      "title": "dans 16h Manifestation Soutien à Karim ! Vendredi 18 décembre 2026 à 13:00 Bruxelles - 1000",
+      "title": "dans 1h Manifestation Soutien à Karim ! Vendredi 18 décembre 2026 à 13:00 Bruxelles - 1000",
       "start": "2026-12-18T13:00:00+01:00",
       "end": null,
       "all_day": false,
       "location": "Bruxelles, Place Poelaert - Poelaertplein, Bruxelles",
-      "description": "dans 16h Manifestation Soutien à Karim ! Vendredi 18 décembre 2026 à 13:00 Bruxelles - 1000",
+      "description": "dans 1h Manifestation Soutien à Karim ! Vendredi 18 décembre 2026 à 13:00 Bruxelles - 1000",
       "url": "https://protestbase.be/event/896f012c-4db9-4afa-81a7-724bada5719e",
       "image": "https://protestbase.be/og.jpg",
       "source": "Protestbase Bruxelles",
       "price_min": null,
       "price_max": null,
-      "uid": "114a003ec3429acf",
+      "uid": "840418076f529f69",
       "colour": "#E07A00",
       "detail_checked": 4,
       "category": "activism-justice",
+      "tags": []
+    },
+    {
+      "title": "Rassemblement de soutien à Karim, photoreporter de rue indépendant",
+      "start": "2026-12-18T13:00:00+01:00",
+      "end": null,
+      "all_day": false,
+      "location": "",
+      "description": "déc. 18 Rassemblement de soutien à Karim, photoreporter de rue indépendant 13h00 - 16h00 Bruxelles",
+      "url": "https://stuut.info/Rassemblement-de-soutien-a-Karim-photoreporter-de-rue-independant-14914",
+      "image": "https://stuut.info/squelettes/images/stuut_lin_fb_1200x627.jpeg",
+      "source": "Stuut",
+      "price_min": 250.0,
+      "price_max": 500.0,
+      "uid": "1e629ae8729998ae",
+      "colour": "#7B49D6",
+      "detail_checked": 4,
+      "category": "other",
+      "tags": []
+    },
+    {
+      "title": "Lost and Found. La photographie japonaise",
+      "start": "2026-12-18T13:00:00+01:00",
+      "end": null,
+      "all_day": false,
+      "location": "",
+      "description": "Lost and Found. La photographie japonaise ven 18/12 - 13:00 Exposition",
+      "url": "http://forest.brussels/fr/agenda/exposition/2026/lost-and-found-la-photographie-japonaise",
+      "image": null,
+      "source": "Forest (commune agenda)",
+      "price_min": null,
+      "price_max": null,
+      "uid": "c80a5796dc347482",
+      "colour": "#7B49D6",
+      "detail_checked": 4,
+      "category": "culture-arts",
       "tags": []
     },
     {
@@ -2369,8 +2142,7 @@
       "colour": "#7B49D6",
       "detail_checked": 4,
       "category": "markets-fairs",
-      "tags": [],
-      "stale": true
+      "tags": []
     },
     {
       "title": "Wild Horse Nine",
@@ -2390,6 +2162,44 @@
       "category": "film-cinema",
       "tags": [],
       "stale": true
+    },
+    {
+      "title": "[Rencontre] Frontex : L’antiquiz !",
+      "start": "2026-12-18T16:00:00+01:00",
+      "end": null,
+      "all_day": false,
+      "location": "à la Maison de la Paix à Bruxelles – rue van Elewyck n°35 (quartier Flagey)",
+      "description": "déc. 18 [Rencontre] Frontex : L’antiquiz ! 16h00 - 19h00",
+      "url": "https://stuut.info/Rencontre-Frontex-L-antiquiz-14894",
+      "image": "https://stuut.info/squelettes/images/stuut_lin_fb_1200x627.jpeg",
+      "source": "Stuut",
+      "price_min": 5.0,
+      "price_max": 15.0,
+      "uid": "4870af79332486aa",
+      "colour": "#7B49D6",
+      "detail_checked": 4,
+      "category": "other",
+      "tags": []
+    },
+    {
+      "title": "Permanence info & buvette du Steki",
+      "start": "2026-12-18T17:00:00+01:00",
+      "end": null,
+      "all_day": false,
+      "location": "à la Maison de la Paix à Bruxelles – rue van Elewyck n°35 (quartier Flagey)",
+      "description": "déc. 18 Permanence info & buvette du Steki 17h00 - 21h00 Bruxelles",
+      "url": "https://stuut.info/Permanence-info-buvette-du-Steki-5810",
+      "image": "https://stuut.info/squelettes/images/stuut_lin_fb_1200x627.jpeg",
+      "source": "Stuut",
+      "price_min": null,
+      "price_max": null,
+      "uid": "52e296cc5eee0a5f",
+      "colour": "#7B49D6",
+      "detail_checked": 4,
+      "category": "other",
+      "tags": [
+        "evening"
+      ]
     },
     {
       "title": "Visites de la Brasserie de l'Ermitage",
@@ -2461,21 +2271,41 @@
       ]
     },
     {
-      "title": "dans 21h Manifestation Les Vendredis de la Palestine Vendredi 18 décembre 2026 à 18:00 Bruxelles - 1000",
+      "title": "dans 6h Manifestation Les Vendredis de la Palestine Vendredi 18 décembre 2026 à 18:00 Bruxelles - 1000",
       "start": "2026-12-18T18:00:00+01:00",
       "end": null,
       "all_day": false,
       "location": "Bruxelles, Ravensteinstraat, Bruxelles",
-      "description": "dans 21h Manifestation Les Vendredis de la Palestine Vendredi 18 décembre 2026 à 18:00 Bruxelles - 1000",
+      "description": "dans 6h Manifestation Les Vendredis de la Palestine Vendredi 18 décembre 2026 à 18:00 Bruxelles - 1000",
       "url": "https://protestbase.be/event/2d17d7c2-7582-40a2-9acd-5e6551ff7bc3",
       "image": "https://protestbase.be/og.jpg",
       "source": "Protestbase Bruxelles",
       "price_min": null,
       "price_max": null,
-      "uid": "e5bf27492a18357e",
+      "uid": "c22af078437baec4",
       "colour": "#E07A00",
       "detail_checked": 4,
       "category": "activism-justice",
+      "tags": [
+        "evening"
+      ]
+    },
+    {
+      "title": "AG festive Commune Colère",
+      "start": "2026-12-18T18:00:00+01:00",
+      "end": null,
+      "all_day": false,
+      "location": "",
+      "description": "déc. 18 AG festive Commune Colère 18h00 - 23h00 Bruxelles",
+      "url": "https://stuut.info/AG-festive-Commune-Colere-14798",
+      "image": "https://stuut.info/squelettes/images/stuut_lin_fb_1200x627.jpeg",
+      "source": "Stuut",
+      "price_min": 33.5,
+      "price_max": 700.0,
+      "uid": "f74882e65c35e1b3",
+      "colour": "#7B49D6",
+      "detail_checked": 4,
+      "category": "other",
       "tags": [
         "evening"
       ]
@@ -2519,8 +2349,7 @@
       "category": "culture-arts",
       "tags": [
         "evening"
-      ],
-      "stale": true
+      ]
     },
     {
       "title": "Hatha yoga soirée",
@@ -2541,48 +2370,6 @@
       "tags": [
         "evening"
       ]
-    },
-    {
-      "title": "Le Mauvais sort",
-      "start": "2026-12-18T20:00:00+01:00",
-      "end": null,
-      "all_day": false,
-      "location": "Théâtre Varia, Rue du Sceptre 78, Ixelles",
-      "description": "Le Mauvais sort Theater Le Mauvais sort Céline Champinot 16—18.12.2026 16—18.12.2026 Théâtre Varia Following *Juliette and Romeo Are Dead*, Céline Champinot continues her series on *Love and the West*. The director explores how desire can be a driving and political force in our societies, focusing o",
-      "url": "https://varia.be/en/programme/2026-2027/celine-champinot/le-mauvais-sort",
-      "image": "https://varia.be/themes/_custom/frontend/assets/css/images/logo/TheatreVaria.png",
-      "source": "Varia",
-      "price_min": 13.0,
-      "price_max": 36.0,
-      "uid": "214ba5723c278644",
-      "colour": "#1B6FE0",
-      "detail_checked": 4,
-      "category": "culture-arts",
-      "tags": [
-        "evening"
-      ],
-      "stale": true
-    },
-    {
-      "title": "L'appel des mutantes",
-      "start": "2026-12-18T20:30:00+01:00",
-      "end": null,
-      "all_day": false,
-      "location": "Studio Varia, 154, rue Gray, Bruxelles",
-      "description": "L'appel des mutantes Singing Theater Performance CRUSH L'appel des mutantes Lucile Charnier 10—18.12.2026 10—18.12.2026 Studio Varia A funny and uplifting one-woman show that playfully explores – with incredible tenderness – the unspoken issues surrounding the onset of illness within a family.",
-      "url": "https://varia.be/en/programme/2026-2027/lucile-charnier/lappel-des-mutantes",
-      "image": "https://varia.be/themes/_custom/frontend/assets/css/images/logo/TheatreVaria.png",
-      "source": "Varia",
-      "price_min": 10.0,
-      "price_max": 27.0,
-      "uid": "1fb071356aceee7a",
-      "colour": "#1B6FE0",
-      "detail_checked": 4,
-      "category": "culture-arts",
-      "tags": [
-        "evening"
-      ],
-      "stale": true
     },
     {
       "title": "La Bola Negra",
@@ -2682,67 +2469,6 @@
       "tags": []
     },
     {
-      "title": "lab sam 19 déc '26 AB Salon Impro 'Night Aladar + Aladar Faites vos premiers pas sur scène lors de cette jam conviviale! Concert Gratuit - i",
-      "start": "2026-12-19T18:00:00+01:00",
-      "end": null,
-      "all_day": false,
-      "location": "",
-      "description": "lab sam 19 déc '26 AB Salon Impro 'Night Aladar + Aladar Faites vos premiers pas sur scène lors de cette jam conviviale! Concert Gratuit - inscription",
-      "url": "https://www.abconcerts.be/fr/agenda/impro-night-aladar/a10Qw00000MPvL0IAL",
-      "image": "https://abconcerts.be/assets/website/components/images/og-image.1c2180e4.png",
-      "source": "Ancienne Belgique",
-      "price_min": null,
-      "price_max": null,
-      "uid": "8eab451302827480",
-      "colour": "#C0392B",
-      "detail_checked": 4,
-      "category": "music",
-      "tags": [
-        "evening",
-        "free"
-      ]
-    },
-    {
-      "title": "general sam 19 déc '26 AB Club Tommigun + uma shanti dew Soirée de lancement du nouvel album des maîtres bruxellois du « heartbreakhangovert",
-      "start": "2026-12-19T19:00:00+01:00",
-      "end": null,
-      "all_day": false,
-      "location": "",
-      "description": "general sam 19 déc '26 AB Club Tommigun + uma shanti dew Soirée de lancement du nouvel album des maîtres bruxellois du « heartbreakhangovertunes » Concert Complet",
-      "url": "https://www.abconcerts.be/fr/agenda/tommigun/a10Qw00000HqJZRIA3",
-      "image": "https://abconcerts.be/assets/website/components/images/og-image.1c2180e4.png",
-      "source": "Ancienne Belgique",
-      "price_min": 3.4,
-      "price_max": 27.0,
-      "uid": "e347c247f0ff6fd6",
-      "colour": "#C0392B",
-      "detail_checked": 4,
-      "category": "music",
-      "tags": [
-        "evening"
-      ]
-    },
-    {
-      "title": "general sam 19 déc '26 AB Grande salle Passi & Neg' Marrons + DJ Vega, K.ZIA, Bonnet Sumo Des légendes du Rap fr, une scène mythique, un son",
-      "start": "2026-12-19T19:00:00+01:00",
-      "end": null,
-      "all_day": false,
-      "location": "",
-      "description": "general sam 19 déc '26 AB Grande salle Passi & Neg' Marrons + DJ Vega, K.ZIA, Bonnet Sumo Des légendes du Rap fr, une scène mythique, un son classique Concert Acheter",
-      "url": "https://www.abconcerts.be/fr/agenda/passi-neg-marrons/a10Qw00000HQ1rWIAT",
-      "image": "https://abconcerts.be/assets/website/components/images/og-image.1c2180e4.png",
-      "source": "Ancienne Belgique",
-      "price_min": 9.2,
-      "price_max": 48.0,
-      "uid": "b1124059579f4957",
-      "colour": "#C0392B",
-      "detail_checked": 4,
-      "category": "music",
-      "tags": [
-        "evening"
-      ]
-    },
-    {
       "title": "Flesh Cie Still Life/ Sophie Linsmaux & Aurelio Mergola 15 – 19.12.2026",
       "start": "2026-12-19T00:00:00+01:00",
       "end": null,
@@ -2761,6 +2487,42 @@
       "tags": []
     },
     {
+      "title": "Concert : Zinne Kabar 19 déc. 2026 > 19 déc. 2026",
+      "start": "2026-12-19T00:00:00+01:00",
+      "end": null,
+      "all_day": true,
+      "location": "",
+      "description": "Concert : Zinne Kabar 19 déc. 2026 > 19 déc. 2026",
+      "url": "https://www.saintgillesculture.brussels/agenda/events/concert-zinne-kabar",
+      "image": "https://eu-central-1-shared-euc1-02.graphassets.com/cltzz8zxz00pl08ldetw872jo/clvp37dgu118707uv4fiwip43",
+      "source": "Saint-Gilles Culture (agenda)",
+      "price_min": 10.0,
+      "price_max": 15.0,
+      "uid": "e572e5739251a601",
+      "colour": "#1B6FE0",
+      "detail_checked": 4,
+      "category": "music",
+      "tags": []
+    },
+    {
+      "title": "Impro 'Night Aladar 19 déc 2026 Concerts Pop / Rock / Pop-Rock Ancienne Belgique (AB) Bruxelles - Bruxelles Impro'Nights est un concept d'",
+      "start": "2026-12-19T00:00:00+01:00",
+      "end": null,
+      "all_day": true,
+      "location": "Ancienne Belgique, 110 Boulevard Anspachlaan, 1000 Bruxelles, Bruxelles, Belgique, 1000 Bruxelles, Bruxelles, Belgique, Bruxelles",
+      "description": "Impro 'Night Aladar 19 déc 2026 Concerts Pop / Rock / Pop-Rock Ancienne Belgique (AB) Bruxelles - Bruxelles Impro'Nights est un concept d'ALADAR qui allie open mic et jam sessions.En début de soirée, le public est libre d'utiliser la scène pour une brève prestation dans son domaine d'expression :",
+      "url": "https://www.out.be/fr/evenements/219413_impro-night-aladar.html",
+      "image": "https://www.out.be/assets/img/logo-outbe.svg",
+      "source": "Out.be",
+      "price_min": 20.99,
+      "price_max": 27.99,
+      "uid": "8984fed56171d402",
+      "colour": "#8A7500",
+      "detail_checked": 4,
+      "category": "music",
+      "tags": []
+    },
+    {
       "title": "Conversatietafel Nederlands",
       "start": "2026-12-19T09:30:00+01:00",
       "end": null,
@@ -2776,8 +2538,7 @@
       "colour": "#7B49D6",
       "detail_checked": 4,
       "category": "workshops-creative",
-      "tags": [],
-      "stale": true
+      "tags": []
     },
     {
       "title": "Chouette! On lit... pour les bébés",
@@ -2795,8 +2556,7 @@
       "colour": "#7B49D6",
       "detail_checked": 4,
       "category": "other",
-      "tags": [],
-      "stale": true
+      "tags": []
     },
     {
       "title": "Verteluurtje",
@@ -2814,8 +2574,7 @@
       "colour": "#7B49D6",
       "detail_checked": 4,
       "category": "other",
-      "tags": [],
-      "stale": true
+      "tags": []
     },
     {
       "title": "Offline",
@@ -2878,23 +2637,22 @@
       "tags": []
     },
     {
-      "title": "za 19.12.26 16:00 Rébecca Chaillon La Parabole du Seum",
-      "start": "2026-12-19T16:00:00+01:00",
+      "title": "Visites de la Brasserie de l'Ermitage",
+      "start": "2026-12-19T15:00:00+01:00",
       "end": null,
       "all_day": false,
-      "location": "Théâtre National, Emile Jacqmainlaan 111-115, Bruxelles",
-      "description": "za 19.12.26 16:00 Rébecca Chaillon La Parabole du Seum theater Théâtre National Tickets",
-      "url": "https://kaaitheater.be/nl/agenda/26-27/la-parabole-du-seum",
+      "location": "",
+      "description": "19 Visites de la Brasserie de l'Ermitage",
+      "url": "https://anderlecht.be/fr/agenda/visites-de-la-brasserie-de-l-ermitage",
       "image": null,
-      "source": "Kaaitheater",
-      "price_min": 20.0,
-      "price_max": 40.0,
-      "uid": "dead9448f5985fdb",
-      "colour": "#7B49D6",
+      "source": "Anderlecht (commune agenda)",
+      "price_min": null,
+      "price_max": null,
+      "uid": "80c5829f98df7489",
+      "colour": "#8A7500",
       "detail_checked": 4,
-      "category": "culture-arts",
-      "tags": [],
-      "stale": true
+      "category": "food-drink",
+      "tags": []
     },
     {
       "title": "Du Fioul dans les Artères",
@@ -2914,6 +2672,26 @@
       "category": "film-cinema",
       "tags": [],
       "stale": true
+    },
+    {
+      "title": "Dîner de Noël Inclusif",
+      "start": "2026-12-19T18:00:00+01:00",
+      "end": null,
+      "all_day": false,
+      "location": "",
+      "description": "19 Dîner de Noël Inclusif",
+      "url": "https://anderlecht.be/fr/agenda/diner-de-noel-inclusif",
+      "image": null,
+      "source": "Anderlecht (commune agenda)",
+      "price_min": 10.0,
+      "price_max": 10.0,
+      "uid": "e25c51c5bf6ae6c8",
+      "colour": "#8A7500",
+      "detail_checked": 4,
+      "category": "other",
+      "tags": [
+        "evening"
+      ]
     },
     {
       "title": "The Lost City of Z",
@@ -2992,6 +2770,42 @@
       "tags": [
         "late-night"
       ]
+    },
+    {
+      "title": "Visite des Musées Maison d'Erasme & Béguinage",
+      "start": "2026-12-20T11:00:00+01:00",
+      "end": null,
+      "all_day": false,
+      "location": "",
+      "description": "20 Visite des Musées Maison d'Erasme & Béguinage",
+      "url": "https://anderlecht.be/fr/agenda/visite-des-musees-maison-d-erasme-beguinage",
+      "image": null,
+      "source": "Anderlecht (commune agenda)",
+      "price_min": null,
+      "price_max": null,
+      "uid": "604a43bdce88fb5c",
+      "colour": "#8A7500",
+      "detail_checked": 4,
+      "category": "other",
+      "tags": []
+    },
+    {
+      "title": "Go Away Sorrow of the World - Robbert&Frank Frank&Robbert",
+      "start": "2026-12-20T11:00:00+01:00",
+      "end": null,
+      "all_day": false,
+      "location": "",
+      "description": "20 Go Away Sorrow of the World - Robbert&Frank Frank&Robbert",
+      "url": "https://anderlecht.be/fr/agenda/go-away-sorrow-world-robbertfrank-frankrobbert",
+      "image": null,
+      "source": "Anderlecht (commune agenda)",
+      "price_min": null,
+      "price_max": null,
+      "uid": "cba796420069814f",
+      "colour": "#8A7500",
+      "detail_checked": 4,
+      "category": "other",
+      "tags": []
     },
     {
       "title": "Sunday Electronics Workshop 039",
@@ -3090,8 +2904,7 @@
       "category": "culture-arts",
       "tags": [
         "evening"
-      ],
-      "stale": true
+      ]
     },
     {
       "title": "18h30 Arpentage AJILE « Exploiter les vivants » de Paul Guillibert",
@@ -3131,18 +2944,18 @@
       "stale": true
     },
     {
-      "title": "dans 4 jours Soutien 🇵🇸 SOIRÉE SOLIDAIRE POUR GAZA ❤️ Lundi 21 décembre 2026 à 19:00 Ixelles - 1050",
+      "title": "dans 3 jours Soutien 🇵🇸 SOIRÉE SOLIDAIRE POUR GAZA ❤️ Lundi 21 décembre 2026 à 19:00 Ixelles - 1050",
       "start": "2026-12-21T19:00:00+01:00",
       "end": null,
       "all_day": false,
       "location": "Ixelles, 28 Rue de la Tulipe - Tulpstraat, Ixelles",
-      "description": "dans 4 jours Soutien 🇵🇸 SOIRÉE SOLIDAIRE POUR GAZA ❤️ Lundi 21 décembre 2026 à 19:00 Ixelles - 1050",
+      "description": "dans 3 jours Soutien 🇵🇸 SOIRÉE SOLIDAIRE POUR GAZA ❤️ Lundi 21 décembre 2026 à 19:00 Ixelles - 1050",
       "url": "https://protestbase.be/event/0acfe757-5945-4663-af87-2233dcc7548e",
       "image": "https://protestbase.be/og.jpg",
       "source": "Protestbase Bruxelles",
       "price_min": 10.0,
       "price_max": 10.0,
-      "uid": "837100bf1f507883",
+      "uid": "5094fa87287d4614",
       "colour": "#E07A00",
       "detail_checked": 4,
       "category": "other",
@@ -3277,18 +3090,18 @@
       "tags_llm_done": true
     },
     {
-      "title": "dans 6 jours Manifestation Weekly Protest Bourse Brussels Mercredi 23 décembre 2026 à 18:00 Bruxelles - 1000",
+      "title": "dans 5 jours Manifestation Weekly Protest Bourse Brussels Mercredi 23 décembre 2026 à 18:00 Bruxelles - 1000",
       "start": "2026-12-23T18:00:00+01:00",
       "end": null,
       "all_day": false,
       "location": "Bruxelles, Bourse, 1000 Brussels, Bruxelles",
-      "description": "dans 6 jours Manifestation Weekly Protest Bourse Brussels Mercredi 23 décembre 2026 à 18:00 Bruxelles - 1000",
+      "description": "dans 5 jours Manifestation Weekly Protest Bourse Brussels Mercredi 23 décembre 2026 à 18:00 Bruxelles - 1000",
       "url": "https://protestbase.be/event/4986b1b4-bce0-40f5-ab88-bcd812d8aefa",
       "image": "https://protestbase.be/og.jpg",
       "source": "Protestbase Bruxelles",
       "price_min": null,
       "price_max": null,
-      "uid": "ab45361d6615b74e",
+      "uid": "ed92d071e10e61fd",
       "colour": "#E07A00",
       "detail_checked": 4,
       "category": "activism-justice",
@@ -3332,22 +3145,21 @@
       "colour": "#8A7500",
       "detail_checked": 4,
       "category": "other",
-      "tags": [],
-      "stale": true
+      "tags": []
     },
     {
-      "title": "Free Affiliate 17.12 25.12.2026 Sasha Streshna: Rock Paper Scissors",
+      "title": "Free Affiliate 18.12 25.12.2026 Sasha Streshna: Rock Paper Scissors",
       "start": "2026-12-25T11:00:00+01:00",
       "end": null,
       "all_day": false,
       "location": "",
-      "description": "Free Affiliate 17.12 25.12.2026 Sasha Streshna: Rock Paper Scissors",
+      "description": "Free Affiliate 18.12 25.12.2026 Sasha Streshna: Rock Paper Scissors",
       "url": "https://wiels.org/en/events/sasha-streshna-rock-paper-scissors",
       "image": "https://wiels.org/actions/assets/generate-transform?transformId=7",
       "source": "WIELS",
       "price_min": 0.0,
       "price_max": 12.0,
-      "uid": "8c2583a59510b68e",
+      "uid": "382847c02f37acf0",
       "colour": "#E07A00",
       "detail_checked": 4,
       "category": "other",
@@ -3371,8 +3183,7 @@
       "colour": "#7B49D6",
       "detail_checked": 4,
       "category": "workshops-creative",
-      "tags": [],
-      "stale": true
+      "tags": []
     },
     {
       "title": "vendredi 25 décembre 2026 Manifestation Les Vendredis de la Palestine Vendredi 25 décembre 2026 à 18:00 Bruxelles - 1000",
@@ -3490,8 +3301,8 @@
       "end": null,
       "all_day": true,
       "location": "",
-      "description": "Etude Rapport sur l'inclusion financière en Belgique 2026 Décembre 2026 CONSULTER",
-      "url": "https://www.financite.be/sites/default/files/references/images/RIF%202026_0.pdf",
+      "description": "Etude Rapport sur l'investissement socialement responsable en Belgique 2026 Décembre 2026 CONSULTER",
+      "url": "https://www.financite.be/sites/default/files/references/images/Rapport%20ISR%202026.pdf",
       "image": null,
       "source": "Financité",
       "price_min": null,
@@ -3500,8 +3311,7 @@
       "colour": "#00937A",
       "detail_checked": 4,
       "category": "other",
-      "tags": [],
-      "stale": true
+      "tags": []
     },
     {
       "title": "Accès aux personnes à mobilité réduite Spécial adultes Article 27 Spécial familles Spécial enfants Spécial célibataires Sourds et malentenda",
@@ -3835,6 +3645,24 @@
       "detail_checked": 4
     },
     {
+      "title": "general lun 4 janv '27 AB Grande salle Ambtenarenbal 2027 Bal du Nouvel An Party Billets au guichet",
+      "start": "2027-01-04T13:00:00+01:00",
+      "end": null,
+      "all_day": false,
+      "location": "",
+      "description": "general lun 4 janv '27 AB Grande salle Ambtenarenbal 2027 Bal du Nouvel An Party Billets au guichet",
+      "url": "https://www.abconcerts.be/fr/agenda/ambtenarenbal-2027/a10Qw00000FDTYJIA5",
+      "image": "https://abconcerts.be/assets/website/components/images/og-image.1c2180e4.png",
+      "source": "Ancienne Belgique",
+      "price_min": 2.0,
+      "price_max": 27.0,
+      "uid": "991baac72c990cb7",
+      "colour": "#C0392B",
+      "detail_checked": 4,
+      "category": "other",
+      "tags": []
+    },
+    {
       "title": "Au Poche Saison 26-27 5 — 23 janvier 2027 PARADIS Kae Tempest / Denis Laujol Découvrir",
       "start": "2027-01-05T00:00:00+01:00",
       "end": "2027-01-23T00:00:00+01:00",
@@ -3872,8 +3700,7 @@
       "category": "other",
       "tags": [
         "evening"
-      ],
-      "stale": true
+      ]
     },
     {
       "title": "Conversation Exchange - All languages are welcome",
@@ -3968,8 +3795,7 @@
       "colour": "#7B49D6",
       "detail_checked": 4,
       "category": "sport-wellbeing",
-      "tags": [],
-      "stale": true
+      "tags": []
     },
     {
       "title": "Atelier créatif : Roue des constellations",
@@ -3987,8 +3813,7 @@
       "colour": "#7B49D6",
       "detail_checked": 4,
       "category": "workshops-creative",
-      "tags": [],
-      "stale": true
+      "tags": []
     },
     {
       "title": "mercredi 6 janvier 2027 Manifestation Weekly Protest Bourse Brussels Mercredi 6 janvier 2027 à 18:00 Bruxelles - 1000",
@@ -4011,6 +3836,26 @@
       ]
     },
     {
+      "title": "general jeu 7 janv '27 GC Essegem Gelukkig Zijn Sessie @ GC Essegem Pratiquez le néerlandais à Bruxelles en chantant ! Concert De Gelukkig Z",
+      "start": "2027-01-07T09:30:00+01:00",
+      "end": null,
+      "all_day": false,
+      "location": "",
+      "description": "general jeu 7 janv '27 GC Essegem Gelukkig Zijn Sessie @ GC Essegem Pratiquez le néerlandais à Bruxelles en chantant ! Concert De Gelukkig Zijn Sessies Gratuit - inscription",
+      "url": "https://www.abconcerts.be/fr/agenda/gelukkig-zijn-sessie-gc-essegem/a10Qw00000PrqenIAB",
+      "image": "https://abconcerts.be/assets/website/components/images/og-image.1c2180e4.png",
+      "source": "Ancienne Belgique",
+      "price_min": null,
+      "price_max": null,
+      "uid": "05bfe78fc6bc33e4",
+      "colour": "#C0392B",
+      "detail_checked": 4,
+      "category": "music",
+      "tags": [
+        "free"
+      ]
+    },
+    {
       "title": "Jan 07 CERAMICS: HAND-BUILDING AND PAINTING Ixelles , Belgium Atelier ponctuel Get Tickets",
       "start": "2027-01-07T00:00:00+01:00",
       "end": null,
@@ -4027,6 +3872,66 @@
       "detail_checked": 4,
       "category": "workshops-creative",
       "tags": []
+    },
+    {
+      "title": "Tai chi avondcursus 1",
+      "start": "2027-01-07T18:00:00+01:00",
+      "end": null,
+      "all_day": false,
+      "location": "",
+      "description": "Tai chi avondcursus 1 jeu 07/01 - 18:00 Sport",
+      "url": "http://forest.brussels/fr/agenda/tai-chi-avondcursus-1",
+      "image": null,
+      "source": "Forest (commune agenda)",
+      "price_min": null,
+      "price_max": null,
+      "uid": "a8c7da9b7e9fe6e8",
+      "colour": "#7B49D6",
+      "detail_checked": 4,
+      "category": "sport-wellbeing",
+      "tags": [
+        "evening"
+      ]
+    },
+    {
+      "title": "Tai chi avondcursus 2",
+      "start": "2027-01-07T19:30:00+01:00",
+      "end": null,
+      "all_day": false,
+      "location": "",
+      "description": "Tai chi avondcursus 2 jeu 07/01 - 19:30 Sport",
+      "url": "http://forest.brussels/fr/agenda/tai-chi-avondcursus-2",
+      "image": null,
+      "source": "Forest (commune agenda)",
+      "price_min": null,
+      "price_max": null,
+      "uid": "286c5285f8891933",
+      "colour": "#7B49D6",
+      "detail_checked": 4,
+      "category": "sport-wellbeing",
+      "tags": [
+        "evening"
+      ]
+    },
+    {
+      "title": "Yoga en meditatie",
+      "start": "2027-01-07T19:30:00+01:00",
+      "end": null,
+      "all_day": false,
+      "location": "",
+      "description": "Yoga en meditatie jeu 07/01 - 19:30 Sport",
+      "url": "http://forest.brussels/fr/agenda/yoga-en-meditatie",
+      "image": null,
+      "source": "Forest (commune agenda)",
+      "price_min": null,
+      "price_max": null,
+      "uid": "17bde34eaf0b8ecc",
+      "colour": "#7B49D6",
+      "detail_checked": 4,
+      "category": "sport-wellbeing",
+      "tags": [
+        "evening"
+      ]
     },
     {
       "title": "Barber Shop Chronicles",
@@ -4070,25 +3975,6 @@
       "detail_checked": 4,
       "category": "workshops-creative",
       "tags": []
-    },
-    {
-      "title": "8 jan",
-      "start": "2027-01-08T00:00:00+01:00",
-      "end": null,
-      "all_day": true,
-      "location": "",
-      "description": "8 jan Bruxelles 08/01/2027 Buena Vida Social Band : rentrée de la chorale La Buena Vida Social Band, chorale militante du CNCD-11.11.11 à Bruxelles, fait sa rentrée le vendredi 8 janvier : une première répétition de l'année ouverte aux nouvelles voix, suivie d'une auberge espagnole pour chanter, rir",
-      "url": "https://www.cncd.be/rentree-chorale-buena-vida-social-band-bruxelles-8-janvier-2027",
-      "image": "https://www.cncd.be/IMG/logo/spip_fond_login.jpg",
-      "source": "CNCD-11.11.11",
-      "price_min": null,
-      "price_max": null,
-      "uid": "ae8aa8cb9ef8e8a2",
-      "colour": "#7B49D6",
-      "detail_checked": 4,
-      "category": "music",
-      "tags": [],
-      "stale": true
     },
     {
       "title": "Open Coworking Day: Join and Cowork on Your Projects",
@@ -4165,8 +4051,7 @@
       "category": "talks-discussions",
       "tags": [
         "evening"
-      ],
-      "stale": true
+      ]
     },
     {
       "title": "TW Allez : scène ouverte pour le quartier",
@@ -4186,8 +4071,7 @@
       "category": "music",
       "tags": [
         "evening"
-      ],
-      "stale": true
+      ]
     },
     {
       "title": "09 janvier 2027 #Débats & projections +",
@@ -4205,6 +4089,24 @@
       "colour": "#00937A",
       "detail_checked": 4,
       "category": "talks-discussions",
+      "tags": []
+    },
+    {
+      "title": "Café bébé (Bib Vorst)",
+      "start": "2027-01-09T10:15:00+01:00",
+      "end": null,
+      "all_day": false,
+      "location": "",
+      "description": "Café bébé (Bib Vorst) sam 09/01 - 10:15 Divers",
+      "url": "http://forest.brussels/fr/agenda/divers/2027/cafe-bebe-bib-vorst",
+      "image": null,
+      "source": "Forest (commune agenda)",
+      "price_min": null,
+      "price_max": null,
+      "uid": "8ff3a57d23166f0a",
+      "colour": "#7B49D6",
+      "detail_checked": 4,
+      "category": "other",
       "tags": []
     },
     {
@@ -4261,6 +4163,26 @@
       "uid": "a7acc166e677fd60",
       "colour": "#7B49D6",
       "category": "other",
+      "tags": [
+        "evening"
+      ]
+    },
+    {
+      "title": "general mar 12 janv '27 AB Grande salle Étienne Daho Étienne Daho chante « Pop Satori & Eden » Concert Complet",
+      "start": "2027-01-12T19:00:00+01:00",
+      "end": null,
+      "all_day": false,
+      "location": "",
+      "description": "general mar 12 janv '27 AB Grande salle Étienne Daho Étienne Daho chante « Pop Satori & Eden » Concert Complet",
+      "url": "https://www.abconcerts.be/fr/agenda/etienne-daho/a10Qw00000GNkk6IAD",
+      "image": "https://abconcerts.be/assets/website/components/images/og-image.1c2180e4.png",
+      "source": "Ancienne Belgique",
+      "price_min": 13.0,
+      "price_max": 65.0,
+      "uid": "3d14354b976d1bcd",
+      "colour": "#C0392B",
+      "detail_checked": 4,
+      "category": "music",
       "tags": [
         "evening"
       ]
@@ -4331,6 +4253,26 @@
       ]
     },
     {
+      "title": "Écouter Pause general mer 13 janv '27 AB Club Lelee + Jelena Petošević Double bill Slovène riche en énergie et en émotions intenses Concert",
+      "start": "2027-01-13T19:00:00+01:00",
+      "end": null,
+      "all_day": false,
+      "location": "",
+      "description": "Écouter Pause general mer 13 janv '27 AB Club Lelee + Jelena Petošević Double bill Slovène riche en énergie et en émotions intenses Concert Liveurope Acheter",
+      "url": "https://www.abconcerts.be/fr/agenda/lelee/a10Qw00000J3IS6IAN",
+      "image": "https://abconcerts.be/assets/website/components/images/og-image.1c2180e4.png",
+      "source": "Ancienne Belgique",
+      "price_min": 3.6,
+      "price_max": 27.0,
+      "uid": "847668061d9513c7",
+      "colour": "#C0392B",
+      "detail_checked": 4,
+      "category": "music",
+      "tags": [
+        "evening"
+      ]
+    },
+    {
       "title": "Jan 13 Sold Out FLORAL EMBROIDERY Ixelles , Belgium Atelier ponctuel Sold Out Event Info",
       "start": "2027-01-13T00:00:00+01:00",
       "end": null,
@@ -4369,6 +4311,46 @@
       ]
     },
     {
+      "title": "general jeu 14 janv '27 AB Grande salle Suzane Concert Complet",
+      "start": "2027-01-14T19:00:00+01:00",
+      "end": null,
+      "all_day": false,
+      "location": "",
+      "description": "general jeu 14 janv '27 AB Grande salle Suzane Concert Complet",
+      "url": "https://www.abconcerts.be/fr/agenda/suzane/a10Qw00000G0L1hIAF",
+      "image": "https://abconcerts.be/assets/website/components/images/og-image.1c2180e4.png",
+      "source": "Ancienne Belgique",
+      "price_min": 7.6,
+      "price_max": 38.0,
+      "uid": "b2b6c5c8975f6872",
+      "colour": "#C0392B",
+      "detail_checked": 4,
+      "category": "music",
+      "tags": [
+        "evening"
+      ]
+    },
+    {
+      "title": "Écouter Pause general jeu 14 janv '27 AB Club Joe Yorke + Mad Codiouf Maître du dub, chanteur et compositeur britannique, inspiré par le pos",
+      "start": "2027-01-14T19:00:00+01:00",
+      "end": null,
+      "all_day": false,
+      "location": "",
+      "description": "Écouter Pause general jeu 14 janv '27 AB Club Joe Yorke + Mad Codiouf Maître du dub, chanteur et compositeur britannique, inspiré par le post-punk, la new wave et la scène club mancunienne des années 80 Concert Acheter",
+      "url": "https://www.abconcerts.be/fr/agenda/joe-yorke/a10Qw00000PRtYHIA1",
+      "image": "https://abconcerts.be/assets/website/components/images/og-image.1c2180e4.png",
+      "source": "Ancienne Belgique",
+      "price_min": 4.4,
+      "price_max": 27.0,
+      "uid": "0526b6d61be93287",
+      "colour": "#C0392B",
+      "detail_checked": 4,
+      "category": "music",
+      "tags": [
+        "evening"
+      ]
+    },
+    {
       "title": "Jan 14 LIFE DRAWING NIGHT Ixelles , Belgium Cours régulier Event Get Tickets",
       "start": "2027-01-14T00:00:00+01:00",
       "end": null,
@@ -4402,8 +4384,7 @@
       "colour": "#8A7500",
       "detail_checked": 4,
       "category": "activism-justice",
-      "tags": [],
-      "stale": true
+      "tags": []
     },
     {
       "title": "Bâtir Tickets",
@@ -4664,8 +4645,7 @@
       "category": "music",
       "tags": [
         "evening"
-      ],
-      "stale": true
+      ]
     },
     {
       "title": "samedi 16 janvier 2027 Soutien Queer tribes Samedi 16 janvier 2027 à 22:00 Bruxelles - 1000",
@@ -5100,8 +5080,7 @@
       "category": "music",
       "tags": [
         "evening"
-      ],
-      "stale": true
+      ]
     },
     {
       "title": "Nkul Nnam",
@@ -5392,6 +5371,44 @@
       ]
     },
     {
+      "title": "À nos chères",
+      "start": "2027-01-29T13:30:00+01:00",
+      "end": null,
+      "all_day": false,
+      "location": "Studio Varia, 154, rue Gray, Bruxelles",
+      "description": "À nos chères Danse Family À nos chères Leslie Mannès 21—29.01.2027 21—29.01.2027 Création Studio Varia A sensory and dynamic exploration of the raw emotions of youth, where emancipation springs from the body and its transformations.",
+      "url": "https://varia.be/en/programme/2026-2027/leslie-mannes/nos-cheres",
+      "image": "https://varia.be/themes/_custom/frontend/assets/css/images/logo/TheatreVaria.png",
+      "source": "Varia",
+      "price_min": 10.0,
+      "price_max": 27.0,
+      "uid": "e6114e67672d7f51",
+      "colour": "#1B6FE0",
+      "detail_checked": 4,
+      "category": "culture-arts",
+      "tags": []
+    },
+    {
+      "title": "Les Trois sœurs",
+      "start": "2027-01-29T20:00:00+01:00",
+      "end": null,
+      "all_day": false,
+      "location": "Théâtre Varia, Rue du Sceptre 78, Ixelles",
+      "description": "Les Trois sœurs Theater Les Trois sœurs (version androïde) Oriza Hirata Jasmina Douieb 22—29.01.2027 22—29.01.2027 Revoir Théâtre Varia In a country house, time is a long wait. The only escape for its inhabitants is to imagine elsewhere. We follow the course of a life, much like that of conversation",
+      "url": "https://varia.be/en/programme/2026-2027/oriza-hirata-jasmina-douieb/les-trois-soeurs",
+      "image": "https://varia.be/themes/_custom/frontend/assets/css/images/logo/TheatreVaria.png",
+      "source": "Varia",
+      "price_min": 13.0,
+      "price_max": 36.0,
+      "uid": "fa2c0756201d831e",
+      "colour": "#1B6FE0",
+      "detail_checked": 4,
+      "category": "culture-arts",
+      "tags": [
+        "evening"
+      ]
+    },
+    {
       "title": "Matrix community event",
       "start": "2027-01-29T09:00:00+01:00",
       "end": "2027-01-29T19:00:00+01:00",
@@ -5443,27 +5460,7 @@
       "colour": "#E8336D",
       "detail_checked": 4,
       "category": "other",
-      "tags": [],
-      "stale": true
-    },
-    {
-      "title": "À nos chères",
-      "start": "2027-01-29T13:30:00+01:00",
-      "end": null,
-      "all_day": false,
-      "location": "Studio Varia, 154, rue Gray, Bruxelles",
-      "description": "À nos chères Danse Family À nos chères Leslie Mannès 21—29.01.2027 21—29.01.2027 Création Studio Varia A sensory and dynamic exploration of the raw emotions of youth, where emancipation springs from the body and its transformations.",
-      "url": "https://varia.be/en/programme/2026-2027/leslie-mannes/nos-cheres",
-      "image": "https://varia.be/themes/_custom/frontend/assets/css/images/logo/TheatreVaria.png",
-      "source": "Varia",
-      "price_min": 10.0,
-      "price_max": 27.0,
-      "uid": "e6114e67672d7f51",
-      "colour": "#1B6FE0",
-      "detail_checked": 4,
-      "category": "culture-arts",
-      "tags": [],
-      "stale": true
+      "tags": []
     },
     {
       "title": "Saigner, soigner",
@@ -5483,27 +5480,6 @@
       "tags": [
         "evening"
       ]
-    },
-    {
-      "title": "Les Trois sœurs",
-      "start": "2027-01-29T20:00:00+01:00",
-      "end": null,
-      "all_day": false,
-      "location": "Théâtre Varia, Rue du Sceptre 78, Ixelles",
-      "description": "Les Trois sœurs Theater Les Trois sœurs (version androïde) Oriza Hirata Jasmina Douieb 22—29.01.2027 22—29.01.2027 Revoir Théâtre Varia In a country house, time is a long wait. The only escape for its inhabitants is to imagine elsewhere. We follow the course of a life, much like that of conversation",
-      "url": "https://varia.be/en/programme/2026-2027/oriza-hirata-jasmina-douieb/les-trois-soeurs",
-      "image": "https://varia.be/themes/_custom/frontend/assets/css/images/logo/TheatreVaria.png",
-      "source": "Varia",
-      "price_min": 13.0,
-      "price_max": 36.0,
-      "uid": "fa2c0756201d831e",
-      "colour": "#1B6FE0",
-      "detail_checked": 4,
-      "category": "culture-arts",
-      "tags": [
-        "evening"
-      ],
-      "stale": true
     },
     {
       "title": "Nimble Tickets",
@@ -5766,8 +5742,7 @@
       "colour": "#E07A00",
       "detail_checked": 4,
       "category": "workshops-creative",
-      "tags": [],
-      "stale": true
+      "tags": []
     },
     {
       "title": "TechTuesday 872",
@@ -5902,8 +5877,7 @@
       "category": "music",
       "tags": [
         "evening"
-      ],
-      "stale": true
+      ]
     },
     {
       "title": "Ma chérie : à propos d’amour, d’aventure et de guérison",
@@ -5980,8 +5954,7 @@
       "colour": "#E8336D",
       "detail_checked": 4,
       "category": "other",
-      "tags": [],
-      "stale": true
+      "tags": []
     },
     {
       "title": "Open Coworking Day: Join and Cowork on Your Projects",
@@ -6222,8 +6195,7 @@
       "colour": "#E8336D",
       "detail_checked": 4,
       "category": "other",
-      "tags": [],
-      "stale": true
+      "tags": []
     },
     {
       "title": "Open Coworking Day: Join and Cowork on Your Projects",
@@ -6315,8 +6287,7 @@
       "category": "music",
       "tags": [
         "evening"
-      ],
-      "stale": true
+      ]
     },
     {
       "title": "L’amour c’est super",
@@ -6355,8 +6326,7 @@
       "category": "family-children",
       "tags": [
         "recurring"
-      ],
-      "stale": true
+      ]
     },
     {
       "title": "Sunday Electronics Workshop 045",
@@ -6546,6 +6516,24 @@
       ]
     },
     {
+      "title": "Marie Darah 20.02.2027 > 29.05.2027 Sculpture poétique Atelier Écriture",
+      "start": "2027-02-20T00:00:00+01:00",
+      "end": null,
+      "all_day": true,
+      "location": "",
+      "description": "Marie Darah 20.02.2027 > 29.05.2027 Sculpture poétique Atelier Écriture",
+      "url": "https://www.lamaisondulivre.be/atelier/sculpture-poetique-3/",
+      "image": "https://www.lamaisondulivre.be/wp-content/uploads/2025/08/calendar_ssfond.png",
+      "source": "La Maison du Livre",
+      "price_min": 10.0,
+      "price_max": 350.0,
+      "uid": "ec37b2418624b35e",
+      "colour": "#E07A00",
+      "detail_checked": 4,
+      "category": "workshops-creative",
+      "tags": []
+    },
+    {
       "title": "Sunday Electronics Workshop 046",
       "start": "2027-02-21T14:00:00+01:00",
       "end": "2027-02-21T20:00:00+01:00",
@@ -6579,8 +6567,7 @@
       "colour": "#E07A00",
       "detail_checked": 4,
       "category": "other",
-      "tags": [],
-      "stale": true
+      "tags": []
     },
     {
       "title": "TechTuesday 875",
@@ -6656,8 +6643,7 @@
       "category": "other",
       "tags": [
         "evening"
-      ],
-      "stale": true
+      ]
     },
     {
       "title": "February 27",
@@ -6786,8 +6772,7 @@
       "colour": "#E07A00",
       "detail_checked": 4,
       "category": "film-cinema",
-      "tags": [],
-      "stale": true
+      "tags": []
     },
     {
       "title": "Open Coworking Day: Join and Cowork on Your Projects",
@@ -6938,8 +6923,7 @@
       "colour": "#E07A00",
       "detail_checked": 4,
       "category": "talks-discussions",
-      "tags": [],
-      "stale": true
+      "tags": []
     },
     {
       "title": "Open Coworking Day: Join and Cowork on Your Projects",
@@ -7013,6 +6997,24 @@
       "tags": [
         "evening"
       ]
+    },
+    {
+      "title": "Aliénor Debrocq 18.03.2027 > 10.06.2027 Des personnages plus vrais que vivants Atelier Écriture",
+      "start": "2027-03-18T00:00:00+01:00",
+      "end": null,
+      "all_day": true,
+      "location": "",
+      "description": "Aliénor Debrocq 18.03.2027 > 10.06.2027 Des personnages plus vrais que vivants Atelier Écriture",
+      "url": "https://www.lamaisondulivre.be/atelier/des-personnages-plus-vrais-que-vivants/",
+      "image": "https://www.lamaisondulivre.be/wp-content/uploads/2025/08/calendar_ssfond.png",
+      "source": "La Maison du Livre",
+      "price_min": 170.0,
+      "price_max": 340.0,
+      "uid": "2e951236950d5cad",
+      "colour": "#E07A00",
+      "detail_checked": 4,
+      "category": "workshops-creative",
+      "tags": []
     },
     {
       "title": "Épuiser les soleils Héloïse Ravet / Saintes Patronnes 10 – 19.03.2027",
@@ -7383,8 +7385,7 @@
       "colour": "#C0392B",
       "detail_checked": 4,
       "category": "markets-fairs",
-      "tags": [],
-      "stale": true
+      "tags": []
     },
     {
       "title": "TechTuesday 881",
