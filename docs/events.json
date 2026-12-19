@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19T11:36:02.356227+01:00",
+  "generated": "2026-12-19T20:34:46.982022+01:00",
   "timezone": "Europe/Brussels",
   "sources": [
     {
@@ -114,7 +114,7 @@
       "name": "Maison Poème",
       "url": "https://maisonpoeme.be/",
       "colour": "#7B49D6",
-      "count": 27,
+      "count": 26,
       "method": "jsonld",
       "stale": false,
       "last_ok": "2026-12-19"
@@ -151,7 +151,7 @@
       "url": "https://www.senghor.be/agenda/",
       "colour": "#E8336D",
       "count": 8,
-      "method": "none",
+      "method": "browser",
       "stale": true,
       "last_ok": "2026-10-03"
     },
@@ -159,7 +159,7 @@
       "name": "Flagey",
       "url": "https://www.flagey.be/agenda",
       "colour": "#1B6FE0",
-      "count": 15,
+      "count": 18,
       "method": "recipe",
       "stale": false,
       "last_ok": "2026-12-19"
@@ -186,9 +186,9 @@
       "name": "Kaaitheater",
       "url": "https://kaaitheater.be/nl/agenda",
       "colour": "#7B49D6",
-      "count": 2,
+      "count": 0,
       "method": "recipe",
-      "stale": false,
+      "stale": true,
       "last_ok": "2026-12-19"
     },
     {
@@ -330,7 +330,7 @@
       "name": "Stuut",
       "url": "https://stuut.info/",
       "colour": "#7B49D6",
-      "count": 1,
+      "count": 5,
       "method": "recipe",
       "stale": false,
       "last_ok": "2026-12-19"
@@ -402,7 +402,7 @@
       "name": "Forest (commune agenda)",
       "url": "https://forest.brussels/fr/agenda",
       "colour": "#7B49D6",
-      "count": 23,
+      "count": 22,
       "method": "recipe",
       "stale": false,
       "last_ok": "2026-12-19"
@@ -600,7 +600,7 @@
       "name": "Midis de la Poesie",
       "url": "https://midisdelapoesie.be/nos-evenements/programmation",
       "colour": "#00937A",
-      "count": 1,
+      "count": 0,
       "method": "manual",
       "stale": false,
       "last_ok": "2026-12-19"
@@ -852,7 +852,7 @@
       "carried": 0,
       "stale": true,
       "error_class": "billing",
-      "note": "browser: 401 Unauthorized: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiAvZJQPdgCFaj27XvbSj\"}"
+      "note": "browser: 401 Unauthorized: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiBdrvMMhei3wpUaWoUUJ\"}"
     },
     {
       "source": "La Tricoterie",
@@ -957,8 +957,8 @@
     {
       "source": "Maison Poème",
       "method": "jsonld",
-      "found": 33,
-      "kept": 27,
+      "found": 31,
+      "kept": 26,
       "carried": 0,
       "stale": false,
       "error_class": "",
@@ -996,19 +996,19 @@
     },
     {
       "source": "Le Senghor",
-      "method": "none",
-      "found": 0,
+      "method": "browser",
+      "found": 9,
       "kept": 0,
       "carried": 8,
       "stale": true,
-      "error_class": "billing",
-      "note": "browser: jsonld/recipe empty, llm skipped (billing failure earlier this run)"
+      "error_class": "",
+      "note": ""
     },
     {
       "source": "Flagey",
       "method": "recipe",
-      "found": 15,
-      "kept": 15,
+      "found": 18,
+      "kept": 18,
       "carried": 0,
       "stale": false,
       "error_class": "",
@@ -1038,9 +1038,9 @@
       "source": "Kaaitheater",
       "method": "recipe",
       "found": 26,
-      "kept": 2,
+      "kept": 0,
       "carried": 0,
-      "stale": false,
+      "stale": true,
       "error_class": "",
       "note": ""
     },
@@ -1147,7 +1147,7 @@
     {
       "source": "Théâtre National Wallonie-Bruxelles",
       "method": "recipe",
-      "found": 20,
+      "found": 19,
       "kept": 16,
       "carried": 0,
       "stale": false,
@@ -1197,8 +1197,8 @@
     {
       "source": "Stuut",
       "method": "recipe",
-      "found": 4,
-      "kept": 1,
+      "found": 5,
+      "kept": 5,
       "carried": 0,
       "stale": false,
       "error_class": "",
@@ -1278,7 +1278,7 @@
       "source": "Forest (commune agenda)",
       "method": "recipe",
       "found": 23,
-      "kept": 23,
+      "kept": 22,
       "carried": 0,
       "stale": false,
       "error_class": "",
@@ -1497,8 +1497,8 @@
     {
       "source": "Midis de la Poesie",
       "method": "manual",
-      "found": 1,
-      "kept": 1,
+      "found": 0,
+      "kept": 0,
       "carried": 0,
       "stale": false,
       "error_class": "",
@@ -1576,95 +1576,6 @@
     }
   ],
   "events": [
-    {
-      "title": "Ateliers Altérité - public presentation",
-      "start": "2026-12-18T17:00:00+01:00",
-      "end": null,
-      "all_day": false,
-      "location": "Maison Poème, Saint-Gilles",
-      "description": "Presentation of the work from the Ateliers Altérité course. Free, booking required.",
-      "url": "https://midisdelapoesie.be/nos-evenements/programmation",
-      "image": null,
-      "source": "Midis de la Poesie",
-      "tickets": null,
-      "social": {
-        "instagram": "https://www.instagram.com/midispoesie/",
-        "facebook": "https://www.facebook.com/midispoesie/"
-      },
-      "uid": "d078ca3a83db54fd",
-      "manual": true,
-      "colour": "#00937A",
-      "detail_checked": 4,
-      "translated": true,
-      "category": "culture-arts",
-      "category_llm": true,
-      "tags": [
-        "evening",
-        "free",
-        "registration-required"
-      ],
-      "tags_llm_done": true
-    },
-    {
-      "title": "Don Vitalski’s Legendarische Dinsdagclub",
-      "start": "2026-12-18T19:00:00+01:00",
-      "end": null,
-      "all_day": false,
-      "location": "",
-      "description": "Don Vitalski’s Legendarische Dinsdagclub ven 18/12 - 19:00 Théâtre",
-      "url": "http://forest.brussels/fr/agenda/theatre/2026/don-vitalskis-legendarische-dinsdagclub-0",
-      "image": null,
-      "source": "Forest (commune agenda)",
-      "price_min": null,
-      "price_max": null,
-      "uid": "5a1697229e04a5cb",
-      "colour": "#7B49D6",
-      "detail_checked": 4,
-      "category": "culture-arts",
-      "tags": [
-        "evening"
-      ]
-    },
-    {
-      "title": "vr 18.12.26 20:00 Rébecca Chaillon La Parabole du Seum",
-      "start": "2026-12-18T20:00:00+01:00",
-      "end": null,
-      "all_day": false,
-      "location": "Théâtre National, Emile Jacqmainlaan 111-115, Bruxelles",
-      "description": "vr 18.12.26 20:00 Rébecca Chaillon La Parabole du Seum theater Théâtre National",
-      "url": "https://kaaitheater.be/nl/agenda/26-27/la-parabole-du-seum",
-      "image": null,
-      "source": "Kaaitheater",
-      "price_min": 20.0,
-      "price_max": 40.0,
-      "uid": "9d810cf0a761faa9",
-      "colour": "#7B49D6",
-      "detail_checked": 4,
-      "category": "culture-arts",
-      "tags": [
-        "evening"
-      ]
-    },
-    {
-      "title": "vr 18.12.26 20:30 Khadija El Kharraz Alami SHRINE",
-      "start": "2026-12-18T20:30:00+01:00",
-      "end": null,
-      "all_day": false,
-      "location": "KVS BOX, Arduinkaai 7, Bruxelles",
-      "description": "vr 18.12.26 20:30 Khadija El Kharraz Alami SHRINE theater KVS BOX",
-      "url": "https://kaaitheater.be/nl/agenda/26-27/shrine",
-      "image": null,
-      "source": "Kaaitheater",
-      "price_min": 14.0,
-      "price_max": 26.0,
-      "uid": "d20c782bbc0e5f14",
-      "colour": "#7B49D6",
-      "detail_checked": 4,
-      "category": "culture-arts",
-      "tags": [
-        "evening"
-      ]
-    },
     {
       "title": "Marchéchette artisanal de Noël",
       "start": "2026-12-19T00:00:00+01:00",
@@ -1756,36 +1667,18 @@
       "tags": []
     },
     {
-      "title": "Le Bonhomme de neige, ciné-concert avec le BNO 19 déc 2026 Concerts Classique / Contemporain / Baroque / Carillons Palais des Beaux-Arts de",
-      "start": "2026-12-19T00:00:00+01:00",
-      "end": null,
-      "all_day": true,
-      "location": "Palais des Beaux-Arts de Bruxelles - Bozar, Rue Ravenstein 23, 1000 Bruxelles, Belgique, Bruxelles",
-      "description": "Le Bonhomme de neige, ciné-concert avec le BNO 19 déc 2026 Concerts Classique / Contemporain / Baroque / Carillons Palais des Beaux-Arts de Bruxelles - Bozar Bruxelles - Bruxelles Le Bonhomme de neige (1982) raconte l'histoire émouvante d'un garçon qui fabrique un bonhomme de neige qui prend vie p",
-      "url": "https://www.out.be/fr/evenements/220247_le-bonhomme-de-neige-cine-concert-avec-le-bno.html",
-      "image": "https://www.out.be/assets/img/logo-outbe.svg",
-      "source": "Out.be",
-      "price_min": 12.0,
-      "price_max": 15.0,
-      "uid": "c570eee41b6ab426",
-      "colour": "#8A7500",
-      "detail_checked": 4,
-      "category": "music",
-      "tags": []
-    },
-    {
-      "title": "Impro 'Night Aladar 19 déc 2026 Concerts Pop / Rock / Pop-Rock Ancienne Belgique (AB) Bruxelles - Bruxelles Impro'Nights est un concept d'",
+      "title": "Passi & Neg' Marrons 19 déc 2026 Concerts Pop / Rock / Pop-Rock Ancienne Belgique (AB) Bruxelles - Bruxelles Passi est l’un des pionniers",
       "start": "2026-12-19T00:00:00+01:00",
       "end": null,
       "all_day": true,
       "location": "Ancienne Belgique, 110 Boulevard Anspachlaan, 1000 Bruxelles, Bruxelles, Belgique, 1000 Bruxelles, Bruxelles, Belgique, Bruxelles",
-      "description": "Impro 'Night Aladar 19 déc 2026 Concerts Pop / Rock / Pop-Rock Ancienne Belgique (AB) Bruxelles - Bruxelles Impro'Nights est un concept d'ALADAR qui allie open mic et jam sessions.En début de soirée, le public est libre d'utiliser la scène pour une brève prestation dans son domaine d'expression :",
-      "url": "https://www.out.be/fr/evenements/219413_impro-night-aladar.html",
+      "description": "Passi & Neg' Marrons 19 déc 2026 Concerts Pop / Rock / Pop-Rock Ancienne Belgique (AB) Bruxelles - Bruxelles Passi est l’un des pionniers du rap français. Révélé avec le Ministère A.M.E.R. puis le Secteur Ä, il enchaîne les succès avec ses albums solo, dont Les Tentations, disque d’or record, ains",
+      "url": "https://www.out.be/fr/evenements/214405_passi-neg-marrons.html",
       "image": "https://www.out.be/assets/img/logo-outbe.svg",
       "source": "Out.be",
       "price_min": 20.99,
       "price_max": 27.99,
-      "uid": "8984fed56171d402",
+      "uid": "52e7798564ce4edd",
       "colour": "#8A7500",
       "detail_checked": 4,
       "category": "music",
@@ -1864,30 +1757,6 @@
       "tags": []
     },
     {
-      "title": "Offline",
-      "start": "2026-12-19T11:00:00+01:00",
-      "end": "2026-12-19T14:00:00+01:00",
-      "all_day": false,
-      "location": "Maison poème, Rue d'Écosse 30, 1060 Saint-Gilles",
-      "description": "One Saturday a month at the Maison poème bar. Free admission. From 11am to 2pm. How can you nurture your imagination while avoiding screens? Once a month, Maison poème invites you to a timeless moment to relax, read and reconnect, away from screens. From 11am to 1pm: silent reading [...]",
-      "url": "https://maisonpoeme.be/",
-      "image": "https://maisonpoeme.be/wp-content/uploads/2026/11/hors-ligne-dec-2026-1024x1024.png",
-      "source": "Maison Poème",
-      "price_min": null,
-      "price_max": null,
-      "uid": "7f61b0f74288fec4",
-      "colour": "#7B49D6",
-      "translated": true,
-      "category": "community-social",
-      "category_llm": true,
-      "tags": [
-        "drop-in",
-        "free",
-        "recurring"
-      ],
-      "tags_llm_done": true
-    },
-    {
       "title": "Ali Cherri: Pray, Lips of Clay",
       "start": "2026-12-19T11:00:00+01:00",
       "end": null,
@@ -1960,98 +1829,40 @@
       "tags": []
     },
     {
-      "title": "Fjord",
+      "title": "Réunion Publique du CCI (Internationalisme)",
       "start": "2026-12-19T14:00:00+01:00",
       "end": null,
       "all_day": false,
-      "location": "Flagey, Flagey",
-      "description": "Fjord Sat 19 Dec - Sat 9 Jan Studio 5 cinema new release € 7,00–€ 10,50 dates dates Sat 19 Dec 14:00 tickets Mon 21 Dec 14:00 tickets Wed 23 Dec 16:30 tickets Sat 26 Dec 21:15 tickets Fri 1 Jan 15:00 tickets Sat 9 Jan 15:00 tickets Wed 9 Dec 20:30 Past event Sat 12 Dec 18:25 Past event Sun 13 Dec 20",
-      "url": "https://www.flagey.be/en/agenda/fjord-5qr9",
-      "image": null,
-      "source": "Flagey",
-      "price_min": 7.0,
-      "price_max": 10.5,
-      "uid": "647efd7898fe5c10",
-      "colour": "#1B6FE0",
-      "detail_checked": 4,
-      "category": "film-cinema",
-      "tags": []
-    },
-    {
-      "title": "Visites de la Brasserie de l'Ermitage",
-      "start": "2026-12-19T15:00:00+01:00",
-      "end": null,
-      "all_day": false,
       "location": "",
-      "description": "19 Visites de la Brasserie de l'Ermitage",
-      "url": "https://anderlecht.be/fr/agenda/visites-de-la-brasserie-de-l-ermitage",
-      "image": null,
-      "source": "Anderlecht (commune agenda)",
-      "price_min": null,
-      "price_max": null,
-      "uid": "80c5829f98df7489",
-      "colour": "#8A7500",
-      "detail_checked": 4,
-      "category": "food-drink",
-      "tags": []
-    },
-    {
-      "title": "Du Fioul dans les Artères",
-      "start": "2026-12-19T16:45:00+01:00",
-      "end": null,
-      "all_day": false,
-      "location": "Flagey, Flagey",
-      "description": "Du Fioul dans les Artères Sat 19 Dec and Wed 23 Dec Studio 5 cinema new release € 7,00–€ 10,50 dates dates Sat 19 Dec 16:45 tickets Wed 23 Dec 19:15 tickets Wed 2 Dec 21:05 Past event Fri 4 Dec 17:00 Past event Sun 6 Dec 18:40 Past event Thu 10 Dec 21:15 Past event Sun 13 Dec 16:40 Past event",
-      "url": "https://www.flagey.be/en/agenda/du-fioul-dans-les-arteres-zpmg",
-      "image": null,
-      "source": "Flagey",
-      "price_min": 7.0,
-      "price_max": 10.5,
-      "uid": "b6e721b3fb7b4b07",
-      "colour": "#1B6FE0",
-      "detail_checked": 4,
-      "category": "film-cinema",
-      "tags": []
-    },
-    {
-      "title": "Dîner de Noël Inclusif",
-      "start": "2026-12-19T18:00:00+01:00",
-      "end": null,
-      "all_day": false,
-      "location": "",
-      "description": "19 Dîner de Noël Inclusif",
-      "url": "https://anderlecht.be/fr/agenda/diner-de-noel-inclusif",
-      "image": null,
-      "source": "Anderlecht (commune agenda)",
-      "price_min": 10.0,
-      "price_max": 10.0,
-      "uid": "e25c51c5bf6ae6c8",
-      "colour": "#8A7500",
+      "description": "déc. 19 Réunion Publique du CCI (Internationalisme) 14h00 - 18h00 Bruxelles",
+      "url": "https://stuut.info/Reunion-Publique-du-CCI-Internationalisme-14911",
+      "image": "https://stuut.info/squelettes/images/stuut_lin_fb_1200x627.jpeg",
+      "source": "Stuut",
+      "price_min": 350.0,
+      "price_max": 350.0,
+      "uid": "241f7565da32993c",
+      "colour": "#7B49D6",
       "detail_checked": 4,
       "category": "other",
-      "tags": [
-        "evening"
-      ]
+      "tags": []
     },
     {
-      "title": "Le Faux Soir",
-      "start": "2026-12-19T18:35:00+01:00",
+      "title": "Mona marché divers",
+      "start": "2026-12-19T14:00:00+01:00",
       "end": null,
       "all_day": false,
-      "location": "Flagey, Flagey",
-      "description": "Le Faux Soir Sat 19 Dec - Wed 6 Jan Studio 5 cinema new release € 7,00–€ 10,50 dates dates Sat 19 Dec 18:35 tickets Fri 25 Dec 18:00 tickets Mon 28 Dec 16:15 tickets Wed 6 Jan 16:20 tickets Wed 2 Dec 16:30 Past event Fri 4 Dec 18:50 Past event Fri 11 Dec 18:45 Past event Thu 17 Dec 16:15 Past event",
-      "url": "https://www.flagey.be/en/agenda/le-faux-soir-lzkh",
-      "image": null,
-      "source": "Flagey",
-      "price_min": 7.0,
-      "price_max": 10.5,
-      "uid": "ea9e14478c832268",
-      "colour": "#1B6FE0",
+      "location": "",
+      "description": "déc. 19 Mona marché divers 14h00 - 20h00 Belgique",
+      "url": "https://stuut.info/Mona-marche-divers-14915",
+      "image": "https://stuut.info/squelettes/images/stuut_lin_fb_1200x627.jpeg",
+      "source": "Stuut",
+      "price_min": null,
+      "price_max": null,
+      "uid": "591d9d300895544e",
+      "colour": "#7B49D6",
       "detail_checked": 4,
-      "category": "film-cinema",
-      "tags": [
-        "evening"
-      ]
+      "category": "other",
+      "tags": []
     },
     {
       "title": "The Lost City of Z",
@@ -2167,7 +1978,7 @@
       "tags": []
     },
     {
-      "title": "Sunday Electronics Workshop 039",
+      "title": "Sunday Electronics Workshop 039 - CANCELLED",
       "start": "2026-12-20T14:00:00+01:00",
       "end": "2026-12-20T20:00:00+01:00",
       "all_day": false,
@@ -2178,7 +1989,7 @@
       "source": "Hackerspace Brussels (HSBXL)",
       "price_min": null,
       "price_max": null,
-      "uid": "c9540c1ea4ec2f10",
+      "uid": "eb831a32dfcea1ba",
       "colour": "#E8336D",
       "detail_checked": 4,
       "category": "workshops-creative",
@@ -2200,6 +2011,24 @@
       "colour": "#1B6FE0",
       "detail_checked": 4,
       "category": "film-cinema",
+      "tags": []
+    },
+    {
+      "title": "Funk Upon a Time - Conférence-conte de Pierre Deruisseau",
+      "start": "2026-12-20T16:30:00+01:00",
+      "end": null,
+      "all_day": false,
+      "location": "à la Maison de la Paix à Bruxelles – rue van Elewyck n°35 (quartier Flagey)",
+      "description": "déc. 20 Funk Upon a Time - Conférence-conte de Pierre Deruisseau 16h30 - 22h00 Bruxelles",
+      "url": "https://stuut.info/Funk-Upon-a-Time-Conference-conte-de-Pierre-Deruisseau-14882",
+      "image": "https://stuut.info/squelettes/images/stuut_lin_fb_1200x627.jpeg",
+      "source": "Stuut",
+      "price_min": null,
+      "price_max": null,
+      "uid": "ffa751e3711d4c61",
+      "colour": "#7B49D6",
+      "detail_checked": 4,
+      "category": "talks-discussions",
       "tags": []
     },
     {
@@ -2340,6 +2169,24 @@
       "tags": []
     },
     {
+      "title": "Grand Prize Virtuoso Cérémonie de remise des prix 21 déc 22 déc Concerts Classique / Contemporain / Baroque / Carillons Palais des Beaux-Art",
+      "start": "2026-12-21T00:00:00+01:00",
+      "end": null,
+      "all_day": true,
+      "location": "Palais des Beaux-Arts de Bruxelles - Bozar, Rue Ravenstein 23, 1000 Bruxelles, Belgique, Bruxelles",
+      "description": "Grand Prize Virtuoso Cérémonie de remise des prix 21 déc 22 déc Concerts Classique / Contemporain / Baroque / Carillons Palais des Beaux-Arts de Bruxelles - Bozar Bruxelles - Bruxelles La remise des prix Grand Prize Virtuoso, un événement prestigieux célébrant le talent musical et l'excellence art",
+      "url": "https://www.out.be/fr/evenements/226665_grand-prize-virtuoso-ceremonie-de-remise-des-prix.html",
+      "image": "https://www.out.be/assets/img/logo-outbe.svg",
+      "source": "Out.be",
+      "price_min": 12.0,
+      "price_max": 15.0,
+      "uid": "5a9b816299d4fb4e",
+      "colour": "#8A7500",
+      "detail_checked": 4,
+      "category": "music",
+      "tags": []
+    },
+    {
       "title": "Formation d’aide-ménagèr.e Titres services",
       "start": "2026-12-21T10:00:00+01:00",
       "end": null,
@@ -2355,6 +2202,24 @@
       "colour": "#8A7500",
       "detail_checked": 4,
       "category": "other",
+      "tags": []
+    },
+    {
+      "title": "Fjord",
+      "start": "2026-12-21T14:00:00+01:00",
+      "end": null,
+      "all_day": false,
+      "location": "Flagey, Flagey",
+      "description": "Fjord Mon 21 Dec - Sat 9 Jan Studio 5 cinema new release € 7,00–€ 10,50 dates dates Mon 21 Dec 14:00 tickets Wed 23 Dec 16:30 tickets Sat 26 Dec 21:15 tickets Fri 1 Jan 15:00 tickets Sat 9 Jan 15:00 tickets Wed 9 Dec 20:30 Past event Sat 12 Dec 18:25 Past event Sun 13 Dec 20:40 Past event Fri 18 Dec",
+      "url": "https://www.flagey.be/en/agenda/fjord-5qr9",
+      "image": null,
+      "source": "Flagey",
+      "price_min": 7.0,
+      "price_max": 10.5,
+      "uid": "575dcba671fd817f",
+      "colour": "#1B6FE0",
+      "detail_checked": 4,
+      "category": "film-cinema",
       "tags": []
     },
     {
@@ -2376,6 +2241,24 @@
       "tags": []
     },
     {
+      "title": "Menacé.e d’expulsion ? Révolté.e par les expulsions ?",
+      "start": "2026-12-21T16:00:00+01:00",
+      "end": null,
+      "all_day": false,
+      "location": "",
+      "description": "déc. 21 Menacé.e d’expulsion ? Révolté.e par les expulsions ? 16h00 - 18h00 Bruxelles",
+      "url": "https://stuut.info/Menace-e-d-expulsion-Revolte-e-par-les-expulsions-13761",
+      "image": "https://stuut.info/squelettes/images/stuut_lin_fb_1200x627.jpeg",
+      "source": "Stuut",
+      "price_min": null,
+      "price_max": null,
+      "uid": "447d0577d5e176f9",
+      "colour": "#7B49D6",
+      "detail_checked": 4,
+      "category": "other",
+      "tags": []
+    },
+    {
       "title": "A 'Soir' Full of Joy",
       "start": "2026-12-21T16:45:00+01:00",
       "end": null,
@@ -2392,6 +2275,26 @@
       "detail_checked": 4,
       "category": "film-cinema",
       "tags": []
+    },
+    {
+      "title": "Permanence bibliothèque de l’anarchive",
+      "start": "2026-12-21T17:00:00+01:00",
+      "end": null,
+      "all_day": false,
+      "location": "à la Maison de la Paix à Bruxelles – rue van Elewyck n°35 (quartier Flagey)",
+      "description": "déc. 21 Permanence bibliothèque de l’anarchive 17h00 - 19h00 Bruxelles",
+      "url": "https://stuut.info/Permanence-bibliotheque-de-l-anarchive-14855",
+      "image": "https://stuut.info/squelettes/images/stuut_lin_fb_1200x627.jpeg",
+      "source": "Stuut",
+      "price_min": null,
+      "price_max": null,
+      "uid": "f0499b11e76d42fa",
+      "colour": "#7B49D6",
+      "detail_checked": 4,
+      "category": "other",
+      "tags": [
+        "evening"
+      ]
     },
     {
       "title": "Ateliers-Chanson",
@@ -2546,6 +2449,24 @@
       "tags": []
     },
     {
+      "title": "Go Away Sorrow of the World - Robbert&Frank Frank&Robbert",
+      "start": "2026-12-22T11:00:00+01:00",
+      "end": null,
+      "all_day": false,
+      "location": "",
+      "description": "22 Go Away Sorrow of the World - Robbert&Frank Frank&Robbert",
+      "url": "https://anderlecht.be/fr/agenda/go-away-sorrow-world-robbertfrank-frankrobbert",
+      "image": null,
+      "source": "Anderlecht (commune agenda)",
+      "price_min": null,
+      "price_max": null,
+      "uid": "59afd90d1503f112",
+      "colour": "#8A7500",
+      "detail_checked": 4,
+      "category": "other",
+      "tags": []
+    },
+    {
       "title": "Lucy Lost",
       "start": "2026-12-22T14:00:00+01:00",
       "end": null,
@@ -2561,6 +2482,24 @@
       "colour": "#1B6FE0",
       "detail_checked": 4,
       "category": "film-cinema",
+      "tags": []
+    },
+    {
+      "title": "Zootopie",
+      "start": "2026-12-22T15:00:00+01:00",
+      "end": null,
+      "all_day": false,
+      "location": "",
+      "description": "22 Zootopie",
+      "url": "https://anderlecht.be/fr/agenda/zootopie",
+      "image": null,
+      "source": "Anderlecht (commune agenda)",
+      "price_min": null,
+      "price_max": null,
+      "uid": "dd9a81a46e54b050",
+      "colour": "#8A7500",
+      "detail_checked": 4,
+      "category": "other",
       "tags": []
     },
     {
@@ -2747,6 +2686,26 @@
       ]
     },
     {
+      "title": "Du Fioul dans les Artères",
+      "start": "2026-12-23T19:15:00+01:00",
+      "end": null,
+      "all_day": false,
+      "location": "",
+      "description": "Du Fioul dans les Artères Wed 23 Dec 19:15 Studio 5 cinema new release € 7,00–€ 10,50 dates dates Wed 23 Dec 19:15 tickets Wed 2 Dec 21:05 Past event Fri 4 Dec 17:00 Past event Sun 6 Dec 18:40 Past event Thu 10 Dec 21:15 Past event Sun 13 Dec 16:40 Past event Sat 19 Dec 16:45 Past event",
+      "url": "https://www.flagey.be/en/agenda/du-fioul-dans-les-arteres-zpmg",
+      "image": null,
+      "source": "Flagey",
+      "price_min": 7.0,
+      "price_max": 10.5,
+      "uid": "f2f3f4f359a97654",
+      "colour": "#1B6FE0",
+      "detail_checked": 4,
+      "category": "film-cinema",
+      "tags": [
+        "evening"
+      ]
+    },
+    {
       "title": "Club Kid",
       "start": "2026-12-23T21:05:00+01:00",
       "end": null,
@@ -2782,6 +2741,42 @@
       "colour": "#8A7500",
       "detail_checked": 4,
       "category": "other",
+      "tags": []
+    },
+    {
+      "title": "Le Noël d'Ernest et Célestine",
+      "start": "2026-12-24T15:00:00+01:00",
+      "end": null,
+      "all_day": false,
+      "location": "",
+      "description": "Le Noël d'Ernest et Célestine Thu 24 Dec and Fri 25 Dec Studio 5 cinema junior animation € 7,00–€ 10,50 dates dates Thu 24 Dec 15:00 tickets Fri 25 Dec 14:45 tickets",
+      "url": "https://www.flagey.be/en/agenda/le-noel-d-ernest-et-celestine-4w6x",
+      "image": null,
+      "source": "Flagey",
+      "price_min": 7.0,
+      "price_max": 10.5,
+      "uid": "16c66b142942f2fa",
+      "colour": "#1B6FE0",
+      "detail_checked": 4,
+      "category": "film-cinema",
+      "tags": []
+    },
+    {
+      "title": "Wild Horse Nine",
+      "start": "2026-12-24T16:15:00+01:00",
+      "end": null,
+      "all_day": false,
+      "location": "",
+      "description": "Wild Horse Nine Thu 24 Dec and Mon 28 Dec Studio 5 cinema new release € 7,00–€ 10,50 dates dates Thu 24 Dec 16:15 tickets Mon 28 Dec 14:00 tickets Wed 4 Nov 21:05 Past event Fri 6 Nov 18:50 Past event Sat 7 Nov 19:00 Past event Fri 13 Nov 21:25 Past event Sat 14 Nov 18:50 Past event Wed 18 Nov 19:00",
+      "url": "https://www.flagey.be/en/agenda/wild-horse-nine-8jg3",
+      "image": null,
+      "source": "Flagey",
+      "price_min": 7.0,
+      "price_max": 10.5,
+      "uid": "dc977cd9e617dada",
+      "colour": "#1B6FE0",
+      "detail_checked": 4,
+      "category": "film-cinema",
       "tags": []
     },
     {
@@ -2821,6 +2816,44 @@
       "detail_checked": 4,
       "category": "workshops-creative",
       "tags": []
+    },
+    {
+      "title": "Dirty Dancing",
+      "start": "2026-12-25T16:00:00+01:00",
+      "end": null,
+      "all_day": false,
+      "location": "",
+      "description": "Dirty Dancing Fri 25 Dec 16:00 Studio 5 cinema cinema classics special screening € 7,00–€ 10,50 dates dates Fri 25 Dec 16:00 tickets Thu 17 Dec 21:00 Past event Le ciné club des Sous-Entendu·e·s",
+      "url": "https://www.flagey.be/en/agenda/dirty-dancing-nt7m",
+      "image": null,
+      "source": "Flagey",
+      "price_min": 7.0,
+      "price_max": 10.5,
+      "uid": "855e3af99f1c545e",
+      "colour": "#1B6FE0",
+      "detail_checked": 4,
+      "category": "film-cinema",
+      "tags": []
+    },
+    {
+      "title": "Le Faux Soir",
+      "start": "2026-12-25T18:00:00+01:00",
+      "end": null,
+      "all_day": false,
+      "location": "",
+      "description": "Le Faux Soir Fri 25 Dec - Wed 6 Jan Studio 5 cinema new release € 7,00–€ 10,50 dates dates Fri 25 Dec 18:00 tickets Mon 28 Dec 16:15 tickets Wed 6 Jan 16:20 tickets Wed 2 Dec 16:30 Past event Fri 4 Dec 18:50 Past event Fri 11 Dec 18:45 Past event Thu 17 Dec 16:15 Past event Sat 19 Dec 18:35 Past eve",
+      "url": "https://www.flagey.be/en/agenda/le-faux-soir-lzkh",
+      "image": null,
+      "source": "Flagey",
+      "price_min": 7.0,
+      "price_max": 10.5,
+      "uid": "613b4e3180aa1f21",
+      "colour": "#1B6FE0",
+      "detail_checked": 4,
+      "category": "film-cinema",
+      "tags": [
+        "evening"
+      ]
     },
     {
       "title": "dans 6 jours Manifestation Les Vendredis de la Palestine Vendredi 25 décembre 2026 à 18:00 Bruxelles - 1000",
@@ -2933,13 +2966,13 @@
       "tags": []
     },
     {
-      "title": "CONSULTER",
+      "title": "Consulter",
       "start": "2026-12-26T00:00:00+01:00",
       "end": null,
       "all_day": true,
       "location": "",
-      "description": "Etude Rapport sur l'investissement socialement responsable en Belgique 2026 Décembre 2026 CONSULTER",
-      "url": "https://www.financite.be/sites/default/files/references/images/Rapport%20ISR%202026.pdf",
+      "description": "Publication institutionnelle Study on the payment attitudes of consumers in the euro area - SPACE 2026 Décembre 2026 Consulter",
+      "url": "https://www.financite.be/publication/study-payment-attitudes-consumers-euro-area-space-2026",
       "image": null,
       "source": "Financité",
       "price_min": null,
@@ -3964,18 +3997,18 @@
       ]
     },
     {
-      "title": "Écouter Pause general mer 13 janv '27 Lelee + Jelena Petošević Double bill Slovène riche en énergie et en émotions intenses Concert Liveurop",
+      "title": "Écouter Pause general mer 13 janv '27 AB Club Lelee + Jelena Petošević Double bill Slovène riche en énergie et en émotions intenses Concert",
       "start": "2027-01-13T19:00:00+01:00",
       "end": null,
       "all_day": false,
       "location": "",
-      "description": "Écouter Pause general mer 13 janv '27 Lelee + Jelena Petošević Double bill Slovène riche en énergie et en émotions intenses Concert Liveurope Acheter",
+      "description": "Écouter Pause general mer 13 janv '27 AB Club Lelee + Jelena Petošević Double bill Slovène riche en énergie et en émotions intenses Concert Liveurope Acheter",
       "url": "https://www.abconcerts.be/fr/agenda/lelee/a10Qw00000J3IS6IAN",
       "image": "https://abconcerts.be/assets/website/components/images/og-image.1c2180e4.png",
       "source": "Ancienne Belgique",
       "price_min": 3.6,
       "price_max": 27.0,
-      "uid": "0c3bf21bec534e08",
+      "uid": "847668061d9513c7",
       "colour": "#C0392B",
       "detail_checked": 4,
       "category": "music",
@@ -4042,18 +4075,18 @@
       ]
     },
     {
-      "title": "Écouter Pause general jeu 14 janv '27 Joe Yorke + Mad Codiouf Maître du dub, chanteur et compositeur britannique, inspiré par le post-punk,",
+      "title": "Écouter Pause general jeu 14 janv '27 AB Club Joe Yorke + Mad Codiouf Maître du dub, chanteur et compositeur britannique, inspiré par le pos",
       "start": "2027-01-14T19:00:00+01:00",
       "end": null,
       "all_day": false,
       "location": "",
-      "description": "Écouter Pause general jeu 14 janv '27 Joe Yorke + Mad Codiouf Maître du dub, chanteur et compositeur britannique, inspiré par le post-punk, la new wave et la scène club mancunienne des années 80 Concert Acheter",
+      "description": "Écouter Pause general jeu 14 janv '27 AB Club Joe Yorke + Mad Codiouf Maître du dub, chanteur et compositeur britannique, inspiré par le post-punk, la new wave et la scène club mancunienne des années 80 Concert Acheter",
       "url": "https://www.abconcerts.be/fr/agenda/joe-yorke/a10Qw00000PRtYHIA1",
       "image": "https://abconcerts.be/assets/website/components/images/og-image.1c2180e4.png",
       "source": "Ancienne Belgique",
       "price_min": 4.4,
       "price_max": 27.0,
-      "uid": "209ffa05efefb1f6",
+      "uid": "0526b6d61be93287",
       "colour": "#C0392B",
       "detail_checked": 4,
       "category": "music",
@@ -5117,26 +5150,6 @@
       "detail_checked": 4,
       "category": "workshops-creative",
       "tags": []
-    },
-    {
-      "title": "INFOS LOCALES",
-      "start": "2027-01-28T01:30:00+01:00",
-      "end": null,
-      "all_day": false,
-      "location": "",
-      "description": "INFOS LOCALES Classisme / Lutte des classes Conférence Gesticulée « Quand on veut, on peut ? La fille de coiffeuse qui voulait monter sur scène » de Peggy Pexy Lee L’Habitat Groupé L’Ambassade est heureux d’ouvrir ses portes pour une nouvelle conférence gesticulée dans sa salle commune le 28 janvier",
-      "url": "https://stuut.info/-Infos-locales-",
-      "image": "https://stuut.info/squelettes/images/stuut_lin_fb_1200x627.jpeg",
-      "source": "Stuut",
-      "price_min": null,
-      "price_max": null,
-      "uid": "5d692b49bb5bc925",
-      "colour": "#7B49D6",
-      "detail_checked": 4,
-      "category": "talks-discussions",
-      "tags": [
-        "late-night"
-      ]
     },
     {
       "title": "Actu du 10 décembre 2026 , Bruxelles Les problèmes d’accès des personnes analphabètes aux services communaux bruxellois Petit déjeuner de la",
