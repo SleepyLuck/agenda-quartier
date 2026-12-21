@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T13:34:38.736287+01:00",
+  "generated": "2026-12-21T23:53:18.670063+01:00",
   "timezone": "Europe/Brussels",
   "sources": [
     {
@@ -105,7 +105,7 @@
       "name": "WIELS",
       "url": "https://wiels.org/en/events",
       "colour": "#E07A00",
-      "count": 3,
+      "count": 4,
       "method": "browser",
       "stale": false,
       "last_ok": "2026-12-21"
@@ -150,7 +150,7 @@
       "name": "Le Senghor",
       "url": "https://www.senghor.be/agenda/",
       "colour": "#E8336D",
-      "count": 8,
+      "count": 7,
       "method": "browser",
       "stale": true,
       "last_ok": "2026-10-03"
@@ -501,7 +501,7 @@
       "name": "Out.be",
       "url": "https://www.out.be/fr/",
       "colour": "#8A7500",
-      "count": 4,
+      "count": 3,
       "method": "recipe",
       "stale": false,
       "last_ok": "2026-12-21"
@@ -582,7 +582,7 @@
       "name": "Hackerspace Brussels (HSBXL)",
       "url": "https://hsbxl.be/events/index.ics",
       "colour": "#E8336D",
-      "count": 47,
+      "count": 48,
       "method": "ics",
       "stale": false,
       "last_ok": "2026-12-21"
@@ -872,7 +872,7 @@
       "carried": 0,
       "stale": true,
       "error_class": "billing",
-      "note": "llm: 401 Unauthorized: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiEsS5s44Kidua5XJY4mp\"}"
+      "note": "llm: 401 Unauthorized: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiFgg36ifYwE5EDQ82yty\"}"
     },
     {
       "source": "Le Jacques Franck",
@@ -947,8 +947,8 @@
     {
       "source": "WIELS",
       "method": "browser",
-      "found": 6,
-      "kept": 3,
+      "found": 7,
+      "kept": 4,
       "carried": 0,
       "stale": false,
       "error_class": "",
@@ -999,7 +999,7 @@
       "method": "browser",
       "found": 9,
       "kept": 0,
-      "carried": 8,
+      "carried": 7,
       "stale": true,
       "error_class": "",
       "note": ""
@@ -1388,7 +1388,7 @@
       "source": "Out.be",
       "method": "recipe",
       "found": 9,
-      "kept": 4,
+      "kept": 3,
       "carried": 0,
       "stale": false,
       "error_class": "",
@@ -1478,7 +1478,7 @@
       "source": "Hackerspace Brussels (HSBXL)",
       "method": "ics",
       "found": 82,
-      "kept": 47,
+      "kept": 48,
       "carried": 0,
       "stale": false,
       "error_class": "",
@@ -1577,83 +1577,6 @@
   ],
   "events": [
     {
-      "title": "Mona marché divers",
-      "start": "2026-12-20T14:00:00+01:00",
-      "end": null,
-      "all_day": false,
-      "location": "",
-      "description": "déc. 20 Mona marché divers 14h00 - 20h00 Belgique",
-      "url": "https://stuut.info/Mona-marche-divers-14915",
-      "image": "https://stuut.info/squelettes/images/stuut_lin_fb_1200x627.jpeg",
-      "source": "Stuut",
-      "price_min": null,
-      "price_max": null,
-      "uid": "b8643fee0d7ab282",
-      "colour": "#7B49D6",
-      "detail_checked": 4,
-      "category": "other",
-      "tags": []
-    },
-    {
-      "title": "Funk Upon a Time - Conférence-conte de Pierre Deruisseau",
-      "start": "2026-12-20T16:30:00+01:00",
-      "end": null,
-      "all_day": false,
-      "location": "à la Maison de la Paix à Bruxelles – rue van Elewyck n°35 (quartier Flagey)",
-      "description": "déc. 20 Funk Upon a Time - Conférence-conte de Pierre Deruisseau 16h30 - 22h00 Bruxelles",
-      "url": "https://stuut.info/Funk-Upon-a-Time-Conference-conte-de-Pierre-Deruisseau-14882",
-      "image": "https://stuut.info/squelettes/images/stuut_lin_fb_1200x627.jpeg",
-      "source": "Stuut",
-      "price_min": null,
-      "price_max": null,
-      "uid": "ffa751e3711d4c61",
-      "colour": "#7B49D6",
-      "detail_checked": 4,
-      "category": "talks-discussions",
-      "tags": []
-    },
-    {
-      "title": "All We Imagine As Light",
-      "start": "2026-12-20T18:00:00+01:00",
-      "end": null,
-      "all_day": false,
-      "location": "Le Senghor",
-      "description": "",
-      "url": "https://www.senghor.be/evenement/cine-club-all-we-imagine-as-light/",
-      "image": null,
-      "source": "Le Senghor",
-      "uid": "65f7b870a602845b",
-      "colour": "#E8336D",
-      "category": "other",
-      "tags": [
-        "evening"
-      ],
-      "stale": true,
-      "price_min": 5.0,
-      "price_max": 30.0,
-      "detail_checked": 4
-    },
-    {
-      "title": "Retrouvailles",
-      "start": "2026-12-20T20:00:00+01:00",
-      "end": null,
-      "all_day": false,
-      "location": "",
-      "description": "Retrouvailles dim 20/12 - 20:00 Théâtre",
-      "url": "http://forest.brussels/fr/agenda/theatre/2026/retrouvailles-0",
-      "image": null,
-      "source": "Forest (commune agenda)",
-      "price_min": null,
-      "price_max": null,
-      "uid": "76b955397100b484",
-      "colour": "#7B49D6",
-      "detail_checked": 4,
-      "category": "culture-arts",
-      "tags": [
-        "evening"
-      ]
-    },
-    {
       "title": "18h30 Arpentage AJILE « Exploiter les vivants » de Paul Guillibert",
       "start": "2026-12-21T00:00:00+01:00",
       "end": "2026-12-21T00:00:00+01:00",
@@ -1708,42 +1631,6 @@
       "tags": []
     },
     {
-      "title": "Fjord",
-      "start": "2026-12-21T14:00:00+01:00",
-      "end": null,
-      "all_day": false,
-      "location": "Flagey, Flagey",
-      "description": "Fjord Mon 21 Dec - Sat 9 Jan Studio 5 cinema new release € 7,00–€ 10,50 dates dates Mon 21 Dec 14:00 tickets Wed 23 Dec 16:30 tickets Sat 26 Dec 21:15 tickets Fri 1 Jan 15:00 tickets Sat 9 Jan 15:00 tickets Wed 9 Dec 20:30 Past event Sat 12 Dec 18:25 Past event Sun 13 Dec 20:40 Past event Fri 18 Dec",
-      "url": "https://www.flagey.be/en/agenda/fjord-5qr9",
-      "image": null,
-      "source": "Flagey",
-      "price_min": 7.0,
-      "price_max": 10.5,
-      "uid": "575dcba671fd817f",
-      "colour": "#1B6FE0",
-      "detail_checked": 4,
-      "category": "film-cinema",
-      "tags": []
-    },
-    {
-      "title": "Zootopie",
-      "start": "2026-12-21T15:00:00+01:00",
-      "end": null,
-      "all_day": false,
-      "location": "",
-      "description": "21 Zootopie",
-      "url": "https://anderlecht.be/fr/agenda/zootopie",
-      "image": null,
-      "source": "Anderlecht (commune agenda)",
-      "price_min": null,
-      "price_max": null,
-      "uid": "ce575a0ac34dd896",
-      "colour": "#8A7500",
-      "detail_checked": 4,
-      "category": "other",
-      "tags": []
-    },
-    {
       "title": "Menacé.e d’expulsion ? Révolté.e par les expulsions ?",
       "start": "2026-12-21T16:00:00+01:00",
       "end": null,
@@ -1759,24 +1646,6 @@
       "colour": "#7B49D6",
       "detail_checked": 4,
       "category": "other",
-      "tags": []
-    },
-    {
-      "title": "A 'Soir' Full of Joy",
-      "start": "2026-12-21T16:45:00+01:00",
-      "end": null,
-      "all_day": false,
-      "location": "Flagey, Flagey",
-      "description": "A 'Soir' Full of Joy Mon 21 Dec and Sat 26 Dec Studio 5 cinema € 7,00–€ 10,50 dates dates Mon 21 Dec 16:45 tickets Sat 26 Dec 19:00 tickets Sat 5 Dec 16:50 Past event Thu 10 Dec 17:00 Past event",
-      "url": "https://www.flagey.be/en/agenda/a-soir-full-of-joy-18l8",
-      "image": null,
-      "source": "Flagey",
-      "price_min": 7.0,
-      "price_max": 10.5,
-      "uid": "738ec4705b4be047",
-      "colour": "#1B6FE0",
-      "detail_checked": 4,
-      "category": "film-cinema",
       "tags": []
     },
     {
@@ -1815,86 +1684,6 @@
       "colour": "#7B49D6",
       "detail_checked": 4,
       "category": "other",
-      "tags": [
-        "evening"
-      ]
-    },
-    {
-      "title": "Ateliers-Chanson",
-      "start": "2026-12-21T18:00:00+01:00",
-      "end": null,
-      "all_day": false,
-      "location": "",
-      "description": "21 Ateliers-Chanson",
-      "url": "https://anderlecht.be/fr/agenda/ateliers-chanson",
-      "image": null,
-      "source": "Anderlecht (commune agenda)",
-      "price_min": null,
-      "price_max": null,
-      "uid": "dcbf3e71c4d625bc",
-      "colour": "#8A7500",
-      "detail_checked": 4,
-      "category": "workshops-creative",
-      "tags": [
-        "evening"
-      ]
-    },
-    {
-      "title": "dans 5h Soutien 🇵🇸 SOIRÉE SOLIDAIRE POUR GAZA ❤️ Lundi 21 décembre 2026 à 19:00 Ixelles - 1050",
-      "start": "2026-12-21T19:00:00+01:00",
-      "end": null,
-      "all_day": false,
-      "location": "Ixelles, 28 Rue de la Tulipe - Tulpstraat, Ixelles",
-      "description": "dans 5h Soutien 🇵🇸 SOIRÉE SOLIDAIRE POUR GAZA ❤️ Lundi 21 décembre 2026 à 19:00 Ixelles - 1050",
-      "url": "https://protestbase.be/event/0acfe757-5945-4663-af87-2233dcc7548e",
-      "image": "https://protestbase.be/og.jpg",
-      "source": "Protestbase Bruxelles",
-      "price_min": 10.0,
-      "price_max": 10.0,
-      "uid": "6a61a6b7cc623101",
-      "colour": "#E07A00",
-      "detail_checked": 4,
-      "category": "other",
-      "tags": [
-        "evening"
-      ]
-    },
-    {
-      "title": "Paper Tiger",
-      "start": "2026-12-21T19:05:00+01:00",
-      "end": null,
-      "all_day": false,
-      "location": "Flagey, Flagey",
-      "description": "Paper Tiger Mon 21 Dec and Tue 29 Dec Studio 5 cinema new release special screening € 7,00–€ 10,50 dates dates Mon 21 Dec 19:05 tickets Tue 29 Dec 18:30 tickets Fri 20 Nov 19:00 Past event Premiere presented by the podcast ‘Les Filles qui en savaient trop’ Wed 25 Nov 19:00 Past event Fri 27 Nov 21:1",
-      "url": "https://www.flagey.be/en/agenda/paper-tiger-syh5",
-      "image": null,
-      "source": "Flagey",
-      "price_min": 7.0,
-      "price_max": 10.5,
-      "uid": "3802e80ad8c9e5be",
-      "colour": "#1B6FE0",
-      "detail_checked": 4,
-      "category": "film-cinema",
-      "tags": [
-        "evening"
-      ]
-    },
-    {
-      "title": "Little Odessa",
-      "start": "2026-12-21T21:15:00+01:00",
-      "end": null,
-      "all_day": false,
-      "location": "Flagey, Flagey",
-      "description": "Little Odessa Mon 21 Dec 21:15 Studio 5 cinema € 7,00–€ 10,50 dates dates Mon 21 Dec 21:15 tickets Sun 29 Nov 19:20 Past event Fri 4 Dec 21:20 Past event Fri 11 Dec 16:50 Past event",
-      "url": "https://www.flagey.be/en/agenda/little-odessa-zpvl",
-      "image": null,
-      "source": "Flagey",
-      "price_min": 7.0,
-      "price_max": 10.5,
-      "uid": "c12ed19ade9c3f6e",
-      "colour": "#1B6FE0",
-      "detail_checked": 4,
-      "category": "film-cinema",
       "tags": [
         "evening"
       ]
@@ -1960,7 +1749,7 @@
       "all_day": false,
       "location": "",
       "description": "22 Formation d’aide-ménagèr.e Titres services",
-      "url": "https://anderlecht.be/fr/agenda/formation-d-aide-menagere-titres-services-1",
+      "url": "https://anderlecht.be/index.php/fr/agenda/formation-d-aide-menagere-titres-services-1",
       "image": null,
       "source": "Anderlecht (commune agenda)",
       "price_min": null,
@@ -2014,7 +1803,7 @@
       "all_day": false,
       "location": "",
       "description": "22 Visite des Musées Maison d'Erasme & Béguinage",
-      "url": "https://anderlecht.be/fr/agenda/visite-des-musees-maison-d-erasme-beguinage",
+      "url": "https://anderlecht.be/index.php/fr/agenda/visite-des-musees-maison-d-erasme-beguinage",
       "image": null,
       "source": "Anderlecht (commune agenda)",
       "price_min": null,
@@ -2032,7 +1821,7 @@
       "all_day": false,
       "location": "",
       "description": "22 De kleine Rinck: Espace ouvert",
-      "url": "https://anderlecht.be/fr/agenda/de-kleine-rinck-espace-ouvert",
+      "url": "https://anderlecht.be/index.php/fr/agenda/de-kleine-rinck-espace-ouvert",
       "image": null,
       "source": "Anderlecht (commune agenda)",
       "price_min": 6.0,
@@ -2050,7 +1839,7 @@
       "all_day": false,
       "location": "",
       "description": "22 Go Away Sorrow of the World - Robbert&Frank Frank&Robbert",
-      "url": "https://anderlecht.be/fr/agenda/go-away-sorrow-world-robbertfrank-frankrobbert",
+      "url": "https://anderlecht.be/index.php/fr/agenda/go-away-sorrow-world-robbertfrank-frankrobbert",
       "image": null,
       "source": "Anderlecht (commune agenda)",
       "price_min": null,
@@ -2086,7 +1875,7 @@
       "all_day": false,
       "location": "",
       "description": "22 Zootopie",
-      "url": "https://anderlecht.be/fr/agenda/zootopie",
+      "url": "https://anderlecht.be/index.php/fr/agenda/zootopie",
       "image": null,
       "source": "Anderlecht (commune agenda)",
       "price_min": null,
@@ -2179,13 +1968,33 @@
       ]
     },
     {
+      "title": "Rassemblement : Contre l’impérialisme",
+      "start": "2026-12-22T18:00:00+01:00",
+      "end": null,
+      "all_day": false,
+      "location": "",
+      "description": "déc. 22 Rassemblement : Contre l’impérialisme 18h00 - 19h00 Bruxelles",
+      "url": "https://stuut.info/Rassemblement-Contre-l-imperialisme-le-colonialisme-le-fascisme-et-toutes-les-11467",
+      "image": "https://stuut.info/squelettes/images/stuut_lin_fb_1200x627.jpeg",
+      "source": "Stuut",
+      "price_min": 4.0,
+      "price_max": 15.0,
+      "uid": "9850f881f418edb4",
+      "colour": "#7B49D6",
+      "detail_checked": 4,
+      "category": "other",
+      "tags": [
+        "evening"
+      ]
+    },
+    {
       "title": "Ateliers-Chanson",
       "start": "2026-12-22T18:00:00+01:00",
       "end": null,
       "all_day": false,
       "location": "",
       "description": "22 Ateliers-Chanson",
-      "url": "https://anderlecht.be/fr/agenda/ateliers-chanson",
+      "url": "https://anderlecht.be/index.php/fr/agenda/ateliers-chanson",
       "image": null,
       "source": "Anderlecht (commune agenda)",
       "price_min": null,
@@ -2239,13 +2048,31 @@
       ]
     },
     {
+      "title": "Permanence d’impression BOURAGE Papiir",
+      "start": "2026-12-23T00:00:00+01:00",
+      "end": null,
+      "all_day": true,
+      "location": "",
+      "description": "déc. 23 Permanence d’impression BOURAGE Papiir Journée Bruxelles",
+      "url": "https://stuut.info/Permanence-d-impression-BOURAGE-Papiir-13149",
+      "image": "https://stuut.info/squelettes/images/stuut_lin_fb_1200x627.jpeg",
+      "source": "Stuut",
+      "price_min": null,
+      "price_max": null,
+      "uid": "0adc58d233f8c036",
+      "colour": "#7B49D6",
+      "detail_checked": 4,
+      "category": "other",
+      "tags": []
+    },
+    {
       "title": "Formation d’aide-ménagèr.e Titres services",
       "start": "2026-12-23T10:00:00+01:00",
       "end": null,
       "all_day": false,
       "location": "",
       "description": "23 Formation d’aide-ménagèr.e Titres services",
-      "url": "https://anderlecht.be/fr/agenda/formation-d-aide-menagere-titres-services-1",
+      "url": "https://anderlecht.be/index.php/fr/agenda/formation-d-aide-menagere-titres-services-1",
       "image": null,
       "source": "Anderlecht (commune agenda)",
       "price_min": null,
@@ -2263,7 +2090,7 @@
       "all_day": false,
       "location": "",
       "description": "23 Visite des Musées Maison d'Erasme & Béguinage",
-      "url": "https://anderlecht.be/fr/agenda/visite-des-musees-maison-d-erasme-beguinage",
+      "url": "https://anderlecht.be/index.php/fr/agenda/visite-des-musees-maison-d-erasme-beguinage",
       "image": null,
       "source": "Anderlecht (commune agenda)",
       "price_min": null,
@@ -2281,7 +2108,7 @@
       "all_day": false,
       "location": "",
       "description": "23 De kleine Rinck: Espace ouvert",
-      "url": "https://anderlecht.be/fr/agenda/de-kleine-rinck-espace-ouvert",
+      "url": "https://anderlecht.be/index.php/fr/agenda/de-kleine-rinck-espace-ouvert",
       "image": null,
       "source": "Anderlecht (commune agenda)",
       "price_min": 6.0,
@@ -2299,12 +2126,30 @@
       "all_day": false,
       "location": "",
       "description": "23 Go Away Sorrow of the World - Robbert&Frank Frank&Robbert",
-      "url": "https://anderlecht.be/fr/agenda/go-away-sorrow-world-robbertfrank-frankrobbert",
+      "url": "https://anderlecht.be/index.php/fr/agenda/go-away-sorrow-world-robbertfrank-frankrobbert",
       "image": null,
       "source": "Anderlecht (commune agenda)",
       "price_min": null,
       "price_max": null,
       "uid": "d5fe8bdcbc7cd8b6",
+      "colour": "#8A7500",
+      "detail_checked": 4,
+      "category": "other",
+      "tags": []
+    },
+    {
+      "title": "Corps Brodé et autres activités",
+      "start": "2026-12-23T14:30:00+01:00",
+      "end": null,
+      "all_day": false,
+      "location": "",
+      "description": "23 Corps Brodé et autres activités",
+      "url": "https://anderlecht.be/index.php/fr/agenda/corps-brode-et-autres-activites",
+      "image": null,
+      "source": "Anderlecht (commune agenda)",
+      "price_min": null,
+      "price_max": null,
+      "uid": "65fecf5b3f293a2d",
       "colour": "#8A7500",
       "detail_checked": 4,
       "category": "other",
@@ -2323,6 +2168,42 @@
       "price_min": 7.0,
       "price_max": 10.5,
       "uid": "5e9c207efb01f34c",
+      "colour": "#1B6FE0",
+      "detail_checked": 4,
+      "category": "film-cinema",
+      "tags": []
+    },
+    {
+      "title": "Atelier de couture",
+      "start": "2026-12-23T15:00:00+01:00",
+      "end": null,
+      "all_day": false,
+      "location": "",
+      "description": "23 Atelier de couture",
+      "url": "https://anderlecht.be/index.php/fr/agenda/atelier-de-couture",
+      "image": null,
+      "source": "Anderlecht (commune agenda)",
+      "price_min": 10.0,
+      "price_max": 10.0,
+      "uid": "478452fcf1b72fc0",
+      "colour": "#8A7500",
+      "detail_checked": 4,
+      "category": "workshops-creative",
+      "tags": []
+    },
+    {
+      "title": "Fjord",
+      "start": "2026-12-23T16:30:00+01:00",
+      "end": null,
+      "all_day": false,
+      "location": "Flagey, Flagey",
+      "description": "Fjord Wed 23 Dec - Sat 9 Jan Studio 5 cinema new release € 7,00–€ 10,50 dates dates Wed 23 Dec 16:30 tickets Sat 26 Dec 21:15 tickets Fri 1 Jan 15:00 tickets Sat 9 Jan 15:00 tickets Wed 9 Dec 20:30 Past event Sat 12 Dec 18:25 Past event Sun 13 Dec 20:40 Past event Fri 18 Dec 18:15 Past event Sat 19",
+      "url": "https://www.flagey.be/en/agenda/fjord-5qr9",
+      "image": null,
+      "source": "Flagey",
+      "price_min": 7.0,
+      "price_max": 10.5,
+      "uid": "1e8dead56d9c5bf4",
       "colour": "#1B6FE0",
       "detail_checked": 4,
       "category": "film-cinema",
@@ -2747,6 +2628,26 @@
       "tags": []
     },
     {
+      "title": "A 'Soir' Full of Joy",
+      "start": "2026-12-26T19:00:00+01:00",
+      "end": null,
+      "all_day": false,
+      "location": "Flagey, Flagey",
+      "description": "A 'Soir' Full of Joy Sat 26 Dec 19:00 Studio 5 cinema € 7,00–€ 10,50 dates dates Sat 26 Dec 19:00 tickets Sat 5 Dec 16:50 Past event Thu 10 Dec 17:00 Past event Mon 21 Dec 16:45 Past event",
+      "url": "https://www.flagey.be/en/agenda/a-soir-full-of-joy-18l8",
+      "image": null,
+      "source": "Flagey",
+      "price_min": 7.0,
+      "price_max": 10.5,
+      "uid": "bd2a426d765988a1",
+      "colour": "#1B6FE0",
+      "detail_checked": 4,
+      "category": "film-cinema",
+      "tags": [
+        "evening"
+      ]
+    },
+    {
       "title": "December 27",
       "start": "2026-12-27T00:00:00+01:00",
       "end": null,
@@ -2858,24 +2759,6 @@
       "tags": []
     },
     {
-      "title": "Keur Mame Boye • TOF Théâtre 28 déc 2026 Théatre / Spectacles Marionnettes Théâtre National Wallonie-Bruxelles Bruxelles - Bruxelles La bo",
-      "start": "2026-12-28T00:00:00+01:00",
-      "end": null,
-      "all_day": true,
-      "location": "Théâtre National, Boulevard Emile Jacqmain, 111-115, 1000 Bruxelles, Bruxelles, Belgique, Bruxelles",
-      "description": "Keur Mame Boye • TOF Théâtre 28 déc 2026 Théatre / Spectacles Marionnettes Théâtre National Wallonie-Bruxelles Bruxelles - Bruxelles La boutique de Mame Boye ou l’école de la vie.La vieille marchande nous convie devant son échoppe. Là, avec l’aide de son comparse Pap’Ouille, une bonne dose d’humou",
-      "url": "https://www.out.be/fr/evenements/225751_keur-mame-boye-tof-theatre.html",
-      "image": "https://www.out.be/assets/img/logo-outbe.svg",
-      "source": "Out.be",
-      "price_min": null,
-      "price_max": null,
-      "uid": "71ec4a207af8f4bb",
-      "colour": "#8A7500",
-      "detail_checked": 4,
-      "category": "culture-arts",
-      "tags": []
-    },
-    {
       "title": "The Yards",
       "start": "2026-12-28T18:50:00+01:00",
       "end": null,
@@ -2932,6 +2815,24 @@
       "tags": []
     },
     {
+      "title": "The Lost City of Z",
+      "start": "2026-12-29T15:45:00+01:00",
+      "end": null,
+      "all_day": false,
+      "location": "Flagey, Flagey",
+      "description": "The Lost City of Z Tue 29 Dec and Sat 2 Jan Studio 5 cinema € 7,00–€ 10,50 dates dates Tue 29 Dec 15:45 tickets Sat 2 Jan 14:15 tickets Sat 19 Dec 21:05 Past event",
+      "url": "https://www.flagey.be/en/agenda/the-lost-city-of-z-h3mk",
+      "image": null,
+      "source": "Flagey",
+      "price_min": 7.0,
+      "price_max": 10.5,
+      "uid": "65dcecb318fb6b9c",
+      "colour": "#1B6FE0",
+      "detail_checked": 4,
+      "category": "film-cinema",
+      "tags": []
+    },
+    {
       "title": "Gathering: Against colonialism, fascism, wars and genocides!",
       "start": "2026-12-29T17:00:00+00:00",
       "end": "2026-12-29T18:00:00+00:00",
@@ -2971,6 +2872,26 @@
       "colour": "#E07A00",
       "detail_checked": 4,
       "category": "community-social",
+      "tags": [
+        "evening"
+      ]
+    },
+    {
+      "title": "Paper Tiger",
+      "start": "2026-12-29T18:30:00+01:00",
+      "end": null,
+      "all_day": false,
+      "location": "Flagey, Flagey",
+      "description": "Paper Tiger Tue 29 Dec 18:30 Studio 5 cinema new release special screening € 7,00–€ 10,50 dates dates Tue 29 Dec 18:30 tickets Fri 20 Nov 19:00 Past event Premiere presented by the podcast ‘Les Filles qui en savaient trop’ Wed 25 Nov 19:00 Past event Fri 27 Nov 21:10 Past event Sat 28 Nov 19:00 Past",
+      "url": "https://www.flagey.be/en/agenda/paper-tiger-syh5",
+      "image": null,
+      "source": "Flagey",
+      "price_min": 7.0,
+      "price_max": 10.5,
+      "uid": "be478f27958ccf44",
+      "colour": "#1B6FE0",
+      "detail_checked": 4,
+      "category": "film-cinema",
       "tags": [
         "evening"
       ]
@@ -4383,6 +4304,24 @@
       "tags": []
     },
     {
+      "title": "ForEST’OYONS 2027 !",
+      "start": "2027-01-16T11:00:00+01:00",
+      "end": null,
+      "all_day": false,
+      "location": "",
+      "description": "ForEST’OYONS 2027 ! sam 16/01 - 11:00 Animations",
+      "url": "http://forest.brussels/fr/agenda/animations/2027/forestoyons-2027",
+      "image": null,
+      "source": "Forest (commune agenda)",
+      "price_min": null,
+      "price_max": null,
+      "uid": "0201f8d35d3afd04",
+      "colour": "#7B49D6",
+      "detail_checked": 4,
+      "category": "other",
+      "tags": []
+    },
+    {
       "title": "samedi 16 janvier 2027 Apprendre Le droit à la ville - quand les quartiers populaires s’organisent Samedi 16 janvier 2027 à 16:00 Anderlecht",
       "start": "2027-01-16T16:00:00+01:00",
       "end": null,
@@ -5125,6 +5064,26 @@
       ]
     },
     {
+      "title": "Free 28.01.2027 Opening: Sophie Nys - Lying in Repose",
+      "start": "2027-01-28T00:00:00+01:00",
+      "end": null,
+      "all_day": true,
+      "location": "",
+      "description": "Free 28.01.2027 Opening: Sophie Nys - Lying in Repose",
+      "url": "https://wiels.org/en/events/opening-sophie-nys",
+      "image": "https://wiels.org/actions/assets/generate-transform?transformId=7",
+      "source": "WIELS",
+      "price_min": 0.0,
+      "price_max": 12.0,
+      "uid": "d7da0fe9bf84e87f",
+      "colour": "#E07A00",
+      "detail_checked": 4,
+      "category": "other",
+      "tags": [
+        "free"
+      ]
+    },
+    {
       "title": "January 28",
       "start": "2027-01-28T00:00:00+01:00",
       "end": null,
@@ -5519,6 +5478,24 @@
       "tags": [
         "evening"
       ]
+    },
+    {
+      "title": "dimanche 31 janvier 2027 Manifestation Nationale betoging voor Palestina - Manif nationale pour la Palestine Dimanche 31 janvier 2027 à 14:0",
+      "start": "2027-01-31T14:00:00+01:00",
+      "end": null,
+      "all_day": false,
+      "location": "Saint-Josse-ten-Noode, Koning Albert II-laan, Saint-Josse-ten-Noode",
+      "description": "dimanche 31 janvier 2027 Manifestation Nationale betoging voor Palestina - Manif nationale pour la Palestine Dimanche 31 janvier 2027 à 14:00 Saint-Josse-ten-Noode - 1210",
+      "url": "https://protestbase.be/event/97a93cda-e92c-44e1-90ba-1bdf1b78ea69",
+      "image": "https://protestbase.be/og.jpg",
+      "source": "Protestbase Bruxelles",
+      "price_min": null,
+      "price_max": null,
+      "uid": "9e779521d44e1398",
+      "colour": "#E07A00",
+      "detail_checked": 4,
+      "category": "activism-justice",
+      "tags": []
     },
     {
       "title": "Sunday Electronics Workshop 043 - CANCELLED",
@@ -7481,6 +7458,26 @@
       "uid": "84642a926f11bff7",
       "colour": "#7B49D6",
       "category": "festivals-celebrations",
+      "tags": [
+        "evening"
+      ]
+    },
+    {
+      "title": "TechTuesday 883",
+      "start": "2027-04-20T19:00:00+02:00",
+      "end": "2027-04-20T22:00:00+02:00",
+      "all_day": false,
+      "location": "HSBXL",
+      "description": "https://hsbxl.be/events/techtuesday/883/",
+      "url": "https://hsbxl.be/events/techtuesday/883/",
+      "image": null,
+      "source": "Hackerspace Brussels (HSBXL)",
+      "price_min": null,
+      "price_max": null,
+      "uid": "d31d6b4ffb498496",
+      "colour": "#E8336D",
+      "detail_checked": 4,
+      "category": "other",
       "tags": [
         "evening"
       ]
