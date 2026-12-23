@@ -6,22 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:Neighbourhood events
 X-WR-TIMEZONE:Europe/Brussels
 BEGIN:VEVENT
-UID:49789228f0d5f20e@neighbourhood-events
-DTSTAMP:20261223T120737Z
-DTSTART:20261222T150000Z
-SUMMARY:Et hop !
-LOCATION:Le Senghor
-URL:https://www.senghor.be/evenement/et-hop/
-CATEGORIES:Le Senghor\,Other
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT120M
-DESCRIPTION:Et hop !
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:0adc58d233f8c036@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART;VALUE=DATE:20261223
 SUMMARY:Permanence d’impression BOURAGE Papiir
 URL:https://stuut.info/Permanence-d-impression-BOURAGE-Papiir-13149
@@ -31,7 +17,7 @@ CATEGORIES:Stuut\,Other
 END:VEVENT
 BEGIN:VEVENT
 UID:c71ec38a8625387e@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20261223T080000Z
 SUMMARY:Expo TW - Collectief le 180
 URL:http://forest.brussels/fr/agenda/exposition/2026/expo-tw-collectief-l
@@ -48,7 +34,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:46ac2bd4fdf1b9b6@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20261223T100000Z
 SUMMARY:Portia Zvavahera: Kuzviramba Mamuri
 URL:http://forest.brussels/fr/agenda/exposition/2026/portia-zvavahera-kuz
@@ -65,7 +51,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:e792dd9f1d2f11c7@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20261223T100000Z
 SUMMARY:Ali Cherri: Pray\, Lips of Clay
 URL:http://forest.brussels/fr/agenda/exposition/2026/ali-cherri-pray-lips
@@ -81,76 +67,31 @@ DESCRIPTION:Ali Cherri: Pray\, Lips of Clay
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:65fecf5b3f293a2d@neighbourhood-events
-DTSTAMP:20261223T120737Z
-DTSTART:20261223T133000Z
-SUMMARY:Corps Brodé et autres activités
-URL:https://anderlecht.be/fr/agenda/corps-brode-et-autres-activites
-DESCRIPTION:23 Corps Brodé et autres activités\nhttps://anderlecht.be/f
- r/agenda/corps-brode-et-autres-activites
-CATEGORIES:Anderlecht (commune agenda)\,Other
+UID:ab794c4561144c6e@neighbourhood-events
+DTSTAMP:20261223T211158Z
+DTSTART:20261223T134200Z
+SUMMARY:Actu du 23 décembre 2026 \, Publications Ce petit "rien" qui cha
+ ngeait tout Restriction de l’indemnité de formation : la mesure de tr
+ op ! Ceu
+URL:https://lire-et-ecrire.be/Ce-petit-rien-qui-changeait-tout
+DESCRIPTION:Actu du 23 décembre 2026 \, Publications Ce petit "rien" qui
+  changeait tout Restriction de l’indemnité de formation : la mesure d
+ e trop ! Ceux qui ont ces indemnités de formation\, c’est pas ceux qu
+ i ont des grands moyens\, donc on leur enlève encore plus\, donc on les
+  met encore plus en difficulté. Et\nhttps://lire-et-ecrire.be/Ce-petit-
+ rien-qui-changeait-tout
+CATEGORIES:Lire et Écrire\,Other
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT120M
-DESCRIPTION:Corps Brodé et autres activités
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:5e9c207efb01f34c@neighbourhood-events
-DTSTAMP:20261223T120737Z
-DTSTART:20261223T134500Z
-SUMMARY:Viva Carmen !
-LOCATION:Flagey\, Flagey
-URL:https://www.flagey.be/en/agenda/viva-carmen-rslt
-DESCRIPTION:Viva Carmen ! Wed 23 Dec - Sun 10 Jan Studio 5 cinema new rel
- ease € 7\,00–€ 10\,50 dates dates Wed 23 Dec 14:45 tickets Sat 26 
- Dec 14:15 tickets Tue 29 Dec 14:00 tickets Thu 31 Dec 14:00 tickets Sun 
- 10 Jan 13:45 tickets\nhttps://www.flagey.be/en/agenda/viva-carmen-rslt
-CATEGORIES:Flagey\,Film & Cinema
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT120M
-DESCRIPTION:Viva Carmen !
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:478452fcf1b72fc0@neighbourhood-events
-DTSTAMP:20261223T120737Z
-DTSTART:20261223T140000Z
-SUMMARY:Atelier de couture
-URL:https://anderlecht.be/fr/agenda/atelier-de-couture
-DESCRIPTION:23 Atelier de couture\nhttps://anderlecht.be/fr/agenda/atelie
- r-de-couture
-CATEGORIES:Anderlecht (commune agenda)\,Workshops & Creative
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT120M
-DESCRIPTION:Atelier de couture
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:1e8dead56d9c5bf4@neighbourhood-events
-DTSTAMP:20261223T120737Z
-DTSTART:20261223T153000Z
-SUMMARY:Fjord
-LOCATION:Flagey\, Flagey
-URL:https://www.flagey.be/en/agenda/fjord-5qr9
-DESCRIPTION:Fjord Wed 23 Dec - Sat 9 Jan Studio 5 cinema new release € 
- 7\,00–€ 10\,50 dates dates Wed 23 Dec 16:30 tickets Sat 26 Dec 21:15
-  tickets Fri 1 Jan 15:00 tickets Sat 9 Jan 15:00 tickets Wed 9 Dec 20:30
-  Past event Sat 12 Dec 18:25 Past event Sun 13 Dec 20:40 Past event Fri 
- 18 Dec 18:15 Past event Sat 19\nhttps://www.flagey.be/en/agenda/fjord-5q
- r9
-CATEGORIES:Flagey\,Film & Cinema
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT120M
-DESCRIPTION:Fjord
+DESCRIPTION:Actu du 23 décembre 2026 \, Publications Ce petit "rien" qui
+  changeait tout Restriction de l’indemnité de formation : la mesure d
+ e trop ! Ceu
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ab5c7b532ff7f020@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20261223T180000Z
 DTEND:20261223T190000Z
 SUMMARY:Gathering: Back to la Bourse for Palestine!
@@ -167,27 +108,25 @@ DESCRIPTION:Gathering: Back to la Bourse for Palestine!
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:be7b138d624d2974@neighbourhood-events
-DTSTAMP:20261223T120737Z
-DTSTART:20261223T170000Z
-SUMMARY:dans 5h Manifestation Weekly Protest Bourse Brussels Mercredi 23 
- décembre 2026 à 18:00 Bruxelles - 1000
-LOCATION:Bruxelles\, Bourse\, 1000 Brussels\, Bruxelles
-URL:https://protestbase.be/event/4986b1b4-bce0-40f5-ab88-bcd812d8aefa
-DESCRIPTION:dans 5h Manifestation Weekly Protest Bourse Brussels Mercredi
-  23 décembre 2026 à 18:00 Bruxelles - 1000\nhttps://protestbase.be/eve
- nt/4986b1b4-bce0-40f5-ab88-bcd812d8aefa
-CATEGORIES:Protestbase Bruxelles\,Activism & Social Justice\,Evening
+UID:d956ba289b18e610@neighbourhood-events
+DTSTAMP:20261223T211158Z
+DTSTART:20261223T180000Z
+SUMMARY:Rassemblement : Back to la Bourse for Palestine !
+URL:https://stuut.info/Rassemblement-Back-to-la-Bourse-for-Palestine-1146
+ 9
+DESCRIPTION:déc. 23 Rassemblement : Back to la Bourse for Palestine ! 18
+ h00 - 19h00 Bruxelles\nhttps://stuut.info/Rassemblement-Back-to-la-Bours
+ e-for-Palestine-11469
+CATEGORIES:Stuut\,Other\,Evening
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT120M
-DESCRIPTION:dans 5h Manifestation Weekly Protest Bourse Brussels Mercredi
-  23 décembre 2026 à 18:00 Bruxelles - 1000
+DESCRIPTION:Rassemblement : Back to la Bourse for Palestine !
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:6569312bca34dcf1@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20261223T190000Z
 DTEND:20261223T213000Z
 SUMMARY:De Sprekende Ezels – nu in het Goudblommeke
@@ -212,85 +151,15 @@ DESCRIPTION:De Sprekende Ezels – nu in het Goudblommeke
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:d956ba289b18e610@neighbourhood-events
-DTSTAMP:20261223T120737Z
-DTSTART:20261223T180000Z
-SUMMARY:Rassemblement : Back to la Bourse for Palestine !
-URL:https://stuut.info/Rassemblement-Back-to-la-Bourse-for-Palestine-1146
- 9
-DESCRIPTION:déc. 23 Rassemblement : Back to la Bourse for Palestine ! 19
- h00 - 20h00 Bruxelles\nhttps://stuut.info/Rassemblement-Back-to-la-Bours
- e-for-Palestine-11469
-CATEGORIES:Stuut\,Other\,Evening
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT120M
-DESCRIPTION:Rassemblement : Back to la Bourse for Palestine !
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:9b6363ba88a9b071@neighbourhood-events
-DTSTAMP:20261223T120737Z
-DTSTART:20261223T180000Z
-SUMMARY:Cours de Salsa & Kizomba Débutants
-URL:https://anderlecht.be/fr/agenda/cours-de-salsa-kizomba-debutants
-DESCRIPTION:23 Cours de Salsa & Kizomba Débutants\nhttps://anderlecht.be
- /fr/agenda/cours-de-salsa-kizomba-debutants
-CATEGORIES:Anderlecht (commune agenda)\,Workshops & Creative\,Evening
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT120M
-DESCRIPTION:Cours de Salsa & Kizomba Débutants
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:f2f3f4f359a97654@neighbourhood-events
-DTSTAMP:20261223T120737Z
-DTSTART:20261223T181500Z
-SUMMARY:Du Fioul dans les Artères
-URL:https://www.flagey.be/en/agenda/du-fioul-dans-les-arteres-zpmg
-DESCRIPTION:Du Fioul dans les Artères Wed 23 Dec 19:15 Studio 5 cinema n
- ew release € 7\,00–€ 10\,50 dates dates Wed 23 Dec 19:15 tickets W
- ed 2 Dec 21:05 Past event Fri 4 Dec 17:00 Past event Sun 6 Dec 18:40 Pas
- t event Thu 10 Dec 21:15 Past event Sun 13 Dec 16:40 Past event Sat 19 D
- ec 16:45 Past event\nhttps://www.flagey.be/en/agenda/du-fioul-dans-les-a
- rteres-zpmg
-CATEGORIES:Flagey\,Film & Cinema\,Evening
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT120M
-DESCRIPTION:Du Fioul dans les Artères
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:2dc98a564706274e@neighbourhood-events
-DTSTAMP:20261223T120737Z
-DTSTART:20261223T200500Z
-SUMMARY:Club Kid
-LOCATION:Flagey\, Flagey
-URL:https://www.flagey.be/en/agenda/club-kid-69fq
-DESCRIPTION:Club Kid Wed 23 Dec and Wed 30 Dec Studio 5 cinema € 7\,00
- –€ 10\,50 dates dates Wed 23 Dec 21:05 tickets Wed 30 Dec 18:00 tick
- ets Wed 11 Nov 18:50 Past event Sat 14 Nov 21:05 Past event Sun 15 Nov 2
- 1:00 Past event Sat 21 Nov 21:00 Past event Sun 22 Nov 20:35 Past event 
- Fri 27 Nov 18:50 Past event Sat\nhttps://www.flagey.be/en/agenda/club-ki
- d-69fq
-CATEGORIES:Flagey\,Film & Cinema\,Evening
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT120M
-DESCRIPTION:Club Kid
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:6c83334ff4831a00@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20261224T090000Z
 SUMMARY:Formation d’aide-ménagèr.e Titres services
-URL:https://anderlecht.be/fr/agenda/formation-d-aide-menagere-titres-serv
- ices-1
+URL:https://anderlecht.be/index.php/fr/agenda/formation-d-aide-menagere-t
+ itres-services-1
 DESCRIPTION:24 Formation d’aide-ménagèr.e Titres services\nhttps://an
- derlecht.be/fr/agenda/formation-d-aide-menagere-titres-services-1
+ derlecht.be/index.php/fr/agenda/formation-d-aide-menagere-titres-service
+ s-1
 CATEGORIES:Anderlecht (commune agenda)\,Other
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -300,13 +169,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d38ea76e2352b33e@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20261224T100000Z
 SUMMARY:Visite des Musées Maison d'Erasme & Béguinage
-URL:https://anderlecht.be/fr/agenda/visite-des-musees-maison-d-erasme-beg
- uinage
+URL:https://anderlecht.be/index.php/fr/agenda/visite-des-musees-maison-d-
+ erasme-beguinage
 DESCRIPTION:24 Visite des Musées Maison d'Erasme & Béguinage\nhttps://a
- nderlecht.be/fr/agenda/visite-des-musees-maison-d-erasme-beguinage
+ nderlecht.be/index.php/fr/agenda/visite-des-musees-maison-d-erasme-begui
+ nage
 CATEGORIES:Anderlecht (commune agenda)\,Other
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -316,14 +186,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:83ce589e181dc031@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20261224T100000Z
 SUMMARY:Go Away Sorrow of the World - Robbert&Frank Frank&Robbert
-URL:https://anderlecht.be/fr/agenda/go-away-sorrow-world-robbertfrank-fra
- nkrobbert
+URL:https://anderlecht.be/index.php/fr/agenda/go-away-sorrow-world-robber
+ tfrank-frankrobbert
 DESCRIPTION:24 Go Away Sorrow of the World - Robbert&Frank Frank&Robbert\
- nhttps://anderlecht.be/fr/agenda/go-away-sorrow-world-robbertfrank-frank
- robbert
+ nhttps://anderlecht.be/index.php/fr/agenda/go-away-sorrow-world-robbertf
+ rank-frankrobbert
 CATEGORIES:Anderlecht (commune agenda)\,Other
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -333,7 +203,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:029e0c57dd91162a@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20261224T110000Z
 DTEND:20261224T140000Z
 SUMMARY:Banquet de la Street
@@ -358,7 +228,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:16c66b142942f2fa@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20261224T140000Z
 SUMMARY:Le Noël d'Ernest et Célestine
 URL:https://www.flagey.be/en/agenda/le-noel-d-ernest-et-celestine-4w6x
@@ -375,7 +245,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dc977cd9e617dada@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20261224T151500Z
 SUMMARY:Wild Horse Nine
 URL:https://www.flagey.be/en/agenda/wild-horse-nine-8jg3
@@ -394,7 +264,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:5055063a4dd45d9b@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20261225T100000Z
 SUMMARY:Free Affiliate 23.12 25.12.2026 Sasha Streshna: Rock Paper Scisso
  rs
@@ -411,7 +281,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:079196a1d2b0f216@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20261225T080000Z
 SUMMARY:Morning Routine avec Rosas
 URL:http://forest.brussels/fr/agenda/cours-stages-et-ateliers/2026/mornin
@@ -428,7 +298,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:104a3b2f0d7123cf@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20261225T090000Z
 SUMMARY:P’tit dej. solidaire + accueil
 LOCATION:à la Maison de la Paix à Bruxelles – rue van Elewyck n°35 (
@@ -445,13 +315,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ff9ac4519dcb30e9@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20261225T090000Z
 SUMMARY:Formation d’aide-ménagèr.e Titres services
-URL:https://anderlecht.be/fr/agenda/formation-d-aide-menagere-titres-serv
- ices-1
+URL:https://anderlecht.be/index.php/fr/agenda/formation-d-aide-menagere-t
+ itres-services-1
 DESCRIPTION:25 Formation d’aide-ménagèr.e Titres services\nhttps://an
- derlecht.be/fr/agenda/formation-d-aide-menagere-titres-services-1
+ derlecht.be/index.php/fr/agenda/formation-d-aide-menagere-titres-service
+ s-1
 CATEGORIES:Anderlecht (commune agenda)\,Other
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -461,14 +332,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2390bab9e41b11a5@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20261225T100000Z
 SUMMARY:Go Away Sorrow of the World - Robbert&Frank Frank&Robbert
-URL:https://anderlecht.be/fr/agenda/go-away-sorrow-world-robbertfrank-fra
- nkrobbert
+URL:https://anderlecht.be/index.php/fr/agenda/go-away-sorrow-world-robber
+ tfrank-frankrobbert
 DESCRIPTION:25 Go Away Sorrow of the World - Robbert&Frank Frank&Robbert\
- nhttps://anderlecht.be/fr/agenda/go-away-sorrow-world-robbertfrank-frank
- robbert
+ nhttps://anderlecht.be/index.php/fr/agenda/go-away-sorrow-world-robbertf
+ rank-frankrobbert
 CATEGORIES:Anderlecht (commune agenda)\,Other
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -478,7 +349,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:855e3af99f1c545e@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20261225T150000Z
 SUMMARY:Dirty Dancing
 URL:https://www.flagey.be/en/agenda/dirty-dancing-nt7m
@@ -495,12 +366,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:7c619ec8ccdcebd7@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20261225T160000Z
 SUMMARY:Visites de la Brasserie de l'Ermitage
-URL:https://anderlecht.be/fr/agenda/visites-de-la-brasserie-de-l-ermitage
+URL:https://anderlecht.be/index.php/fr/agenda/visites-de-la-brasserie-de-
+ l-ermitage
 DESCRIPTION:25 Visites de la Brasserie de l'Ermitage\nhttps://anderlecht.
- be/fr/agenda/visites-de-la-brasserie-de-l-ermitage
+ be/index.php/fr/agenda/visites-de-la-brasserie-de-l-ermitage
 CATEGORIES:Anderlecht (commune agenda)\,Food & Drink\,Evening
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -510,7 +382,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:613b4e3180aa1f21@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20261225T170000Z
 SUMMARY:Le Faux Soir
 URL:https://www.flagey.be/en/agenda/le-faux-soir-lzkh
@@ -529,7 +401,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:931fce8904da26d5@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20261225T170000Z
 SUMMARY:dans 2 jours Manifestation Les Vendredis de la Palestine Vendredi
   25 décembre 2026 à 18:00 Bruxelles - 1000
@@ -548,7 +420,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:0ad9a04039d35e27@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20261225T193000Z
 SUMMARY:La Gradiva
 LOCATION:Flagey\, Flagey
@@ -568,7 +440,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:c567ce94cafc4ebc@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART;VALUE=DATE:20261226
 SUMMARY:Festival Noël au Théâtre 2026 samedi 26 déc. mercredi 30 déc
  .
@@ -581,7 +453,7 @@ CATEGORIES:Le Jacques Franck\,Culture & Arts
 END:VEVENT
 BEGIN:VEVENT
 UID:ee5ac863641fda85@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART;VALUE=DATE:20261226
 SUMMARY:Grand dire Théâtre I Noël au Théâtre samedi 26 déc.
 URL:https://lejacquesfranck.be/event/grand-dire/2026-12-26/
@@ -591,7 +463,7 @@ CATEGORIES:Le Jacques Franck\,Culture & Arts
 END:VEVENT
 BEGIN:VEVENT
 UID:8b437b914ae8e4c5@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART;VALUE=DATE:20261226
 SUMMARY:MACBETH LECTURE I NOËL AU THĖÂTRE samedi 26 déc.
 URL:https://lejacquesfranck.be/event/macbeth/2026-12-26/
@@ -601,7 +473,7 @@ CATEGORIES:Le Jacques Franck\,Culture & Arts
 END:VEVENT
 BEGIN:VEVENT
 UID:c9c04372517bea73@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART;VALUE=DATE:20261226
 SUMMARY:Fuse presents: Imprint night w/ Deniro\, Markus Suckut\, Border O
  ne & Downside
@@ -615,7 +487,7 @@ CATEGORIES:Fuse\,Other
 END:VEVENT
 BEGIN:VEVENT
 UID:4010a7f2de6a8c49@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART;VALUE=DATE:20261226
 SUMMARY:Crime et châtiment Cie Karyatides 26.12.2026
 URL:https://lestanneurs.be/spectacle/crime-et-chatiment-nat-26/
@@ -625,7 +497,7 @@ CATEGORIES:Les Tanneurs\,Other
 END:VEVENT
 BEGIN:VEVENT
 UID:b796fb9074e7ae07@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART;VALUE=DATE:20261226
 SUMMARY:The Nutcracker 26 déc 2026 Théatre / Spectacles Danses Forest N
  ational Forest - Bruxelles Une poupée en bois qui prend vie\, un prince
@@ -643,7 +515,7 @@ CATEGORIES:Out.be\,Culture & Arts
 END:VEVENT
 BEGIN:VEVENT
 UID:90159a0fed39b4d1@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART;VALUE=DATE:20261226
 SUMMARY:CONSULTER
 URL:https://www.financite.be/sites/default/files/references/images/Rappor
@@ -655,13 +527,14 @@ CATEGORIES:Financité\,Other
 END:VEVENT
 BEGIN:VEVENT
 UID:a20ba7d49e56aea3@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20261226T100000Z
 SUMMARY:Visite des Musées Maison d'Erasme & Béguinage
-URL:https://anderlecht.be/fr/agenda/visite-des-musees-maison-d-erasme-beg
- uinage
+URL:https://anderlecht.be/index.php/fr/agenda/visite-des-musees-maison-d-
+ erasme-beguinage
 DESCRIPTION:26 Visite des Musées Maison d'Erasme & Béguinage\nhttps://a
- nderlecht.be/fr/agenda/visite-des-musees-maison-d-erasme-beguinage
+ nderlecht.be/index.php/fr/agenda/visite-des-musees-maison-d-erasme-begui
+ nage
 CATEGORIES:Anderlecht (commune agenda)\,Other
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -671,14 +544,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:93c7f7c7b082ed3a@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20261226T100000Z
 SUMMARY:Go Away Sorrow of the World - Robbert&Frank Frank&Robbert
-URL:https://anderlecht.be/fr/agenda/go-away-sorrow-world-robbertfrank-fra
- nkrobbert
+URL:https://anderlecht.be/index.php/fr/agenda/go-away-sorrow-world-robber
+ tfrank-frankrobbert
 DESCRIPTION:26 Go Away Sorrow of the World - Robbert&Frank Frank&Robbert\
- nhttps://anderlecht.be/fr/agenda/go-away-sorrow-world-robbertfrank-frank
- robbert
+ nhttps://anderlecht.be/index.php/fr/agenda/go-away-sorrow-world-robbertf
+ rank-frankrobbert
 CATEGORIES:Anderlecht (commune agenda)\,Other
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -688,7 +561,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:a22be5cc5294e4b7@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20261226T130000Z
 SUMMARY:Atelier mécanique vélo des Déchainé·es
 LOCATION:La Fleur en papier doré – Rue des Alexiens 55\, 1000 Bruxelle
@@ -705,13 +578,33 @@ DESCRIPTION:Atelier mécanique vélo des Déchainé·es
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:bc270bd655dffe2a@neighbourhood-events
+DTSTAMP:20261223T211158Z
+DTSTART:20261226T131500Z
+SUMMARY:Viva Carmen !
+LOCATION:Flagey\, Flagey
+URL:https://www.flagey.be/en/agenda/viva-carmen-rslt
+DESCRIPTION:Viva Carmen ! Sat 26 Dec - Sun 10 Jan Studio 5 cinema new rel
+ ease € 7\,00–€ 10\,50 dates dates Sat 26 Dec 14:15 tickets Tue 29 
+ Dec 14:00 tickets Thu 31 Dec 14:00 tickets Sun 10 Jan 13:45 tickets Wed 
+ 23 Dec 14:45 Past event\nhttps://www.flagey.be/en/agenda/viva-carmen-rsl
+ t
+CATEGORIES:Flagey\,Film & Cinema
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT120M
+DESCRIPTION:Viva Carmen !
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:8c4a70d6d129f408@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20261226T140000Z
 SUMMARY:Visites de la Brasserie de l'Ermitage
-URL:https://anderlecht.be/fr/agenda/visites-de-la-brasserie-de-l-ermitage
+URL:https://anderlecht.be/index.php/fr/agenda/visites-de-la-brasserie-de-
+ l-ermitage
 DESCRIPTION:26 Visites de la Brasserie de l'Ermitage\nhttps://anderlecht.
- be/fr/agenda/visites-de-la-brasserie-de-l-ermitage
+ be/index.php/fr/agenda/visites-de-la-brasserie-de-l-ermitage
 CATEGORIES:Anderlecht (commune agenda)\,Food & Drink
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -721,7 +614,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:0c3310814b55bdb7@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20261226T150000Z
 SUMMARY:La Bola Negra
 LOCATION:Flagey\, Flagey
@@ -741,7 +634,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:bd2a426d765988a1@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20261226T180000Z
 SUMMARY:A 'Soir' Full of Joy
 LOCATION:Flagey\, Flagey
@@ -758,8 +651,28 @@ DESCRIPTION:A 'Soir' Full of Joy
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:c971ebff4b65bd95@neighbourhood-events
+DTSTAMP:20261223T211158Z
+DTSTART:20261226T201500Z
+SUMMARY:Fjord
+LOCATION:Flagey\, Flagey
+URL:https://www.flagey.be/en/agenda/fjord-5qr9
+DESCRIPTION:Fjord Sat 26 Dec - Sat 9 Jan Studio 5 cinema new release € 
+ 7\,00–€ 10\,50 dates dates Sat 26 Dec 21:15 tickets Fri 1 Jan 15:00 
+ tickets Sat 9 Jan 15:00 tickets Wed 9 Dec 20:30 Past event Sat 12 Dec 18
+ :25 Past event Sun 13 Dec 20:40 Past event Fri 18 Dec 18:15 Past event S
+ at 19 Dec 14:00 Past event Mon\nhttps://www.flagey.be/en/agenda/fjord-5q
+ r9
+CATEGORIES:Flagey\,Film & Cinema\,Evening
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT120M
+DESCRIPTION:Fjord
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:43f016e73fbfb963@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART;VALUE=DATE:20261227
 SUMMARY:December 27
 URL:https://www.bozar.be/en/calendar?from=2027-12-01&to=2027-12-31
@@ -768,26 +681,42 @@ DESCRIPTION:December 27\nhttps://www.bozar.be/en/calendar?from=2027-12-01
 CATEGORIES:BOZAR\,Other
 END:VEVENT
 BEGIN:VEVENT
-UID:7a6a9e1aa8149c79@neighbourhood-events
-DTSTAMP:20261223T120737Z
-DTSTART;VALUE=DATE:20261227
-SUMMARY:Atelier d'art-thérapie 27 déc 12 déc 2027 Concerts Festival BE
- Lvue Museum Bruxelles - Bruxelles Envie d'un moment de créativité et d
- 'expre
-LOCATION:Musée BELvue\, 7 Place des Palais\, 1000 Bruxelles\, Bruxelles\
- , Belgique\, Bruxelles
-URL:https://www.out.be/fr/evenements/228147_atelier-d-art-therapie.html
-DESCRIPTION:Atelier d'art-thérapie 27 déc 12 déc 2027 Concerts Festiva
- l BELvue Museum Bruxelles - Bruxelles Envie d'un moment de créativité 
- et d'expression personnelle ?Découvrez chaque mois un nouvel atelier d
- ’art-thérapie au BELvue ! Chaque atelier s’inspire de l’un des th
- èmes du musée : démocratie\, prosp\nhttps://www.out.be/fr/evenements/
- 228147_atelier-d-art-therapie.html
-CATEGORIES:Out.be\,Music
+UID:3fe8d026ef4ef0fe@neighbourhood-events
+DTSTAMP:20261223T211158Z
+DTSTART:20261227T100000Z
+SUMMARY:Visite des Musées Maison d'Erasme & Béguinage
+URL:https://anderlecht.be/index.php/fr/agenda/visite-des-musees-maison-d-
+ erasme-beguinage
+DESCRIPTION:27 Visite des Musées Maison d'Erasme & Béguinage\nhttps://a
+ nderlecht.be/index.php/fr/agenda/visite-des-musees-maison-d-erasme-begui
+ nage
+CATEGORIES:Anderlecht (commune agenda)\,Other
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT120M
+DESCRIPTION:Visite des Musées Maison d'Erasme & Béguinage
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b250c5a1285dfefb@neighbourhood-events
+DTSTAMP:20261223T211158Z
+DTSTART:20261227T100000Z
+SUMMARY:Go Away Sorrow of the World - Robbert&Frank Frank&Robbert
+URL:https://anderlecht.be/index.php/fr/agenda/go-away-sorrow-world-robber
+ tfrank-frankrobbert
+DESCRIPTION:27 Go Away Sorrow of the World - Robbert&Frank Frank&Robbert\
+ nhttps://anderlecht.be/index.php/fr/agenda/go-away-sorrow-world-robbertf
+ rank-frankrobbert
+CATEGORIES:Anderlecht (commune agenda)\,Other
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT120M
+DESCRIPTION:Go Away Sorrow of the World - Robbert&Frank Frank&Robbert
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:1a313d170302e897@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20261227T130000Z
 SUMMARY:Twin Peaks S01
 LOCATION:Flagey\, Flagey
@@ -803,7 +732,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:b2a7b949285c3e4b@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20261227T170000Z
 SUMMARY:A Fox Under A Pink Moon
 LOCATION:Le Senghor
@@ -817,7 +746,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:21f5bff76c0a922f@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART;VALUE=DATE:20261228
 SUMMARY:Parade Danse\, Théâtre I Noël au théâtre lundi 28 déc.
 URL:https://lejacquesfranck.be/event/parade/2026-12-28/
@@ -827,7 +756,7 @@ CATEGORIES:Le Jacques Franck\,Culture & Arts
 END:VEVENT
 BEGIN:VEVENT
 UID:d539c2fb221fdd83@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART;VALUE=DATE:20261228
 SUMMARY:Une histoire qui gratte LECTURE I NOËL AU THÉATRE lundi 28 déc
  .
@@ -839,7 +768,7 @@ CATEGORIES:Le Jacques Franck\,Culture & Arts
 END:VEVENT
 BEGIN:VEVENT
 UID:c74e6764a9e062ae@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART;VALUE=DATE:20261228
 SUMMARY:Piccola stella Cie Arts & Couleurs 28.12.2026
 URL:https://lestanneurs.be/spectacle/piccola-stella/
@@ -849,7 +778,7 @@ CATEGORIES:Les Tanneurs\,Other
 END:VEVENT
 BEGIN:VEVENT
 UID:dba87d4d1a7928f4@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20261228T183000Z
 SUMMARY:Régis\, le Régisseur • Iceberg Company 28 déc 2026 Théatre 
  / Spectacles Théâtre National Wallonie-Bruxelles Bruxelles - Bruxelles
@@ -874,8 +803,44 @@ DESCRIPTION:Régis\, le Régisseur • Iceberg Company 28 déc 2026 Théa
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:71ec4a207af8f4bb@neighbourhood-events
+DTSTAMP:20261223T211158Z
+DTSTART;VALUE=DATE:20261228
+SUMMARY:Keur Mame Boye • TOF Théâtre 28 déc 2026 Théatre / Spectacl
+ es Marionnettes Théâtre National Wallonie-Bruxelles Bruxelles - Bruxel
+ les La bo
+LOCATION:Théâtre National\, Boulevard Emile Jacqmain\, 111-115\, 1000 B
+ ruxelles\, Bruxelles\, Belgique\, Bruxelles
+URL:https://www.out.be/fr/evenements/225751_keur-mame-boye-tof-theatre.ht
+ ml
+DESCRIPTION:Keur Mame Boye • TOF Théâtre 28 déc 2026 Théatre / Spec
+ tacles Marionnettes Théâtre National Wallonie-Bruxelles Bruxelles - Br
+ uxelles La boutique de Mame Boye ou l’école de la vie.La vieille marc
+ hande nous convie devant son échoppe. Là\, avec l’aide de son compar
+ se Pap’Ouille\, une bonne dose d’humou\nhttps://www.out.be/fr/evenem
+ ents/225751_keur-mame-boye-tof-theatre.html
+CATEGORIES:Out.be\,Culture & Arts
+END:VEVENT
+BEGIN:VEVENT
+UID:161f4786c6057fbc@neighbourhood-events
+DTSTAMP:20261223T211158Z
+DTSTART:20261228T090000Z
+SUMMARY:Formation d’aide-ménagèr.e Titres services
+URL:https://anderlecht.be/index.php/fr/agenda/formation-d-aide-menagere-t
+ itres-services-1
+DESCRIPTION:28 Formation d’aide-ménagèr.e Titres services\nhttps://an
+ derlecht.be/index.php/fr/agenda/formation-d-aide-menagere-titres-service
+ s-1
+CATEGORIES:Anderlecht (commune agenda)\,Other
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT120M
+DESCRIPTION:Formation d’aide-ménagèr.e Titres services
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:aa2bf3c4beba4209@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20261228T150000Z
 SUMMARY:Menacé.e d’expulsion ? Révolté.e par les expulsions ?
 URL:https://stuut.info/Menace-e-d-expulsion-Revolte-e-par-les-expulsions-
@@ -892,7 +857,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:6ee87f793467e895@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20261228T175000Z
 SUMMARY:The Yards
 LOCATION:Flagey\, Flagey
@@ -909,7 +874,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ed321d60d72ed037@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261229
 SUMMARY:17h-19h paniers « bio » Ferme de Nadir
@@ -929,7 +894,7 @@ CATEGORIES:La Vieille Chéchette\,Other
 END:VEVENT
 BEGIN:VEVENT
 UID:53fcc7e2cf7246e7@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART;VALUE=DATE:20261229
 SUMMARY:À la périphérie Théâtre I Noël au Théâtre mardi 29 déc. 
  mercredi 30 déc.
@@ -940,26 +905,8 @@ DESCRIPTION:À la périphérie Théâtre I Noël au Théâtre mardi 29 d
 CATEGORIES:Le Jacques Franck\,Culture & Arts
 END:VEVENT
 BEGIN:VEVENT
-UID:7b36e99ed6debf2c@neighbourhood-events
-DTSTAMP:20261223T120737Z
-DTSTART;VALUE=DATE:20261229
-SUMMARY:Opéra Punk • Brut Movement 29 déc 30 déc Théatre / Spectacl
- es Performances Théâtre National Wallonie-Bruxelles Bruxelles - Bruxel
- les L’éne
-LOCATION:Théâtre National\, Boulevard Emile Jacqmain\, 111-115\, 1000 B
- ruxelles\, Bruxelles\, Belgique\, Bruxelles
-URL:https://www.out.be/fr/evenements/225752_opera-punk-brut-movement.html
-DESCRIPTION:Opéra Punk • Brut Movement 29 déc 30 déc Théatre / Spec
- tacles Performances Théâtre National Wallonie-Bruxelles Bruxelles - Br
- uxelles L’énergie est explosive\, communicative. Opéra Punk est un v
- oyage chorégraphique\, où les mouvements évoquent et interpellent.Nou
- s sommes dans les coulisses d’une comé\nhttps://www.out.be/fr/eveneme
- nts/225752_opera-punk-brut-movement.html
-CATEGORIES:Out.be\,Culture & Arts
-END:VEVENT
-BEGIN:VEVENT
 UID:65dcecb318fb6b9c@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20261229T144500Z
 SUMMARY:The Lost City of Z
 LOCATION:Flagey\, Flagey
@@ -977,7 +924,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f77160453cd696a4@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20261229T170000Z
 DTEND:20261229T180000Z
 SUMMARY:Gathering: Against colonialism\, fascism\, wars and genocides!
@@ -996,7 +943,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:af40f047c38b82bc@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20261229T180000Z
 DTEND:20261229T220000Z
 SUMMARY:Conversation Exchange - All languages are welcome
@@ -1021,7 +968,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:be478f27958ccf44@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20261229T173000Z
 SUMMARY:Paper Tiger
 LOCATION:Flagey\, Flagey
@@ -1041,7 +988,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:850f4bf907f55264@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20261229T180000Z
 DTEND:20261229T210000Z
 SUMMARY:TechTuesday 867
@@ -1058,7 +1005,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f97aba82decb3a43@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20261229T194000Z
 SUMMARY:Metropolis
 LOCATION:Flagey\, Flagey
@@ -1077,7 +1024,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:00a007ba3e117e32@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART;VALUE=DATE:20261230
 SUMMARY:Festival Noël au Théâtre 2026 26 – 30.12.2026
 URL:https://lestanneurs.be/spectacle/festival-noel-au-theatre-26-27/
@@ -1087,7 +1034,7 @@ CATEGORIES:Les Tanneurs\,Culture & Arts
 END:VEVENT
 BEGIN:VEVENT
 UID:cb5c9b6704722c08@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20261230T130000Z
 SUMMARY:Armageddon Time
 LOCATION:Flagey\, Flagey
@@ -1105,7 +1052,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:9f65c1f1168360ab@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20261230T151000Z
 SUMMARY:Lucy Lost
 LOCATION:Flagey\, Flagey
@@ -1123,7 +1070,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:380c9f5aa69bfb32@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20261230T180000Z
 DTEND:20261230T190000Z
 SUMMARY:Gathering: Back to la Bourse for Palestine!
@@ -1140,8 +1087,28 @@ DESCRIPTION:Gathering: Back to la Bourse for Palestine!
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:fe488eab78563dda@neighbourhood-events
+DTSTAMP:20261223T211158Z
+DTSTART:20261230T170000Z
+SUMMARY:Club Kid
+LOCATION:Flagey\, Flagey
+URL:https://www.flagey.be/en/agenda/club-kid-69fq
+DESCRIPTION:Club Kid Wed 30 Dec 18:00 Studio 5 cinema € 7\,00–€ 10\
+ ,50 dates dates Wed 30 Dec 18:00 tickets Wed 11 Nov 18:50 Past event Sat
+  14 Nov 21:05 Past event Sun 15 Nov 21:00 Past event Sat 21 Nov 21:00 Pa
+ st event Sun 22 Nov 20:35 Past event Fri 27 Nov 18:50 Past event Sat 28 
+ Nov 14:15 Past event Sat 5 Dec\nhttps://www.flagey.be/en/agenda/club-kid
+ -69fq
+CATEGORIES:Flagey\,Film & Cinema\,Evening
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT120M
+DESCRIPTION:Club Kid
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:6d79685649a3628e@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20261230T170000Z
 SUMMARY:mercredi 30 décembre 2026 Manifestation Weekly Protest Bourse Br
  ussels Mercredi 30 décembre 2026 à 18:00 Bruxelles - 1000
@@ -1159,8 +1126,28 @@ DESCRIPTION:mercredi 30 décembre 2026 Manifestation Weekly Protest Bours
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:25243dbe31e65515@neighbourhood-events
+DTSTAMP:20261223T211158Z
+DTSTART:20261230T192000Z
+SUMMARY:You can see everything
+LOCATION:Flagey\, Flagey
+URL:https://www.flagey.be/en/agenda/you-can-see-everything-yhpn
+DESCRIPTION:You can see everything Wed 30 Dec - Sat 23 Jan Studio 5 cinem
+ a documentary € 7\,00–€ 10\,50 dates dates Wed 30 Dec 20:20 ticket
+ s Thu 31 Dec 15:45 tickets Sat 2 Jan 19:55 tickets Thu 7 Jan 20:50 ticke
+ ts Sat 9 Jan 17:45 tickets Sun 10 Jan 15:30 tickets Wed 13 Jan 16:00 tic
+ kets Fri 15 Jan 20:55 tickets F\nhttps://www.flagey.be/en/agenda/you-can
+ -see-everything-yhpn
+CATEGORIES:Flagey\,Film & Cinema\,Evening
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT120M
+DESCRIPTION:You can see everything
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:ef7e31e28d0a3d33@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART;VALUE=DATE:20261231
 SUMMARY:Fuse presents: NYE w/ Len Faki & Steffi
 URL:https://www.fuse.be/events/fuse-presents-nye-w-len-faki-steffi
@@ -1172,7 +1159,7 @@ CATEGORIES:Fuse\,Other
 END:VEVENT
 BEGIN:VEVENT
 UID:ba7cf0a75b8148dc@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20261231T220000Z
 DTEND:20261231T225500Z
 SUMMARY:Appel à candidatures
@@ -1186,7 +1173,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:c1574017857de211@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20270103T170000Z
 SUMMARY:The Drama
 LOCATION:Le Senghor
@@ -1200,7 +1187,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:991baac72c990cb7@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20270104T120000Z
 SUMMARY:general lun 4 janv '27 AB Grande salle Ambtenarenbal 2027 Bal du 
  Nouvel An Party Billets au guichet
@@ -1219,7 +1206,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d10ca85944a38089@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270123
 SUMMARY:Au Poche Saison 26-27 5 — 23 janvier 2027 PARADIS Kae Tempest /
@@ -1231,7 +1218,7 @@ CATEGORIES:Le Poche\,Other\,Recurring
 END:VEVENT
 BEGIN:VEVENT
 UID:a6a95a0657347f09@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20270105T163000Z
 SUMMARY:Club de lecture
 URL:http://forest.brussels/fr/agenda/divers/2027/club-de-lecture
@@ -1246,7 +1233,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:831abf4bdad5ce0d@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20270105T180000Z
 DTEND:20270105T220000Z
 SUMMARY:Conversation Exchange - All languages are welcome
@@ -1271,7 +1258,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:deadf476c184b770@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20270105T170000Z
 DTEND:20270105T180000Z
 SUMMARY:Autour de Diglee
@@ -1292,7 +1279,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:3a515c83684ef1ac@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20270105T180000Z
 DTEND:20270105T210000Z
 SUMMARY:TechTuesday 868
@@ -1309,7 +1296,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:a9391f24babd7bd9@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART;VALUE=DATE:20270106
 SUMMARY:Jan 06 CROCHET - SADDLEBAG Ixelles \, Belgium Cours régulier Get
   Tickets
@@ -1321,7 +1308,7 @@ CATEGORIES:Craft Studios\,Other
 END:VEVENT
 BEGIN:VEVENT
 UID:dfa8ed72ab510392@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20270106T080000Z
 SUMMARY:Tai Chi Ochtendcursus
 URL:http://forest.brussels/fr/agenda/tai-chi-ochtendcursus
@@ -1336,7 +1323,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:b7fd276f45ef3490@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20270106T133000Z
 SUMMARY:Atelier créatif : Roue des constellations
 URL:http://forest.brussels/fr/agenda/cours-stages-et-ateliers/2027/atelie
@@ -1353,7 +1340,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:11e23b9e58863de2@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20270106T170000Z
 SUMMARY:mercredi 6 janvier 2027 Manifestation Weekly Protest Bourse Bruss
  els Mercredi 6 janvier 2027 à 18:00 Bruxelles - 1000
@@ -1372,7 +1359,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:05bfe78fc6bc33e4@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20270107T083000Z
 SUMMARY:general jeu 7 janv '27 GC Essegem Gelukkig Zijn Sessie @ GC Esseg
  em Pratiquez le néerlandais à Bruxelles en chantant ! Concert De Geluk
@@ -1393,21 +1380,21 @@ DESCRIPTION:general jeu 7 janv '27 GC Essegem Gelukkig Zijn Sessie @ GC E
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:43bc38b9d1a1d8e3@neighbourhood-events
-DTSTAMP:20261223T120737Z
+UID:45249afd96760c51@neighbourhood-events
+DTSTAMP:20261223T211158Z
 DTSTART;VALUE=DATE:20270107
-SUMMARY:Jan 07 CERAMICS: HAND-BUILDING AND PAINTING Ixelles \, Belgium At
- elier ponctuel Get Tickets
+SUMMARY:Jan 07 Sold Out CERAMICS: HAND-BUILDING AND PAINTING Ixelles \, B
+ elgium Atelier ponctuel Sold Out Event Info
 URL:https://www.craft-studios.be/en/event/ceramics-hand-building-and-pain
  ting-364/register
-DESCRIPTION:Jan 07 CERAMICS: HAND-BUILDING AND PAINTING Ixelles \, Belgiu
- m Atelier ponctuel Get Tickets\nhttps://www.craft-studios.be/en/event/ce
- ramics-hand-building-and-painting-364/register
+DESCRIPTION:Jan 07 Sold Out CERAMICS: HAND-BUILDING AND PAINTING Ixelles 
+ \, Belgium Atelier ponctuel Sold Out Event Info\nhttps://www.craft-studi
+ os.be/en/event/ceramics-hand-building-and-painting-364/register
 CATEGORIES:Craft Studios\,Workshops & Creative
 END:VEVENT
 BEGIN:VEVENT
 UID:dc793f5dd37796fb@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART;VALUE=DATE:20270107
 SUMMARY:7 jan
 URL:https://www.cncd.be/arpentage-vivre-en-ecolieux-louvain-la-neuve-7-ja
@@ -1422,7 +1409,7 @@ CATEGORIES:CNCD-11.11.11\,Other
 END:VEVENT
 BEGIN:VEVENT
 UID:a8c7da9b7e9fe6e8@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20270107T170000Z
 SUMMARY:Tai chi avondcursus 1
 URL:http://forest.brussels/fr/agenda/tai-chi-avondcursus-1
@@ -1437,7 +1424,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:286c5285f8891933@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20270107T183000Z
 SUMMARY:Tai chi avondcursus 2
 URL:http://forest.brussels/fr/agenda/tai-chi-avondcursus-2
@@ -1452,7 +1439,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:17bde34eaf0b8ecc@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20270107T183000Z
 SUMMARY:Yoga en meditatie
 URL:http://forest.brussels/fr/agenda/yoga-en-meditatie
@@ -1467,7 +1454,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:88547480eccef4df@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270115
 SUMMARY:Barber Shop Chronicles
@@ -1484,7 +1471,7 @@ CATEGORIES:Théâtre National Wallonie-Bruxelles\,Culture & Arts\,Live\,R
 END:VEVENT
 BEGIN:VEVENT
 UID:8b4a45a4c2a28ab4@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART;VALUE=DATE:20270108
 SUMMARY:Jan 08 VISION BOARD NIGHT Ixelles \, Belgium Atelier ponctuel Eve
  nt Get Tickets
@@ -1496,7 +1483,7 @@ CATEGORIES:Craft Studios\,Workshops & Creative
 END:VEVENT
 BEGIN:VEVENT
 UID:ae8aa8cb9ef8e8a2@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART;VALUE=DATE:20270108
 SUMMARY:8 jan
 URL:https://www.cncd.be/rentree-chorale-buena-vida-social-band-bruxelles-
@@ -1511,7 +1498,7 @@ CATEGORIES:CNCD-11.11.11\,Music
 END:VEVENT
 BEGIN:VEVENT
 UID:4bc98c895b84330f@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20270108T083000Z
 SUMMARY:Pilates 2
 URL:http://forest.brussels/fr/agenda/pilates-2
@@ -1526,7 +1513,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:abed62ec53b2814e@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20270108T083000Z
 DTEND:20270108T170000Z
 SUMMARY:Open Coworking Day: Join and Cowork on Your Projects
@@ -1543,7 +1530,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:78bc3c12da7ea335@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20270108T093000Z
 SUMMARY:Pilates 3
 URL:http://forest.brussels/fr/agenda/pilates-3
@@ -1558,7 +1545,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:84a06704140265cb@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20270108T103000Z
 SUMMARY:Yoga
 URL:http://forest.brussels/fr/agenda/yoga
@@ -1573,7 +1560,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:00e40dbb9378d4cb@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20270108T173000Z
 DTEND:20270108T213000Z
 SUMMARY:🌟EuroMeet: Connecting with International Friends in Brussels E
@@ -1601,7 +1588,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d55a4c80e3bdac87@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20270108T170000Z
 DTEND:20270108T190000Z
 SUMMARY:Demeure
@@ -1622,7 +1609,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:7977a4a5bb1b864c@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20270108T170000Z
 DTEND:20270108T190000Z
 SUMMARY:Webinaire : Associations\, recul de la démocratie et philanthrop
@@ -1651,7 +1638,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:9bc0c4ef37c45e90@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20270108T180000Z
 SUMMARY:TW Allez : scène ouverte pour le quartier
 URL:http://forest.brussels/fr/agenda/concert/2027/tw-allez-scene-ouverte-
@@ -1668,7 +1655,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cdb97de866f01746@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART;VALUE=DATE:20270109
 SUMMARY:09 janvier 2027 #Débats & projections +
 URL:https://www.tricoterie.be/fr/agenda/l-agenda-culturel/fr/agenda/l-age
@@ -1685,7 +1672,7 @@ CATEGORIES:La Tricoterie\,Talks & Discussions
 END:VEVENT
 BEGIN:VEVENT
 UID:f58d5171c019a178@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20270109T083000Z
 SUMMARY:Conversatietafel Nederlands
 URL:http://forest.brussels/fr/agenda/cours-stages-et-ateliers/2026/conver
@@ -1702,7 +1689,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:8ff3a57d23166f0a@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20270109T091500Z
 SUMMARY:Café bébé (Bib Vorst)
 URL:http://forest.brussels/fr/agenda/divers/2027/cafe-bebe-bib-vorst
@@ -1717,7 +1704,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f4b7b81e0fa4be1f@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20270110T130000Z
 DTEND:20270110T190000Z
 SUMMARY:Sunday Electronics Workshop 040
@@ -1734,7 +1721,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:b6167e10e2567ba3@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20270110T170000Z
 SUMMARY:Sorda
 LOCATION:Le Senghor
@@ -1748,7 +1735,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:a93832b45200fb0c@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20270110T230000Z
 SUMMARY:Exposition de dessins de Marat – Humour et décalage
 LOCATION:MangiaSempre\, rue des Alliés 196\, 1190 Forest\, Bruxelles
@@ -1766,7 +1753,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:a7acc166e677fd60@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20270111T183000Z
 DTEND:20270111T200000Z
 SUMMARY:La honte. Quand le regard de l’autre nous façonne
@@ -1787,7 +1774,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:3d14354b976d1bcd@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20270112T180000Z
 SUMMARY:general mar 12 janv '27 AB Grande salle Étienne Daho Étienne Da
  ho chante « Pop Satori & Eden » Concert Complet
@@ -1805,7 +1792,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f3821de1304043d8@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270116
 SUMMARY:Le Dindon
@@ -1821,13 +1808,13 @@ CATEGORIES:Théâtre National Wallonie-Bruxelles\,Culture & Arts\,Live\,R
 END:VEVENT
 BEGIN:VEVENT
 UID:236951da16cde878@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20270112T180000Z
 DTEND:20270112T220000Z
 SUMMARY:Conversation Exchange - All languages are welcome
 LOCATION:l'amour fou\, Chaussée d'Ixelles 185\, Ixelles\, Ixelles
-URL:https://www.meetup.com/brusselsinternationalhubevents/events/lprnrtyk
- ccbqb/
+URL:https://www.meetup.com/brusselsinternationalhubevents/events/31793412
+ 3/
 DESCRIPTION:Would you like to improve your language skills and networking
   in a casual atmosphere? This event is for you! All languages welcome! E
  veryone is welcome! The aim is to speak with native/fluent speakers of y
@@ -1835,7 +1822,7 @@ DESCRIPTION:Would you like to improve your language skills and networking
  the whole event. We will be in a private area. A great atmosphere is gua
  ranteed! You'll have to order a drink to attend the event 😀 Don't hes
  itate to contact us for any further information\nhttps://www.meetup.com/
- brusselsinternationalhubevents/events/lprnrtykccbqb/
+ brusselsinternationalhubevents/events/317934123/
 CATEGORIES:Brussels International Hub Events (Meetup)\,Community & Social
  \,Evening
 BEGIN:VALARM
@@ -1846,7 +1833,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:4828406b160e66e2@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20270112T180000Z
 DTEND:20270112T210000Z
 SUMMARY:TechTuesday 869
@@ -1863,7 +1850,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:847668061d9513c7@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20270113T180000Z
 SUMMARY:Écouter Pause general mer 13 janv '27 AB Club Lelee + Jelena Pet
  ošević Double bill Slovène riche en énergie et en émotions intenses
@@ -1884,7 +1871,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:278281c909b5e364@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART;VALUE=DATE:20270113
 SUMMARY:Jan 13 Sold Out FLORAL EMBROIDERY Ixelles \, Belgium Atelier ponc
  tuel Sold Out Event Info
@@ -1896,7 +1883,7 @@ CATEGORIES:Craft Studios\,Workshops & Creative
 END:VEVENT
 BEGIN:VEVENT
 UID:3ecc96238929cf42@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20270113T133000Z
 SUMMARY:Atelier numérique : Jeu vidéo (scratch)
 URL:http://forest.brussels/fr/agenda/cours-stages-et-ateliers/2027/atelie
@@ -1913,7 +1900,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:c8014c3455e9fad1@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20270113T140000Z
 SUMMARY:Ciné Kadé - Casper en Emma gaan op wintersport (3+)
 URL:http://forest.brussels/fr/agenda/cinema/2027/cine-kade-casper-en-emma
@@ -1930,7 +1917,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:b3cbba969ce118c9@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20270113T160000Z
 SUMMARY:Atelier créatif : Cartes brodées
 URL:http://forest.brussels/fr/agenda/cours-stages-et-ateliers/2027/atelie
@@ -1947,7 +1934,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2928391ce6a64dc3@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20270113T170000Z
 SUMMARY:mercredi 13 janvier 2027 Manifestation Weekly Protest Bourse Brus
  sels Mercredi 13 janvier 2027 à 18:00 Bruxelles - 1000
@@ -1966,7 +1953,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:21485439bc6d62a6@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20270113T180000Z
 SUMMARY:Boekenclub
 URL:http://forest.brussels/fr/agenda/boekenclub
@@ -1981,7 +1968,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:0526b6d61be93287@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20270114T180000Z
 SUMMARY:Écouter Pause general jeu 14 janv '27 AB Club Joe Yorke + Mad Co
  diouf Maître du dub\, chanteur et compositeur britannique\, inspiré pa
@@ -2003,7 +1990,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:b2b6c5c8975f6872@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20270114T180000Z
 SUMMARY:general jeu 14 janv '27 AB Grande salle Suzane Concert Complet
 URL:https://www.abconcerts.be/fr/agenda/suzane/a10Qw00000G0L1hIAF
@@ -2019,7 +2006,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:bfb710b268d4bfe2@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART;VALUE=DATE:20270114
 SUMMARY:Jan 14 LIFE DRAWING NIGHT Ixelles \, Belgium Cours régulier Even
  t Get Tickets
@@ -2031,7 +2018,7 @@ CATEGORIES:Craft Studios\,Other
 END:VEVENT
 BEGIN:VEVENT
 UID:8d74fc2d66f5f91a@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20270114T070000Z
 DTEND:20270114T160000Z
 SUMMARY:Pour un vieillissement digne
@@ -2058,7 +2045,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dcbfc38268a7476d@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20270114T190000Z
 SUMMARY:Bâtir Tickets
 LOCATION:Grande halle / Les Halles de Schaerbeek\, rue Royale Sainte-Mari
@@ -2076,7 +2063,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:8079b570e0c55190@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART;VALUE=DATE:20270115
 SUMMARY:15 janvier 2027 #Ateliers & zéro déchet +
 URL:https://www.tricoterie.be/fr/agenda/l-agenda-culturel/fr/agenda/l-age
@@ -2092,7 +2079,7 @@ CATEGORIES:La Tricoterie\,Food & Drink
 END:VEVENT
 BEGIN:VEVENT
 UID:5db3556412ceb837@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART;VALUE=DATE:20270115
 SUMMARY:15 janvier 2027 +
 URL:https://www.tricoterie.be/fr/agenda/l-agenda-culturel/fr/agenda/l-age
@@ -2107,7 +2094,7 @@ CATEGORIES:La Tricoterie\,Other
 END:VEVENT
 BEGIN:VEVENT
 UID:b6a8c4244637186a@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART;VALUE=DATE:20270115
 SUMMARY:Fuse presents: Main Phase & Cormac
 URL:https://www.fuse.be/events/xrds27-general-sale-is-live
@@ -2118,7 +2105,7 @@ CATEGORIES:Fuse\,Other
 END:VEVENT
 BEGIN:VEVENT
 UID:208dde32c524f30e@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20270115T180000Z
 SUMMARY:Écouter Pause general ven 15 janv '27 AB Club Bellaire Des sampl
  es de jazz à la soulful house Concert Complet
@@ -2136,7 +2123,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:4e715b607471e739@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20270115T180000Z
 SUMMARY:general ven 15 janv '27 AB Grande salle Imminence + August Burns 
  Red Live in Concert – Axis Mundi: Europe 2027. Live with String Quarte
@@ -2157,7 +2144,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:bfdfba43a8961915@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART;VALUE=DATE:20270115
 SUMMARY:Jan 15 POLYMER CLAY CHARMS Ixelles \, Belgium Atelier ponctuel Ge
  t Tickets
@@ -2170,7 +2157,7 @@ CATEGORIES:Craft Studios\,Workshops & Creative
 END:VEVENT
 BEGIN:VEVENT
 UID:ab2152c7ef089305@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART;VALUE=DATE:20270115
 SUMMARY:Jan 15 LINOCUT - ON FABRICS Ixelles \, Belgium Cours régulier Ge
  t Tickets
@@ -2182,7 +2169,7 @@ CATEGORIES:Craft Studios\,Other
 END:VEVENT
 BEGIN:VEVENT
 UID:8c03d6922522da42@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20270115T083000Z
 DTEND:20270115T170000Z
 SUMMARY:Open Coworking Day: Join and Cowork on Your Projects
@@ -2199,7 +2186,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:4282ebbe5821063b@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20270115T173000Z
 DTEND:20270115T213000Z
 SUMMARY:🌟EuroMeet: Connecting with International Friends in Brussels E
@@ -2227,7 +2214,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:e41ecbe3c1974fde@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20270115T170000Z
 DTEND:20270116T170000Z
 SUMMARY:Examen public
@@ -2246,7 +2233,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:340bce2adf056dd0@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20270115T190000Z
 SUMMARY:Bâtir Tickets
 LOCATION:Grande halle / Les Halles de Schaerbeek\, rue Royale Sainte-Mari
@@ -2264,7 +2251,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f075450480d9cd68@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART;VALUE=DATE:20270116
 SUMMARY:Fuse presents: Ron Albrecht & XDB\, Tobias (live)
 URL:https://www.fuse.be/events/fuse-presents-ron-albrecht-xdb-tobias-live
@@ -2276,7 +2263,7 @@ CATEGORIES:Fuse\,Other
 END:VEVENT
 BEGIN:VEVENT
 UID:0b6b675e2050f513@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20270116T150000Z
 SUMMARY:general sam 16 janv '27 AB Grande salle Lord Of The Rings and The
   Hobbit in concert Annulé Concert Annulé
@@ -2296,7 +2283,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:c29ad7ec254096f9@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20270116T190000Z
 SUMMARY:general sam 16 janv '27 AB Grande salle The Music Of Hans Zimmer 
  & Others Annulé Concert Annulé
@@ -2315,7 +2302,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:a85483ea848b75dd@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART;VALUE=DATE:20270116
 SUMMARY:K2-18b Alessandro Bernardeschi\, Mauro Paccagnella / Wooshing Mac
  hine 08 – 16.01.2027
@@ -2327,7 +2314,7 @@ CATEGORIES:Les Tanneurs\,Other
 END:VEVENT
 BEGIN:VEVENT
 UID:7e13c691adbf8779@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20270116T193000Z
 SUMMARY:K2-18b
 LOCATION:Hors les murs
@@ -2348,7 +2335,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:32637834ed882a74@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20270116T093000Z
 SUMMARY:Chouette! On lit... pour les bébés
 URL:http://forest.brussels/fr/agenda/divers/2027/chouette-on-lit-pour-les
@@ -2365,7 +2352,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:0201f8d35d3afd04@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20270116T100000Z
 SUMMARY:ForEST’OYONS 2027 !
 URL:http://forest.brussels/fr/agenda/animations/2027/forestoyons-2027
@@ -2380,7 +2367,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:a8b0828021245197@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20270116T150000Z
 SUMMARY:samedi 16 janvier 2027 Apprendre Le droit à la ville - quand les
   quartiers populaires s’organisent Samedi 16 janvier 2027 à 16:00 And
@@ -2402,7 +2389,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:c73d9997b06452db@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20270116T183000Z
 SUMMARY:Youmna Saba + Sophia Djebel Rose + Bajla Goldberg
 URL:https://www.lebrass.be/event/concerts-sound-of-swana/
@@ -2418,7 +2405,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:222e141ba7ec89d1@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20270116T190000Z
 SUMMARY:Youmna Saba + Sophia Djebel Rose + Bajla Goldberg
 URL:http://forest.brussels/fr/agenda/concert/2027/youmna-saba-sophia-djeb
@@ -2435,7 +2422,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:351bf1b5350a1d14@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20270116T210000Z
 SUMMARY:samedi 16 janvier 2027 Soutien Queer tribes Samedi 16 janvier 202
  7 à 22:00 Bruxelles - 1000
@@ -2454,7 +2441,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:b4661e4bd80f867c@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART;VALUE=DATE:20270117
 SUMMARY:17 janvier 2027 #Être ensemble +
 URL:https://www.tricoterie.be/fr/agenda/l-agenda-culturel/fr/bar-resto-br
@@ -2469,7 +2456,7 @@ CATEGORIES:La Tricoterie\,Other
 END:VEVENT
 BEGIN:VEVENT
 UID:edd4e03366bd78ca@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART;VALUE=DATE:20270117
 SUMMARY:Jan 17 CUSTOM 2027 CALENDAR Ixelles \, Belgium Atelier ponctuel E
  vent Get Tickets
@@ -2482,7 +2469,7 @@ CATEGORIES:Craft Studios\,Workshops & Creative
 END:VEVENT
 BEGIN:VEVENT
 UID:37027d7603004a38@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20270117T130000Z
 DTEND:20270117T190000Z
 SUMMARY:Sunday Electronics Workshop 041
@@ -2499,7 +2486,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:15ac9f9e11f843b9@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20270117T170000Z
 SUMMARY:Les Miennes
 LOCATION:Le Senghor
@@ -2513,7 +2500,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:5ec7fb22f83bf7f2@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20270119T180000Z
 DTEND:20270119T220000Z
 SUMMARY:Conversation Exchange - All languages are welcome
@@ -2538,7 +2525,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:a687e52f59eaf186@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20270119T180000Z
 DTEND:20270119T210000Z
 SUMMARY:TechTuesday 870
@@ -2555,7 +2542,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:8a4d5fccc5a6f758@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270129
 SUMMARY:Chronicle of a Summer
@@ -2570,7 +2557,7 @@ CATEGORIES:Théâtre National Wallonie-Bruxelles\,Culture & Arts\,Live\,R
 END:VEVENT
 BEGIN:VEVENT
 UID:9046c2722bf40633@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART;VALUE=DATE:20270120
 SUMMARY:Jan 20 LINOCUT - POSTCARD Ixelles \, Belgium Cours régulier Get 
  Tickets
@@ -2582,7 +2569,7 @@ CATEGORIES:Craft Studios\,Other
 END:VEVENT
 BEGIN:VEVENT
 UID:fe5426a82f7b4b5b@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20270120T160000Z
 DTEND:20270120T200000Z
 SUMMARY:J'peux pas j'ai gravure - engraving workshop at Mazette
@@ -2599,7 +2586,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:a77051e59f57ce71@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20270120T170000Z
 SUMMARY:mercredi 20 janvier 2027 Manifestation Weekly Protest Bourse Brus
  sels Mercredi 20 janvier 2027 à 18:00 Bruxelles - 1000
@@ -2618,7 +2605,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:224071f931027290@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20270121T190000Z
 SUMMARY:Surveillée et Punie Tickets
 LOCATION:Grande halle / Les Halles de Schaerbeek\, rue Royale Sainte-Mari
@@ -2637,7 +2624,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:4f283bd4085d5f58@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART;VALUE=DATE:20270122
 SUMMARY:Fuse presents: Spekki Webu\, Marius Bø & Timnah
 URL:https://www.fuse.be/events/fuse-presents-spekki-webu-marius-bø-timna
@@ -2650,7 +2637,7 @@ CATEGORIES:Fuse\,Other
 END:VEVENT
 BEGIN:VEVENT
 UID:31b3992c0ce8e841@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART;VALUE=DATE:20270122
 SUMMARY:Jan 22 BINGO CARD Ixelles \, Belgium Atelier ponctuel Get Tickets
 URL:https://www.craft-studios.be/en/event/bingo-card-396/register
@@ -2660,7 +2647,7 @@ CATEGORIES:Craft Studios\,Workshops & Creative
 END:VEVENT
 BEGIN:VEVENT
 UID:74d2c544a673fcb7@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20270122T083000Z
 DTEND:20270122T170000Z
 SUMMARY:Open Coworking Day: Join and Cowork on Your Projects
@@ -2677,7 +2664,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:4ec1a7117916fb71@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20270122T173000Z
 DTEND:20270122T213000Z
 SUMMARY:🌟EuroMeet: Connecting with International Friends in Brussels E
@@ -2705,7 +2692,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:767c806f5b3aad00@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20270122T190000Z
 SUMMARY:Surveillée et Punie Tickets
 LOCATION:Grande halle / Les Halles de Schaerbeek\, rue Royale Sainte-Mari
@@ -2724,7 +2711,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2bcd3554c7785ad8@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART;VALUE=DATE:20270123
 SUMMARY:Fuse presents: Colin Benders (live all night long)
 URL:https://www.fuse.be/events/fuse-presents-colin-benders-live-all-night
@@ -2737,7 +2724,7 @@ CATEGORIES:Fuse\,Other
 END:VEVENT
 BEGIN:VEVENT
 UID:5ddc9b9c80108f21@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART;VALUE=DATE:20270123
 SUMMARY:Radio Live : Vivantes Aurélie Charon & Collectif Radio Live 20 
  – 23.01.2027
@@ -2749,7 +2736,7 @@ CATEGORIES:Les Tanneurs\,Other
 END:VEVENT
 BEGIN:VEVENT
 UID:9c086890be34180e@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART;VALUE=DATE:20270123
 SUMMARY:Radio Live : Nos vies à venir Aurélie Charon & Collectif Radio 
  Live 21 – 23.01.2027
@@ -2761,7 +2748,7 @@ CATEGORIES:Les Tanneurs\,Other
 END:VEVENT
 BEGIN:VEVENT
 UID:73f0114ed6366a68@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART;VALUE=DATE:20270123
 SUMMARY:Radio Live : Réunie·s Aurélie Charon & Collectif Radio Live 22
   – 23.01.2027
@@ -2773,7 +2760,7 @@ CATEGORIES:Les Tanneurs\,Other
 END:VEVENT
 BEGIN:VEVENT
 UID:c190396bfdbb10ec@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20270123T170000Z
 SUMMARY:Surveillée et Punie Tickets
 LOCATION:Grande halle / Les Halles de Schaerbeek\, rue Royale Sainte-Mari
@@ -2792,7 +2779,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:b2fd5bad55814ac5@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20270123T183000Z
 SUMMARY:Bulie Jordeaux RELEASE PARTY + Stephanie Lotion + Deep Triskell
 URL:https://www.lebrass.be/event/concerts-bulie-jordeaux/
@@ -2810,7 +2797,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:643782dc5cad17c5@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20270123T190000Z
 DTEND:20270123T210000Z
 SUMMARY:Nkul Nnam
@@ -2832,7 +2819,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:1609c1ca16a8c7eb@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART;VALUE=DATE:20270124
 SUMMARY:Jan 24 BRUSSELS HOUSES IN COLLAGE Ixelles \, Belgium Atelier ponc
  tuel Get Tickets
@@ -2845,7 +2832,7 @@ CATEGORIES:Craft Studios\,Workshops & Creative
 END:VEVENT
 BEGIN:VEVENT
 UID:21d6243d436d579b@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20270124T130000Z
 DTEND:20270124T190000Z
 SUMMARY:Sunday Electronics Workshop 042
@@ -2862,7 +2849,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f53f9b32e34df494@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20270124T170000Z
 SUMMARY:Juste une illusion
 LOCATION:Le Senghor
@@ -2876,7 +2863,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:9d3925a05875bb84@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270130
 SUMMARY:Au Poche Saison 26-27 26 — 30 janvier 2027 RIRE (POUR EN FINIR 
@@ -2889,7 +2876,7 @@ CATEGORIES:Le Poche\,Other\,Recurring
 END:VEVENT
 BEGIN:VEVENT
 UID:0576c83057002736@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270130
 SUMMARY:GLA55 10 Movements to the Music of Philip Glass
@@ -2906,7 +2893,7 @@ CATEGORIES:Théâtre National Wallonie-Bruxelles\,Music\,Recurring
 END:VEVENT
 BEGIN:VEVENT
 UID:c46d8e2a7fcfc24c@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20270126T080000Z
 SUMMARY:mardi 26 janvier 2027 Soutien Les nuances de l’outreach : hors 
  les murs\, aux côtés des personnes\, entre les maillons Mardi 26 janvi
@@ -2928,7 +2915,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:5421360c35db89a4@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20270126T173000Z
 DTEND:20270126T183000Z
 SUMMARY:Soirée de soutien : Tombola & Karaoké solidaires pour le QUIRÓ
@@ -2947,7 +2934,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fa8a41525df50ebb@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20270126T180000Z
 DTEND:20270126T210000Z
 SUMMARY:TechTuesday 871
@@ -2964,7 +2951,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aeafd099d29b9571@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART;VALUE=DATE:20270127
 SUMMARY:January 27
 URL:https://www.bozar.be/en/calendar?from=2027-01-01&to=2027-01-31
@@ -2974,7 +2961,7 @@ CATEGORIES:BOZAR\,Other
 END:VEVENT
 BEGIN:VEVENT
 UID:f956167d66c2ad70@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20270127T170000Z
 SUMMARY:mercredi 27 janvier 2027 Manifestation Weekly Protest Bourse Brus
  sels Mercredi 27 janvier 2027 à 18:00 Bruxelles - 1000
@@ -2993,7 +2980,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2ad97e6eb73c9e40@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20270127T183000Z
 DTEND:20270127T210000Z
 SUMMARY:Soirée Stand-up
@@ -3011,7 +2998,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d7da0fe9bf84e87f@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART;VALUE=DATE:20270128
 SUMMARY:Free 28.01.2027 Opening: Sophie Nys - Lying in Repose
 URL:https://wiels.org/en/events/opening-sophie-nys
@@ -3021,7 +3008,7 @@ CATEGORIES:WIELS\,Other\,Free
 END:VEVENT
 BEGIN:VEVENT
 UID:f4561b7e9a79a980@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART;VALUE=DATE:20270128
 SUMMARY:January 28
 URL:https://www.bozar.be/en/calendar?from=2028-01-01&to=2028-01-31
@@ -3031,7 +3018,7 @@ CATEGORIES:BOZAR\,Other
 END:VEVENT
 BEGIN:VEVENT
 UID:c07cbbd5f34f2ed1@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART;VALUE=DATE:20270128
 SUMMARY:Jan 28 BEADS FLOWER RING Ixelles \, Belgium Atelier ponctuel Get 
  Tickets
@@ -3042,31 +3029,8 @@ DESCRIPTION:Jan 28 BEADS FLOWER RING Ixelles \, Belgium Atelier ponctuel
 CATEGORIES:Craft Studios\,Workshops & Creative
 END:VEVENT
 BEGIN:VEVENT
-UID:35c74316c6def53d@neighbourhood-events
-DTSTAMP:20261223T120737Z
-DTSTART:20270128T080000Z
-SUMMARY:Actu du 10 décembre 2026 \, Bruxelles Les problèmes d’accès 
- des personnes analphabètes aux services communaux bruxellois Petit déj
- euner de la
-URL:https://lire-et-ecrire.be/PetitDej
-DESCRIPTION:Actu du 10 décembre 2026 \, Bruxelles Les problèmes d’acc
- ès des personnes analphabètes aux services communaux bruxellois Petit 
- déjeuner de la recherche\, le 28 janvier 2027 de 9h à 12h à Bruxelles
-  Se rendre à la maison communale\, y entrer et s’y orienter\, trouver
-  le bon service\, prendre rendez-vous pa\nhttps://lire-et-ecrire.be/Peti
- tDej
-CATEGORIES:Lire et Écrire\,Other
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT120M
-DESCRIPTION:Actu du 10 décembre 2026 \, Bruxelles Les problèmes d’acc
- ès des personnes analphabètes aux services communaux bruxellois Petit 
- déjeuner de la
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:2f23646c603dbba7@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20270128T120000Z
 DTEND:20270128T200000Z
 SUMMARY:NextCloud hackathon and plugin workshops
@@ -3083,7 +3047,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d0c4156cb774cc96@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20270128T173000Z
 SUMMARY:jeudi 28 janvier 2027 Apprendre Conférence gesticulée participa
  tive Jeudi 28 janvier 2027 à 18:30 Anderlecht - 1070
@@ -3102,7 +3066,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:36f9c89239580747@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20270128T190000Z
 SUMMARY:Nimble Tickets
 LOCATION:Grande halle / Les Halles de Schaerbeek\, rue Royale Sainte-Mari
@@ -3120,7 +3084,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:a35b3a913696915a@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART;VALUE=DATE:20270129
 SUMMARY:Fuse presents: Nicolaz Lutz\, Sugar Free & Carl H
 URL:https://www.fuse.be/events/fuse-presents-nicolaz-lutz-sugar-free-carl
@@ -3133,7 +3097,7 @@ CATEGORIES:Fuse\,Other\,Free
 END:VEVENT
 BEGIN:VEVENT
 UID:e6114e67672d7f51@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20270129T123000Z
 SUMMARY:À nos chères
 LOCATION:Studio Varia\, 154\, rue Gray\, Bruxelles
@@ -3152,7 +3116,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fa2c0756201d831e@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20270129T190000Z
 SUMMARY:Les Trois sœurs
 LOCATION:Théâtre Varia\, Rue du Sceptre 78\, Ixelles
@@ -3173,7 +3137,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ceb0d2a27d9c532c@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20270129T080000Z
 DTEND:20270129T180000Z
 SUMMARY:Matrix community event
@@ -3190,7 +3154,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:0dbfbed4c62a2fb8@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20270129T083000Z
 DTEND:20270129T170000Z
 SUMMARY:Open Coworking Day: Join and Cowork on Your Projects
@@ -3207,7 +3171,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:4f8f0c1c83f150a8@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20270129T113000Z
 SUMMARY:Yasmine Yahiatène
 URL:https://bellone.be/programmation-publique/yasmine-yahiatene-3
@@ -3223,7 +3187,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:b7ea8d176efe9b94@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20270129T173000Z
 DTEND:20270129T213000Z
 SUMMARY:🌟EuroMeet: Connecting with International Friends in Brussels E
@@ -3251,7 +3215,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2a74e626f9b24a54@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20270129T180000Z
 DTEND:20270129T200000Z
 SUMMARY:Saigner\, soigner
@@ -3272,7 +3236,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:1502592f6a2b8f36@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20270129T190000Z
 SUMMARY:Nimble Tickets
 LOCATION:Grande halle / Les Halles de Schaerbeek\, rue Royale Sainte-Mari
@@ -3290,7 +3254,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:5077757cace819c0@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART;VALUE=DATE:20270130
 SUMMARY:Fuse presents: HEISSS w/ Phil Berg & Disguised
 URL:https://www.fuse.be/events/fuse-presents-heisss-w-phil-berg-disguised
@@ -3302,7 +3266,7 @@ CATEGORIES:Fuse\,Other
 END:VEVENT
 BEGIN:VEVENT
 UID:7010224adf8cf12d@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART;VALUE=DATE:20270130
 SUMMARY:L’amour c’est pour du beurre Eline Schumacher 26 – 30.01.20
  27
@@ -3314,7 +3278,7 @@ CATEGORIES:Les Tanneurs\,Other
 END:VEVENT
 BEGIN:VEVENT
 UID:983f3f29e6c81c9a@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20270130T100000Z
 DTEND:20270130T120000Z
 SUMMARY:Sous un ciel occupé
@@ -3334,7 +3298,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:858faa638e5c79c5@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20270130T170000Z
 SUMMARY:Nimble Tickets
 LOCATION:Grande halle / Les Halles de Schaerbeek\, rue Royale Sainte-Mari
@@ -3352,7 +3316,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:22276e08d627d4f6@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20270130T180000Z
 DTEND:20270130T210000Z
 SUMMARY:Hors ligne – édition soirée
@@ -3369,7 +3333,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:5f90be864cdf39c8@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20270130T190000Z
 DTEND:20270131T070000Z
 SUMMARY:Bytenight 2027
@@ -3386,7 +3350,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:9e779521d44e1398@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20270131T130000Z
 SUMMARY:dimanche 31 janvier 2027 Manifestation Nationale betoging voor Pa
  lestina - Manif nationale pour la Palestine Dimanche 31 janvier 2027 à 
@@ -3409,7 +3373,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f611ee922ba7654c@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20270131T130000Z
 DTEND:20270131T190000Z
 SUMMARY:Sunday Electronics Workshop 043 - CANCELLED
@@ -3426,7 +3390,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ffce4a8121855133@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20270131T140000Z
 DTEND:20270131T160000Z
 SUMMARY:‘Le Roi se marre !’
@@ -3451,7 +3415,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f57831930dd411bf@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20270131T170000Z
 SUMMARY:Amrun
 LOCATION:Le Senghor
@@ -3465,7 +3429,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d1010bd5c2214d8b@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART;VALUE=DATE:20270202
 SUMMARY:02.02.27 ― 04.02.27 Werken en Dagen FC Bergman / Toneelhuis
 URL:https://www.kvs.be/fr/Evenement/werken-en-dagen-2
@@ -3476,7 +3440,7 @@ CATEGORIES:KVS\,Culture & Arts
 END:VEVENT
 BEGIN:VEVENT
 UID:be4ff680dc35b0cc@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270206
 SUMMARY:I’m Fine
@@ -3492,7 +3456,7 @@ CATEGORIES:Théâtre National Wallonie-Bruxelles\,Culture & Arts\,Recurri
 END:VEVENT
 BEGIN:VEVENT
 UID:6408285c3474bf96@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART;VALUE=DATE:20270202
 SUMMARY:Satoru Toma 02.02.2027 > 29.06.2027 Kanji Atelier Calligraphie
 URL:https://www.lamaisondulivre.be/atelier/kanji-6/
@@ -3502,7 +3466,7 @@ CATEGORIES:La Maison du Livre\,Workshops & Creative
 END:VEVENT
 BEGIN:VEVENT
 UID:6004e84956e1d4b5@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20270202T180000Z
 DTEND:20270202T210000Z
 SUMMARY:TechTuesday 872
@@ -3519,7 +3483,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:0127a1c719dba90c@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270220
 SUMMARY:Au Poche Saison 26-27 3 — 20 février 2027 LE JOURNAL D'EDWARD 
@@ -3532,7 +3496,7 @@ CATEGORIES:Le Poche\,Other\,Recurring
 END:VEVENT
 BEGIN:VEVENT
 UID:c1fe6b9a8e04fece@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20270203T100000Z
 SUMMARY:Guided tour 03.02.2027 Look Who’s Talking: Eva Barois De Caevel
   (FR)
@@ -3550,7 +3514,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d32d06133af81a31@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART;VALUE=DATE:20270204
 SUMMARY:04.02.27 ― 06.02.27 Moussem Cities Johannesburg Darling(s) MOYA
   MICHAEL & IGOR SHYSHKO / KVS
@@ -3562,7 +3526,7 @@ CATEGORIES:KVS\,Other
 END:VEVENT
 BEGIN:VEVENT
 UID:f392d2ff8015e89c@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270212
 SUMMARY:Silence du chœur
@@ -3579,7 +3543,7 @@ CATEGORIES:Théâtre National Wallonie-Bruxelles\,Culture & Arts\,Recurri
 END:VEVENT
 BEGIN:VEVENT
 UID:f4a23792b93929a4@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART;VALUE=DATE:20270204
 SUMMARY:4 fév
 URL:https://www.cncd.be/arpentage-ame-noire-de-la-democratie-louvain-la-n
@@ -3594,7 +3558,7 @@ CATEGORIES:CNCD-11.11.11\,Other
 END:VEVENT
 BEGIN:VEVENT
 UID:af17c24e4468e0e8@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20270204T170000Z
 DTEND:20270204T190000Z
 SUMMARY:Autour de Wendy Delorme
@@ -3615,7 +3579,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:b653a06706afc092@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20270204T183000Z
 SUMMARY:Bibi club + Moite Moite
 URL:https://www.lebrass.be/event/concert-bibimoite/
@@ -3631,7 +3595,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:6fad537ae4ad4d27@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20270204T183000Z
 DTEND:20270204T210000Z
 SUMMARY:Ma chérie : à propos d’amour\, d’aventure et de guérison
@@ -3653,7 +3617,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f8adc3802c9ec08f@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20270204T190000Z
 SUMMARY:Bocson Tickets
 LOCATION:Grande halle / Les Halles de Schaerbeek\, rue Royale Sainte-Mari
@@ -3670,7 +3634,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:c28cc5828deb1932@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART;VALUE=DATE:20270205
 SUMMARY:05.02.27 ― 26.02.27 Ik ben even weg. Brusselse Bibliotheken
 URL:https://www.kvs.be/fr/Evenement/ik-ben-even-weg-1
@@ -3680,7 +3644,7 @@ CATEGORIES:KVS\,Other\,Free
 END:VEVENT
 BEGIN:VEVENT
 UID:ab70d89aab0ba017@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART;VALUE=DATE:20270205
 SUMMARY:Ikue Nakagawa
 URL:https://bellone.be/programmation-publique/ikue-nakagawa
@@ -3690,7 +3654,7 @@ CATEGORIES:La Bellone\,Other
 END:VEVENT
 BEGIN:VEVENT
 UID:ccbf38a9cd11f71e@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20270205T083000Z
 DTEND:20270205T170000Z
 SUMMARY:Open Coworking Day: Join and Cowork on Your Projects
@@ -3707,7 +3671,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:4712d181b70f600a@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20270205T190000Z
 SUMMARY:Bocson Tickets
 LOCATION:Grande halle / Les Halles de Schaerbeek\, rue Royale Sainte-Mari
@@ -3724,7 +3688,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:9e40b49ff0553e41@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART;VALUE=DATE:20270206
 SUMMARY:Fuse presents: ÜBERKIKZ' b2b residency night
 URL:https://www.fuse.be/events/fuse-presents-überkikz-b2b-tba
@@ -3735,7 +3699,7 @@ CATEGORIES:Fuse\,Other
 END:VEVENT
 BEGIN:VEVENT
 UID:d01c5f204ecdbc27@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART;VALUE=DATE:20270206
 SUMMARY:Mémoire(s) Cie Entre chiens et loups/Jasmina Douieb & Kholektif 
  Zouf 02 – 06.02.2027
@@ -3747,7 +3711,7 @@ CATEGORIES:Les Tanneurs\,Other
 END:VEVENT
 BEGIN:VEVENT
 UID:9d108128ae873027@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20270206T170000Z
 SUMMARY:Cliché
 LOCATION:Studio Varia\, 154\, rue Gray\, Bruxelles
@@ -3767,7 +3731,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:6339bacf1742ffae@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20270207T130000Z
 DTEND:20270207T190000Z
 SUMMARY:Sunday Electronics Workshop 044
@@ -3784,7 +3748,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:e0a4b3e5c01b5ab0@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART;VALUE=DATE:20270209
 SUMMARY:09.02.27 ― 18.03.27 A Room of His Own NONA DEMEY GALLAGHER Lang
  ue: EN Surtitrage: NL • FR
@@ -3796,7 +3760,7 @@ CATEGORIES:KVS\,Culture & Arts
 END:VEVENT
 BEGIN:VEVENT
 UID:371200a4c623fd37@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART;VALUE=DATE:20270209
 SUMMARY:En correspondance #3 Venedig Meer – Florence Minder 09.02.2027
 URL:https://lestanneurs.be/spectacle/en-correspondance-2-26-27/
@@ -3807,7 +3771,7 @@ CATEGORIES:Les Tanneurs\,Culture & Arts
 END:VEVENT
 BEGIN:VEVENT
 UID:d3ea6efaa11ea845@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20270209T180000Z
 DTEND:20270209T210000Z
 SUMMARY:TechTuesday 873
@@ -3824,7 +3788,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:c252e89aae91f6f6@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270219
 SUMMARY:ECHO (Every Cold-Hearted Oxygen) Nassim Soleimanpour Alternating 
@@ -3843,7 +3807,7 @@ CATEGORIES:Théâtre National Wallonie-Bruxelles\,Culture & Arts\,Recurri
 END:VEVENT
 BEGIN:VEVENT
 UID:c6dde18944f0f6a9@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20270210T183000Z
 DTEND:20270210T210000Z
 SUMMARY:Et pourtant le soleil se lève
@@ -3864,7 +3828,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fd67f35a1103d811@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART;VALUE=DATE:20270211
 SUMMARY:11.02.27 ― 27.02.27 HANNIBAL Junior Mthombeni & Michael De Cock
   / KVS Langue: MULTI Surtitrage: NL • FR • EN
@@ -3876,7 +3840,7 @@ CATEGORIES:KVS\,Other
 END:VEVENT
 BEGIN:VEVENT
 UID:6b81bbdbc0274228@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART;VALUE=DATE:20270211
 SUMMARY:11.02.27 ― 12.02.27 Moussem Cities Johannesburg The Black Circu
  s of The Republic of Bantu Albert Ibokwe Khoza Langue: EN Surtitrage: NL
@@ -3891,7 +3855,7 @@ CATEGORIES:KVS\,Culture & Arts
 END:VEVENT
 BEGIN:VEVENT
 UID:de4a146b5457d1bb@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART;VALUE=DATE:20270211
 SUMMARY:11.02.2027 L’IA au secours des artistes PUNCH Performance
 URL:https://www.lamaisondulivre.be/programme/lia-au-secours-des-artistes/
@@ -3901,7 +3865,7 @@ CATEGORIES:La Maison du Livre\,Workshops & Creative
 END:VEVENT
 BEGIN:VEVENT
 UID:cdf3105a8d8dc52c@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20270211T113000Z
 SUMMARY:Ichraf Nasri
 URL:https://bellone.be/programmation-publique/ichraf-nasri
@@ -3916,7 +3880,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:6635c407a7469421@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20270212T083000Z
 DTEND:20270212T170000Z
 SUMMARY:Open Coworking Day: Join and Cowork on Your Projects
@@ -3933,7 +3897,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:20e07bcfefd13ec9@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART;VALUE=DATE:20270213
 SUMMARY:Fuse presents: Ben Klock's b2b residency night
 URL:https://www.fuse.be/events/fuse-presents-ben-klock-b2b
@@ -3944,7 +3908,7 @@ CATEGORIES:Fuse\,Other
 END:VEVENT
 BEGIN:VEVENT
 UID:0e978aa753e94fec@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20270213T100000Z
 SUMMARY:Workshop 09.01 13.02.2027 Visit & Practice: Batik workshop (FR/NL
  )
@@ -3961,7 +3925,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:1d949a442ddb8a3d@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART;VALUE=DATE:20270213
 SUMMARY:Cabaret Téhéran Gurshad Shaheman / Cie La Ligne d'ombre 03 – 
  13.02.2027
@@ -3973,7 +3937,7 @@ CATEGORIES:Les Tanneurs\,Other
 END:VEVENT
 BEGIN:VEVENT
 UID:1f55ae47dd55e74b@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20270213T183000Z
 SUMMARY:Zoe Heselton + Farida Amadou + Jun Sandson
 URL:https://www.lebrass.be/event/concerts-zoe-farida-jun/
@@ -3989,7 +3953,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:8d771922a8382beb@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20270213T190000Z
 DTEND:20270213T220000Z
 SUMMARY:L’amour c’est super
@@ -4009,7 +3973,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:29696f75cff0f48f@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20270214T070000Z
 DTEND:20270219T160000Z
 SUMMARY:Les Rencontres Images Mentales 2027
@@ -4034,7 +3998,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f373228f136d9002@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20270214T130000Z
 DTEND:20270214T190000Z
 SUMMARY:Sunday Electronics Workshop 045
@@ -4051,7 +4015,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ed786b03c07f0b0f@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART;VALUE=DATE:20270215
 SUMMARY:Une séparation
 URL:https://www.theatrenational.be/en/activities/4701-une-separation-o-as
@@ -4064,7 +4028,7 @@ CATEGORIES:Théâtre National Wallonie-Bruxelles\,Other
 END:VEVENT
 BEGIN:VEVENT
 UID:211ebdfaa5fbb70a@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20270215T183000Z
 DTEND:20270215T210000Z
 SUMMARY:Ravages éditions : Soirée anniversaire
@@ -4085,7 +4049,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:4145a5ebed1e8241@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270220
 SUMMARY:Les Forteresses
@@ -4101,7 +4065,7 @@ CATEGORIES:Théâtre National Wallonie-Bruxelles\,Culture & Arts\,Recurri
 END:VEVENT
 BEGIN:VEVENT
 UID:aa0d807d898130f0@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20270216T180000Z
 DTEND:20270216T210000Z
 SUMMARY:TechTuesday 874
@@ -4118,7 +4082,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:342505284cd4d521@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART;VALUE=DATE:20270217
 SUMMARY:17.02.27 ― 19.02.27 Moussem Cities Johannesburg Die Before You 
  Die Junior Mthombeni / theater arsenaal\, Moussem\, Socha & KVS Langue: 
@@ -4132,7 +4096,7 @@ CATEGORIES:KVS\,Culture & Arts
 END:VEVENT
 BEGIN:VEVENT
 UID:70accef879384d7d@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20270217T183000Z
 DTEND:20270217T210000Z
 SUMMARY:La plus vieille dame du monde
@@ -4153,7 +4117,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:3ef594de60e99035@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART;VALUE=DATE:20270219
 SUMMARY:Le Conseil des Méchants Alyssa Tzavaras 12 – 19.02.2027
 URL:https://lestanneurs.be/spectacle/le-conseil-des-mechants/
@@ -4164,7 +4128,7 @@ CATEGORIES:Les Tanneurs\,Other
 END:VEVENT
 BEGIN:VEVENT
 UID:1670f42141796b46@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20270219T083000Z
 DTEND:20270219T170000Z
 SUMMARY:Open Coworking Day: Join and Cowork on Your Projects
@@ -4181,7 +4145,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:85bcbe9fe26eb65c@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20270219T180000Z
 DTEND:20270219T210000Z
 SUMMARY:Combo poésie & concert
@@ -4201,7 +4165,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ec37b2418624b35e@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART;VALUE=DATE:20270220
 SUMMARY:Marie Darah 20.02.2027 > 29.05.2027 Sculpture poétique Atelier 
  Écriture
@@ -4213,7 +4177,7 @@ CATEGORIES:La Maison du Livre\,Workshops & Creative
 END:VEVENT
 BEGIN:VEVENT
 UID:80e3f3036d3f10bf@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20270221T130000Z
 DTEND:20270221T190000Z
 SUMMARY:Sunday Electronics Workshop 046
@@ -4230,7 +4194,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:97d31f67e5e26037@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART;VALUE=DATE:20270223
 SUMMARY:Geneviève Damas 23.02.2027 & 24.02.2027 Il y a une chose que je 
  ne t’ai pas dite — COMPLET Écriture Stage
@@ -4243,7 +4207,7 @@ CATEGORIES:La Maison du Livre\,Other
 END:VEVENT
 BEGIN:VEVENT
 UID:181c21b47e4572b1@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20270223T180000Z
 DTEND:20270223T210000Z
 SUMMARY:TechTuesday 875
@@ -4260,7 +4224,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:eb48516838b6e2c7@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART;VALUE=DATE:20270225
 SUMMARY:25.02.27 ― 26.02.27 AHA MARTHA BALTHAZAR & LEON ADRIAENSEN Lang
  ue: NL Surtitrage: FR • EN
@@ -4272,7 +4236,7 @@ CATEGORIES:KVS\,Culture & Arts
 END:VEVENT
 BEGIN:VEVENT
 UID:beb4f33f2e0978e1@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20270226T083000Z
 DTEND:20270226T170000Z
 SUMMARY:Open Coworking Day: Join and Cowork on Your Projects
@@ -4289,7 +4253,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:5c733c365c0ae0a4@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20270226T183000Z
 DTEND:20270226T203000Z
 SUMMARY:A notre santé ! Rencontre avec Kevin Jean
@@ -4315,7 +4279,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:65fef12b0061e79f@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART;VALUE=DATE:20270227
 SUMMARY:February 27
 URL:https://www.bozar.be/en/calendar?from=2027-02-01&to=2027-02-28
@@ -4325,7 +4289,7 @@ CATEGORIES:BOZAR\,Other
 END:VEVENT
 BEGIN:VEVENT
 UID:4d8dabaee8b300ec@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20270227T100000Z
 DTEND:20270227T130000Z
 SUMMARY:Hors ligne
@@ -4340,7 +4304,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:25381474e2eeade1@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART;VALUE=DATE:20270228
 SUMMARY:February 28
 URL:https://www.bozar.be/en/calendar?from=2028-02-01&to=2028-02-29
@@ -4350,7 +4314,7 @@ CATEGORIES:BOZAR\,Other
 END:VEVENT
 BEGIN:VEVENT
 UID:6e565be2cd6afa9c@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20270228T130000Z
 DTEND:20270228T190000Z
 SUMMARY:Sunday Electronics Workshop 047
@@ -4367,7 +4331,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:6fa90c8493b9b672@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270305
 SUMMARY:Stage profession acteur·ice
@@ -4384,7 +4348,7 @@ CATEGORIES:Théâtre National Wallonie-Bruxelles\,Culture & Arts\,Recurri
 END:VEVENT
 BEGIN:VEVENT
 UID:99e4e154d317e0e4@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20270302T180000Z
 DTEND:20270302T210000Z
 SUMMARY:TechTuesday 876
@@ -4401,7 +4365,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:938ea898eab2e0c6@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART;VALUE=DATE:20270303
 SUMMARY:Sandra de Vivies 03.03.2027 > 04.10.2027 Fictions documentaires A
  telier Écriture
@@ -4413,7 +4377,7 @@ CATEGORIES:La Maison du Livre\,Film & Cinema
 END:VEVENT
 BEGIN:VEVENT
 UID:51e1d34e3eab2cc3@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART;VALUE=DATE:20270304
 SUMMARY:4 mar
 URL:https://www.cncd.be/arpentage-s-organiser-reprendre-le-pouvoir-louvai
@@ -4428,7 +4392,7 @@ CATEGORIES:CNCD-11.11.11\,Other
 END:VEVENT
 BEGIN:VEVENT
 UID:2f2bfdeb055ed47b@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20270305T083000Z
 DTEND:20270305T170000Z
 SUMMARY:Open Coworking Day: Join and Cowork on Your Projects
@@ -4445,7 +4409,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:574d7c9f5690f283@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20270307T130000Z
 DTEND:20270307T190000Z
 SUMMARY:Sunday Electronics Workshop 048
@@ -4462,7 +4426,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d61cbf194afacb89@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20270307T140000Z
 DTEND:20270307T160000Z
 SUMMARY:CHARLOTT POMM. & the POEMS
@@ -4488,7 +4452,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:58771dd82d1ded8c@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART;VALUE=DATE:20270309
 DTEND;VALUE=DATE:20270327
 SUMMARY:Au Poche Saison 26-27 9 — 27 mars 2027 CONVERSATIONS AFTER SEX 
@@ -4501,7 +4465,7 @@ CATEGORIES:Le Poche\,Other\,Recurring
 END:VEVENT
 BEGIN:VEVENT
 UID:4ba8fe92e72aa68e@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20270309T180000Z
 DTEND:20270309T210000Z
 SUMMARY:TechTuesday 877
@@ -4518,7 +4482,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:0f5acb9f57dd8a9c@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270319
 SUMMARY:Hamlet
@@ -4534,7 +4498,7 @@ CATEGORIES:Théâtre National Wallonie-Bruxelles\,Culture & Arts\,Recurri
 END:VEVENT
 BEGIN:VEVENT
 UID:3f9b56f596fed47f@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20270311T183000Z
 DTEND:20270311T210000Z
 SUMMARY:La nouvelle compagnie des sens
@@ -4555,7 +4519,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dc5bab27156400d2@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART;VALUE=DATE:20270312
 SUMMARY:12.03.2027 > 13.03.2027 Dislocation subjective et démocratie sou
  s emprise Colloque
@@ -4568,7 +4532,7 @@ CATEGORIES:La Maison du Livre\,Talks & Discussions
 END:VEVENT
 BEGIN:VEVENT
 UID:3f8ae810b5931637@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20270312T083000Z
 DTEND:20270312T170000Z
 SUMMARY:Open Coworking Day: Join and Cowork on Your Projects
@@ -4585,7 +4549,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d6f974ee4edc30fa@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20270314T100000Z
 DTEND:20270314T170000Z
 SUMMARY:Auditions Parcours FrancoFaune
@@ -4600,7 +4564,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:44b34c72fd06591d@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20270314T130000Z
 DTEND:20270314T190000Z
 SUMMARY:Sunday Electronics Workshop 049
@@ -4617,7 +4581,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:456369bd41fd3c12@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART;VALUE=DATE:20270316
 SUMMARY:16 mar
 URL:https://www.cncd.be/journee-teach-up-education-citoyennete-mondiale-b
@@ -4632,7 +4596,7 @@ CATEGORIES:CNCD-11.11.11\,Environment
 END:VEVENT
 BEGIN:VEVENT
 UID:d41cc37401886f43@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20270316T180000Z
 DTEND:20270316T210000Z
 SUMMARY:TechTuesday 878
@@ -4649,7 +4613,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2e951236950d5cad@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART;VALUE=DATE:20270318
 SUMMARY:Aliénor Debrocq 18.03.2027 > 10.06.2027 Des personnages plus vra
  is que vivants Atelier Écriture
@@ -4662,7 +4626,7 @@ CATEGORIES:La Maison du Livre\,Workshops & Creative
 END:VEVENT
 BEGIN:VEVENT
 UID:f15bfe3230b679d8@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART;VALUE=DATE:20270319
 SUMMARY:Épuiser les soleils Héloïse Ravet / Saintes Patronnes 10 – 1
  9.03.2027
@@ -4674,7 +4638,7 @@ CATEGORIES:Les Tanneurs\,Other
 END:VEVENT
 BEGIN:VEVENT
 UID:5e1791c2e47caf77@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20270319T083000Z
 DTEND:20270319T170000Z
 SUMMARY:Open Coworking Day: Join and Cowork on Your Projects
@@ -4691,7 +4655,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d73c215b5daa944c@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20270319T190000Z
 DTEND:20270320T190000Z
 SUMMARY:Reprises Vol. 3
@@ -4712,7 +4676,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:0d92713dbad81ccb@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20270321T130000Z
 DTEND:20270321T190000Z
 SUMMARY:Sunday Electronics Workshop 050
@@ -4729,7 +4693,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cbeee044327c7a06@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART;VALUE=DATE:20270323
 DTEND;VALUE=DATE:20270327
 SUMMARY:Talk Show
@@ -4744,7 +4708,7 @@ CATEGORIES:Théâtre National Wallonie-Bruxelles\,Culture & Arts\,Recurri
 END:VEVENT
 BEGIN:VEVENT
 UID:cfa7bfab31a65464@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20270323T180000Z
 DTEND:20270323T210000Z
 SUMMARY:TechTuesday 879
@@ -4761,7 +4725,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:04cedfc87e40b2d1@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART;VALUE=DATE:20270324
 DTEND;VALUE=DATE:20270326
 SUMMARY:PiratEs
@@ -4775,7 +4739,7 @@ CATEGORIES:Théâtre National Wallonie-Bruxelles\,Culture & Arts
 END:VEVENT
 BEGIN:VEVENT
 UID:1e849b1c9d90ec7d@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20270325T183000Z
 DTEND:20270325T210000Z
 SUMMARY:ReLiées
@@ -4796,7 +4760,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:255e8d68b37554de@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20270326T083000Z
 DTEND:20270326T170000Z
 SUMMARY:Open Coworking Day: Join and Cowork on Your Projects
@@ -4813,7 +4777,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:c568f3b2a9dafaa7@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART;VALUE=DATE:20270327
 SUMMARY:March 27
 URL:https://www.bozar.be/en/calendar?from=2027-03-01&to=2027-03-31
@@ -4823,7 +4787,7 @@ CATEGORIES:BOZAR\,Other
 END:VEVENT
 BEGIN:VEVENT
 UID:410e8e2ad122899b@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20270327T100000Z
 DTEND:20270327T130000Z
 SUMMARY:Hors ligne
@@ -4838,7 +4802,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2ed7777d49457a35@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART;VALUE=DATE:20270328
 SUMMARY:March 28
 URL:https://www.bozar.be/en/calendar?from=2028-03-01&to=2028-03-31
@@ -4848,7 +4812,7 @@ CATEGORIES:BOZAR\,Other
 END:VEVENT
 BEGIN:VEVENT
 UID:0ec4f35b9f1be070@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20270328T120000Z
 DTEND:20270328T180000Z
 SUMMARY:Sunday Electronics Workshop 051
@@ -4865,7 +4829,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:78f033c621d345ae@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20270329T160000Z
 DTEND:20270329T180000Z
 SUMMARY:Autour de White Spirit
@@ -4886,7 +4850,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cc1843c04e913178@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20270329T173000Z
 DTEND:20270329T200000Z
 SUMMARY:White Spirit
@@ -4908,7 +4872,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:528af30aac47bb71@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART;VALUE=DATE:20270330
 DTEND;VALUE=DATE:20270403
 SUMMARY:Hors les murs Saison 26-27 30 mars — 3 avr. 2027 LES HÉROÏDES
@@ -4922,7 +4886,7 @@ CATEGORIES:Le Poche\,Other\,Recurring
 END:VEVENT
 BEGIN:VEVENT
 UID:a1f06fa6d61766fb@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20270330T170000Z
 DTEND:20270330T200000Z
 SUMMARY:TechTuesday 880
@@ -4939,7 +4903,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fbe4ae42a5a32122@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20270402T073000Z
 DTEND:20270402T160000Z
 SUMMARY:Open Coworking Day: Join and Cowork on Your Projects
@@ -4956,7 +4920,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:e00315913a66c3c5@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART;VALUE=DATE:20270403
 SUMMARY:L’ennemi est bête Antoine Defoort\, Arnaud Hoedt & Jérôme Pi
  ron 23.03 — 03.04.2027
@@ -4968,7 +4932,7 @@ CATEGORIES:Les Tanneurs\,Other
 END:VEVENT
 BEGIN:VEVENT
 UID:08ea4604624c2a17@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART;VALUE=DATE:20270404
 SUMMARY:04 avr. Brocantes de l’Hôtel de Ville - 2026 - Lieu: 1060 - Sa
  int-Gilles (BE)
@@ -4979,8 +4943,30 @@ DESCRIPTION:04 avr. Brocantes de l’Hôtel de Ville - 2026 - Lieu: 1060
 CATEGORIES:Brocantes 1060 (Saint-Gilles)\,Markets & Fairs
 END:VEVENT
 BEGIN:VEVENT
+UID:384a7d672d8b88a0@neighbourhood-events
+DTSTAMP:20261223T211158Z
+DTSTART:20270405T163000Z
+SUMMARY:lundi 5 avril 2027 Apprendre Fresque des Résistances à la Trico
+ terie Lundi 5 avril 2027 à 18:30 Saint-Gilles - 1060 Organisé par Prot
+ estBase
+LOCATION:Saint-Gilles\, Rue Théodore Verhaegen 158\, Saint-Gilles
+URL:https://protestbase.be/event/d546ebc4-9deb-4d02-a676-e4f6ebe6f2da
+DESCRIPTION:lundi 5 avril 2027 Apprendre Fresque des Résistances à la T
+ ricoterie Lundi 5 avril 2027 à 18:30 Saint-Gilles - 1060 Organisé par 
+ ProtestBase\nhttps://protestbase.be/event/d546ebc4-9deb-4d02-a676-e4f6eb
+ e6f2da
+CATEGORIES:Protestbase Bruxelles\,Activism & Social Justice\,Evening
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT120M
+DESCRIPTION:lundi 5 avril 2027 Apprendre Fresque des Résistances à la T
+ ricoterie Lundi 5 avril 2027 à 18:30 Saint-Gilles - 1060 Organisé par 
+ ProtestBase
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:48e431199c42f5da@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20270406T170000Z
 DTEND:20270406T200000Z
 SUMMARY:TechTuesday 881
@@ -4997,7 +4983,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:b5f277ffd2a79478@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART;VALUE=DATE:20270407
 DTEND;VALUE=DATE:20270411
 SUMMARY:Hewa Rwanda
@@ -5012,7 +4998,7 @@ CATEGORIES:Théâtre National Wallonie-Bruxelles\,Music\,Recurring
 END:VEVENT
 BEGIN:VEVENT
 UID:c291398af91ad7d2@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART;VALUE=DATE:20270407
 DTEND;VALUE=DATE:20270411
 SUMMARY:Gahugu Gato (Petit Pays) Gaël Faye Dida Nibagwire Frédéric Fis
@@ -5029,7 +5015,7 @@ CATEGORIES:Théâtre National Wallonie-Bruxelles\,Music\,Recurring
 END:VEVENT
 BEGIN:VEVENT
 UID:92458f96a0a00cc0@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20270409T073000Z
 DTEND:20270409T160000Z
 SUMMARY:Open Coworking Day: Join and Cowork on Your Projects
@@ -5046,7 +5032,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:24dc249f728dd2ea@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART;VALUE=DATE:20270410
 SUMMARY:Le mal du hérisson Collectif Greta Koetz 07 – 10.04.2027
 URL:https://lestanneurs.be/spectacle/le-mal-du-herisson-26-27/
@@ -5056,7 +5042,7 @@ CATEGORIES:Les Tanneurs\,Other
 END:VEVENT
 BEGIN:VEVENT
 UID:589a6d81e0150640@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART;VALUE=DATE:20270413
 DTEND;VALUE=DATE:20270424
 SUMMARY:Au Poche Saison 26-27 13 — 24 avril 2027 CAPSULE Collectif Mens
@@ -5068,7 +5054,7 @@ CATEGORIES:Le Poche\,Other\,Recurring
 END:VEVENT
 BEGIN:VEVENT
 UID:1baf1af2d86ff56a@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART;VALUE=DATE:20270413
 SUMMARY:En correspondance #5 Venedig Meer – Florence Minder 13.04.2027
 URL:https://lestanneurs.be/spectacle/en-correspondance-3-26-27/
@@ -5079,7 +5065,7 @@ CATEGORIES:Les Tanneurs\,Culture & Arts
 END:VEVENT
 BEGIN:VEVENT
 UID:4e6aeb6eb3094c8a@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20270413T170000Z
 DTEND:20270413T200000Z
 SUMMARY:TechTuesday 882
@@ -5096,7 +5082,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:a0315f5107eadc33@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART;VALUE=DATE:20270415
 DTEND;VALUE=DATE:20270417
 SUMMARY:The Dresden Frankfurt Dance Company presents Undertainment Willia
@@ -5114,7 +5100,7 @@ CATEGORIES:Théâtre National Wallonie-Bruxelles\,Culture & Arts
 END:VEVENT
 BEGIN:VEVENT
 UID:b5ceb53a584fdca0@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20270416T073000Z
 DTEND:20270416T160000Z
 SUMMARY:Open Coworking Day: Join and Cowork on Your Projects
@@ -5131,7 +5117,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:84642a926f11bff7@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20270416T160000Z
 DTEND:20270417T160000Z
 SUMMARY:Festival Fait Maison
@@ -5152,7 +5138,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d31d6b4ffb498496@neighbourhood-events
-DTSTAMP:20261223T120737Z
+DTSTAMP:20261223T211158Z
 DTSTART:20270420T170000Z
 DTEND:20270420T200000Z
 SUMMARY:TechTuesday 883

@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23T13:07:37.635088+01:00",
+  "generated": "2026-12-23T22:11:58.131702+01:00",
   "timezone": "Europe/Brussels",
   "sources": [
     {
@@ -150,8 +150,8 @@
       "name": "Le Senghor",
       "url": "https://www.senghor.be/agenda/",
       "colour": "#E8336D",
-      "count": 7,
-      "method": "none",
+      "count": 6,
+      "method": "browser",
       "stale": true,
       "last_ok": "2026-10-03"
     },
@@ -403,8 +403,8 @@
       "url": "https://forest.brussels/fr/agenda",
       "colour": "#7B49D6",
       "count": 24,
-      "method": "recipe",
-      "stale": false,
+      "method": "none",
+      "stale": true,
       "last_ok": "2026-12-23"
     },
     {
@@ -421,9 +421,9 @@
       "url": "https://lire-et-ecrire.be/",
       "colour": "#0F8CA8",
       "count": 1,
-      "method": "none",
-      "stale": true,
-      "last_ok": "2026-12-16"
+      "method": "recipe",
+      "stale": false,
+      "last_ok": "2026-12-23"
     },
     {
       "name": "Anderlecht (commune agenda)",
@@ -501,7 +501,7 @@
       "name": "Out.be",
       "url": "https://www.out.be/fr/",
       "colour": "#8A7500",
-      "count": 4,
+      "count": 3,
       "method": "recipe",
       "stale": false,
       "last_ok": "2026-12-23"
@@ -851,8 +851,8 @@
       "kept": 0,
       "carried": 0,
       "stale": true,
-      "error_class": "billing",
-      "note": "browser: 401 Unauthorized: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiJcnTuvdh5E4mux5AUzv\"}"
+      "error_class": "site",
+      "note": "browser: robots.txt disallows https://www.pianofabriek.be/activiteiten"
     },
     {
       "source": "La Tricoterie",
@@ -872,7 +872,7 @@
       "carried": 0,
       "stale": true,
       "error_class": "billing",
-      "note": "llm: skipped (billing failure earlier this run)"
+      "note": "llm: 401 Unauthorized: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiKKymsFji2trsfdhSSt4\"}"
     },
     {
       "source": "Le Jacques Franck",
@@ -982,7 +982,7 @@
       "carried": 0,
       "stale": true,
       "error_class": "site",
-      "note": "impersonate: ModuleNotFoundError: No module named 'curl_cffi'"
+      "note": "impersonate: robots.txt disallows https://www.tenweyngaert.be/activiteiten"
     },
     {
       "source": "Park Poétik",
@@ -996,13 +996,13 @@
     },
     {
       "source": "Le Senghor",
-      "method": "none",
-      "found": 0,
+      "method": "browser",
+      "found": 9,
       "kept": 0,
-      "carried": 7,
+      "carried": 6,
       "stale": true,
-      "error_class": "billing",
-      "note": "browser: jsonld/recipe empty, llm skipped (billing failure earlier this run)"
+      "error_class": "",
+      "note": ""
     },
     {
       "source": "Flagey",
@@ -1276,13 +1276,13 @@
     },
     {
       "source": "Forest (commune agenda)",
-      "method": "recipe",
-      "found": 24,
-      "kept": 24,
-      "carried": 0,
-      "stale": false,
-      "error_class": "",
-      "note": ""
+      "method": "none",
+      "found": 0,
+      "kept": 0,
+      "carried": 24,
+      "stale": true,
+      "error_class": "billing",
+      "note": "llm: skipped (billing failure earlier this run)"
     },
     {
       "source": "Brocantes 1060 (Saint-Gilles)",
@@ -1296,13 +1296,13 @@
     },
     {
       "source": "Lire et Écrire",
-      "method": "none",
-      "found": 0,
-      "kept": 0,
-      "carried": 1,
-      "stale": true,
-      "error_class": "billing",
-      "note": "llm: skipped (billing failure earlier this run)"
+      "method": "recipe",
+      "found": 3,
+      "kept": 1,
+      "carried": 0,
+      "stale": false,
+      "error_class": "",
+      "note": ""
     },
     {
       "source": "Anderlecht (commune agenda)",
@@ -1388,7 +1388,7 @@
       "source": "Out.be",
       "method": "recipe",
       "found": 9,
-      "kept": 4,
+      "kept": 3,
       "carried": 0,
       "stale": false,
       "error_class": "",
@@ -1577,25 +1577,6 @@
   ],
   "events": [
     {
-      "title": "Et hop !",
-      "start": "2026-12-22T16:00:00+01:00",
-      "end": null,
-      "all_day": false,
-      "location": "Le Senghor",
-      "description": "",
-      "url": "https://www.senghor.be/evenement/et-hop/",
-      "image": null,
-      "source": "Le Senghor",
-      "uid": "49789228f0d5f20e",
-      "colour": "#E8336D",
-      "category": "other",
-      "tags": [],
-      "stale": true,
-      "price_min": 5.0,
-      "price_max": 5.0,
-      "detail_checked": 4
-    },
-    {
       "title": "Permanence d’impression BOURAGE Papiir",
       "start": "2026-12-23T00:00:00+01:00",
       "end": null,
@@ -1629,7 +1610,8 @@
       "colour": "#7B49D6",
       "detail_checked": 4,
       "category": "culture-arts",
-      "tags": []
+      "tags": [],
+      "stale": true
     },
     {
       "title": "Portia Zvavahera: Kuzviramba Mamuri",
@@ -1647,7 +1629,8 @@
       "colour": "#7B49D6",
       "detail_checked": 4,
       "category": "culture-arts",
-      "tags": []
+      "tags": [],
+      "stale": true
     },
     {
       "title": "Ali Cherri: Pray, Lips of Clay",
@@ -1665,78 +1648,25 @@
       "colour": "#7B49D6",
       "detail_checked": 4,
       "category": "culture-arts",
-      "tags": []
+      "tags": [],
+      "stale": true
     },
     {
-      "title": "Corps Brodé et autres activités",
-      "start": "2026-12-23T14:30:00+01:00",
+      "title": "Actu du 23 décembre 2026 , Publications Ce petit \"rien\" qui changeait tout Restriction de l’indemnité de formation : la mesure de trop ! Ceu",
+      "start": "2026-12-23T14:42:00+01:00",
       "end": null,
       "all_day": false,
       "location": "",
-      "description": "23 Corps Brodé et autres activités",
-      "url": "https://anderlecht.be/fr/agenda/corps-brode-et-autres-activites",
-      "image": null,
-      "source": "Anderlecht (commune agenda)",
-      "price_min": null,
-      "price_max": null,
-      "uid": "65fecf5b3f293a2d",
-      "colour": "#8A7500",
+      "description": "Actu du 23 décembre 2026 , Publications Ce petit \"rien\" qui changeait tout Restriction de l’indemnité de formation : la mesure de trop ! Ceux qui ont ces indemnités de formation, c’est pas ceux qui ont des grands moyens, donc on leur enlève encore plus, donc on les met encore plus en difficulté. Et",
+      "url": "https://lire-et-ecrire.be/Ce-petit-rien-qui-changeait-tout",
+      "image": "https://lire-et-ecrire.be/IMG/logo/siteon0.png?1582567287",
+      "source": "Lire et Écrire",
+      "price_min": 2.0,
+      "price_max": 2.0,
+      "uid": "ab794c4561144c6e",
+      "colour": "#0F8CA8",
       "detail_checked": 4,
       "category": "other",
-      "tags": []
-    },
-    {
-      "title": "Viva Carmen !",
-      "start": "2026-12-23T14:45:00+01:00",
-      "end": null,
-      "all_day": false,
-      "location": "Flagey, Flagey",
-      "description": "Viva Carmen ! Wed 23 Dec - Sun 10 Jan Studio 5 cinema new release € 7,00–€ 10,50 dates dates Wed 23 Dec 14:45 tickets Sat 26 Dec 14:15 tickets Tue 29 Dec 14:00 tickets Thu 31 Dec 14:00 tickets Sun 10 Jan 13:45 tickets",
-      "url": "https://www.flagey.be/en/agenda/viva-carmen-rslt",
-      "image": null,
-      "source": "Flagey",
-      "price_min": 7.0,
-      "price_max": 10.5,
-      "uid": "5e9c207efb01f34c",
-      "colour": "#1B6FE0",
-      "detail_checked": 4,
-      "category": "film-cinema",
-      "tags": []
-    },
-    {
-      "title": "Atelier de couture",
-      "start": "2026-12-23T15:00:00+01:00",
-      "end": null,
-      "all_day": false,
-      "location": "",
-      "description": "23 Atelier de couture",
-      "url": "https://anderlecht.be/fr/agenda/atelier-de-couture",
-      "image": null,
-      "source": "Anderlecht (commune agenda)",
-      "price_min": 10.0,
-      "price_max": 10.0,
-      "uid": "478452fcf1b72fc0",
-      "colour": "#8A7500",
-      "detail_checked": 4,
-      "category": "workshops-creative",
-      "tags": []
-    },
-    {
-      "title": "Fjord",
-      "start": "2026-12-23T16:30:00+01:00",
-      "end": null,
-      "all_day": false,
-      "location": "Flagey, Flagey",
-      "description": "Fjord Wed 23 Dec - Sat 9 Jan Studio 5 cinema new release € 7,00–€ 10,50 dates dates Wed 23 Dec 16:30 tickets Sat 26 Dec 21:15 tickets Fri 1 Jan 15:00 tickets Sat 9 Jan 15:00 tickets Wed 9 Dec 20:30 Past event Sat 12 Dec 18:25 Past event Sun 13 Dec 20:40 Past event Fri 18 Dec 18:15 Past event Sat 19",
-      "url": "https://www.flagey.be/en/agenda/fjord-5qr9",
-      "image": null,
-      "source": "Flagey",
-      "price_min": 7.0,
-      "price_max": 10.5,
-      "uid": "1e8dead56d9c5bf4",
-      "colour": "#1B6FE0",
-      "detail_checked": 4,
-      "category": "film-cinema",
       "tags": []
     },
     {
@@ -1764,21 +1694,21 @@
       "tags_llm_done": true
     },
     {
-      "title": "dans 5h Manifestation Weekly Protest Bourse Brussels Mercredi 23 décembre 2026 à 18:00 Bruxelles - 1000",
-      "start": "2026-12-23T18:00:00+01:00",
+      "title": "Rassemblement : Back to la Bourse for Palestine !",
+      "start": "2026-12-23T19:00:00+01:00",
       "end": null,
       "all_day": false,
-      "location": "Bruxelles, Bourse, 1000 Brussels, Bruxelles",
-      "description": "dans 5h Manifestation Weekly Protest Bourse Brussels Mercredi 23 décembre 2026 à 18:00 Bruxelles - 1000",
-      "url": "https://protestbase.be/event/4986b1b4-bce0-40f5-ab88-bcd812d8aefa",
-      "image": "https://protestbase.be/og.jpg",
-      "source": "Protestbase Bruxelles",
+      "location": "",
+      "description": "déc. 23 Rassemblement : Back to la Bourse for Palestine ! 18h00 - 19h00 Bruxelles",
+      "url": "https://stuut.info/Rassemblement-Back-to-la-Bourse-for-Palestine-11469",
+      "image": "https://stuut.info/squelettes/images/stuut_lin_fb_1200x627.jpeg",
+      "source": "Stuut",
       "price_min": null,
       "price_max": null,
-      "uid": "be7b138d624d2974",
-      "colour": "#E07A00",
+      "uid": "d956ba289b18e610",
+      "colour": "#7B49D6",
       "detail_checked": 4,
-      "category": "activism-justice",
+      "category": "other",
       "tags": [
         "evening"
       ]
@@ -1804,93 +1734,13 @@
       ]
     },
     {
-      "title": "Rassemblement : Back to la Bourse for Palestine !",
-      "start": "2026-12-23T19:00:00+01:00",
-      "end": null,
-      "all_day": false,
-      "location": "",
-      "description": "déc. 23 Rassemblement : Back to la Bourse for Palestine ! 19h00 - 20h00 Bruxelles",
-      "url": "https://stuut.info/Rassemblement-Back-to-la-Bourse-for-Palestine-11469",
-      "image": "https://stuut.info/squelettes/images/stuut_lin_fb_1200x627.jpeg",
-      "source": "Stuut",
-      "price_min": null,
-      "price_max": null,
-      "uid": "d956ba289b18e610",
-      "colour": "#7B49D6",
-      "detail_checked": 4,
-      "category": "other",
-      "tags": [
-        "evening"
-      ]
-    },
-    {
-      "title": "Cours de Salsa & Kizomba Débutants",
-      "start": "2026-12-23T19:00:00+01:00",
-      "end": null,
-      "all_day": false,
-      "location": "",
-      "description": "23 Cours de Salsa & Kizomba Débutants",
-      "url": "https://anderlecht.be/fr/agenda/cours-de-salsa-kizomba-debutants",
-      "image": null,
-      "source": "Anderlecht (commune agenda)",
-      "price_min": null,
-      "price_max": null,
-      "uid": "9b6363ba88a9b071",
-      "colour": "#8A7500",
-      "detail_checked": 4,
-      "category": "workshops-creative",
-      "tags": [
-        "evening"
-      ]
-    },
-    {
-      "title": "Du Fioul dans les Artères",
-      "start": "2026-12-23T19:15:00+01:00",
-      "end": null,
-      "all_day": false,
-      "location": "",
-      "description": "Du Fioul dans les Artères Wed 23 Dec 19:15 Studio 5 cinema new release € 7,00–€ 10,50 dates dates Wed 23 Dec 19:15 tickets Wed 2 Dec 21:05 Past event Fri 4 Dec 17:00 Past event Sun 6 Dec 18:40 Past event Thu 10 Dec 21:15 Past event Sun 13 Dec 16:40 Past event Sat 19 Dec 16:45 Past event",
-      "url": "https://www.flagey.be/en/agenda/du-fioul-dans-les-arteres-zpmg",
-      "image": null,
-      "source": "Flagey",
-      "price_min": 7.0,
-      "price_max": 10.5,
-      "uid": "f2f3f4f359a97654",
-      "colour": "#1B6FE0",
-      "detail_checked": 4,
-      "category": "film-cinema",
-      "tags": [
-        "evening"
-      ]
-    },
-    {
-      "title": "Club Kid",
-      "start": "2026-12-23T21:05:00+01:00",
-      "end": null,
-      "all_day": false,
-      "location": "Flagey, Flagey",
-      "description": "Club Kid Wed 23 Dec and Wed 30 Dec Studio 5 cinema € 7,00–€ 10,50 dates dates Wed 23 Dec 21:05 tickets Wed 30 Dec 18:00 tickets Wed 11 Nov 18:50 Past event Sat 14 Nov 21:05 Past event Sun 15 Nov 21:00 Past event Sat 21 Nov 21:00 Past event Sun 22 Nov 20:35 Past event Fri 27 Nov 18:50 Past event Sat",
-      "url": "https://www.flagey.be/en/agenda/club-kid-69fq",
-      "image": null,
-      "source": "Flagey",
-      "price_min": 7.0,
-      "price_max": 10.5,
-      "uid": "2dc98a564706274e",
-      "colour": "#1B6FE0",
-      "detail_checked": 4,
-      "category": "film-cinema",
-      "tags": [
-        "evening"
-      ]
-    },
-    {
       "title": "Formation d’aide-ménagèr.e Titres services",
       "start": "2026-12-24T10:00:00+01:00",
       "end": null,
       "all_day": false,
       "location": "",
       "description": "24 Formation d’aide-ménagèr.e Titres services",
-      "url": "https://anderlecht.be/fr/agenda/formation-d-aide-menagere-titres-services-1",
+      "url": "https://anderlecht.be/index.php/fr/agenda/formation-d-aide-menagere-titres-services-1",
       "image": null,
       "source": "Anderlecht (commune agenda)",
       "price_min": null,
@@ -1908,7 +1758,7 @@
       "all_day": false,
       "location": "",
       "description": "24 Visite des Musées Maison d'Erasme & Béguinage",
-      "url": "https://anderlecht.be/fr/agenda/visite-des-musees-maison-d-erasme-beguinage",
+      "url": "https://anderlecht.be/index.php/fr/agenda/visite-des-musees-maison-d-erasme-beguinage",
       "image": null,
       "source": "Anderlecht (commune agenda)",
       "price_min": null,
@@ -1926,7 +1776,7 @@
       "all_day": false,
       "location": "",
       "description": "24 Go Away Sorrow of the World - Robbert&Frank Frank&Robbert",
-      "url": "https://anderlecht.be/fr/agenda/go-away-sorrow-world-robbertfrank-frankrobbert",
+      "url": "https://anderlecht.be/index.php/fr/agenda/go-away-sorrow-world-robbertfrank-frankrobbert",
       "image": null,
       "source": "Anderlecht (commune agenda)",
       "price_min": null,
@@ -2027,7 +1877,8 @@
       "colour": "#7B49D6",
       "detail_checked": 4,
       "category": "workshops-creative",
-      "tags": []
+      "tags": [],
+      "stale": true
     },
     {
       "title": "P’tit dej. solidaire + accueil",
@@ -2054,7 +1905,7 @@
       "all_day": false,
       "location": "",
       "description": "25 Formation d’aide-ménagèr.e Titres services",
-      "url": "https://anderlecht.be/fr/agenda/formation-d-aide-menagere-titres-services-1",
+      "url": "https://anderlecht.be/index.php/fr/agenda/formation-d-aide-menagere-titres-services-1",
       "image": null,
       "source": "Anderlecht (commune agenda)",
       "price_min": null,
@@ -2072,7 +1923,7 @@
       "all_day": false,
       "location": "",
       "description": "25 Go Away Sorrow of the World - Robbert&Frank Frank&Robbert",
-      "url": "https://anderlecht.be/fr/agenda/go-away-sorrow-world-robbertfrank-frankrobbert",
+      "url": "https://anderlecht.be/index.php/fr/agenda/go-away-sorrow-world-robbertfrank-frankrobbert",
       "image": null,
       "source": "Anderlecht (commune agenda)",
       "price_min": null,
@@ -2108,7 +1959,7 @@
       "all_day": false,
       "location": "",
       "description": "25 Visites de la Brasserie de l'Ermitage",
-      "url": "https://anderlecht.be/fr/agenda/visites-de-la-brasserie-de-l-ermitage",
+      "url": "https://anderlecht.be/index.php/fr/agenda/visites-de-la-brasserie-de-l-ermitage",
       "image": null,
       "source": "Anderlecht (commune agenda)",
       "price_min": null,
@@ -2314,7 +2165,7 @@
       "all_day": false,
       "location": "",
       "description": "26 Visite des Musées Maison d'Erasme & Béguinage",
-      "url": "https://anderlecht.be/fr/agenda/visite-des-musees-maison-d-erasme-beguinage",
+      "url": "https://anderlecht.be/index.php/fr/agenda/visite-des-musees-maison-d-erasme-beguinage",
       "image": null,
       "source": "Anderlecht (commune agenda)",
       "price_min": null,
@@ -2332,7 +2183,7 @@
       "all_day": false,
       "location": "",
       "description": "26 Go Away Sorrow of the World - Robbert&Frank Frank&Robbert",
-      "url": "https://anderlecht.be/fr/agenda/go-away-sorrow-world-robbertfrank-frankrobbert",
+      "url": "https://anderlecht.be/index.php/fr/agenda/go-away-sorrow-world-robbertfrank-frankrobbert",
       "image": null,
       "source": "Anderlecht (commune agenda)",
       "price_min": null,
@@ -2362,13 +2213,31 @@
       "tags": []
     },
     {
+      "title": "Viva Carmen !",
+      "start": "2026-12-26T14:15:00+01:00",
+      "end": null,
+      "all_day": false,
+      "location": "Flagey, Flagey",
+      "description": "Viva Carmen ! Sat 26 Dec - Sun 10 Jan Studio 5 cinema new release € 7,00–€ 10,50 dates dates Sat 26 Dec 14:15 tickets Tue 29 Dec 14:00 tickets Thu 31 Dec 14:00 tickets Sun 10 Jan 13:45 tickets Wed 23 Dec 14:45 Past event",
+      "url": "https://www.flagey.be/en/agenda/viva-carmen-rslt",
+      "image": null,
+      "source": "Flagey",
+      "price_min": 7.0,
+      "price_max": 10.5,
+      "uid": "bc270bd655dffe2a",
+      "colour": "#1B6FE0",
+      "detail_checked": 4,
+      "category": "film-cinema",
+      "tags": []
+    },
+    {
       "title": "Visites de la Brasserie de l'Ermitage",
       "start": "2026-12-26T15:00:00+01:00",
       "end": null,
       "all_day": false,
       "location": "",
       "description": "26 Visites de la Brasserie de l'Ermitage",
-      "url": "https://anderlecht.be/fr/agenda/visites-de-la-brasserie-de-l-ermitage",
+      "url": "https://anderlecht.be/index.php/fr/agenda/visites-de-la-brasserie-de-l-ermitage",
       "image": null,
       "source": "Anderlecht (commune agenda)",
       "price_min": null,
@@ -2418,6 +2287,26 @@
       ]
     },
     {
+      "title": "Fjord",
+      "start": "2026-12-26T21:15:00+01:00",
+      "end": null,
+      "all_day": false,
+      "location": "Flagey, Flagey",
+      "description": "Fjord Sat 26 Dec - Sat 9 Jan Studio 5 cinema new release € 7,00–€ 10,50 dates dates Sat 26 Dec 21:15 tickets Fri 1 Jan 15:00 tickets Sat 9 Jan 15:00 tickets Wed 9 Dec 20:30 Past event Sat 12 Dec 18:25 Past event Sun 13 Dec 20:40 Past event Fri 18 Dec 18:15 Past event Sat 19 Dec 14:00 Past event Mon",
+      "url": "https://www.flagey.be/en/agenda/fjord-5qr9",
+      "image": null,
+      "source": "Flagey",
+      "price_min": 7.0,
+      "price_max": 10.5,
+      "uid": "c971ebff4b65bd95",
+      "colour": "#1B6FE0",
+      "detail_checked": 4,
+      "category": "film-cinema",
+      "tags": [
+        "evening"
+      ]
+    },
+    {
       "title": "December 27",
       "start": "2026-12-27T00:00:00+01:00",
       "end": null,
@@ -2436,21 +2325,39 @@
       "tags": []
     },
     {
-      "title": "Atelier d'art-thérapie 27 déc 12 déc 2027 Concerts Festival BELvue Museum Bruxelles - Bruxelles Envie d'un moment de créativité et d'expre",
-      "start": "2026-12-27T00:00:00+01:00",
+      "title": "Visite des Musées Maison d'Erasme & Béguinage",
+      "start": "2026-12-27T11:00:00+01:00",
       "end": null,
-      "all_day": true,
-      "location": "Musée BELvue, 7 Place des Palais, 1000 Bruxelles, Bruxelles, Belgique, Bruxelles",
-      "description": "Atelier d'art-thérapie 27 déc 12 déc 2027 Concerts Festival BELvue Museum Bruxelles - Bruxelles Envie d'un moment de créativité et d'expression personnelle ?Découvrez chaque mois un nouvel atelier d’art-thérapie au BELvue ! Chaque atelier s’inspire de l’un des thèmes du musée : démocratie, prosp",
-      "url": "https://www.out.be/fr/evenements/228147_atelier-d-art-therapie.html",
-      "image": "https://www.out.be/assets/img/logo-outbe.svg",
-      "source": "Out.be",
-      "price_min": 12.0,
-      "price_max": 12.0,
-      "uid": "7a6a9e1aa8149c79",
+      "all_day": false,
+      "location": "",
+      "description": "27 Visite des Musées Maison d'Erasme & Béguinage",
+      "url": "https://anderlecht.be/index.php/fr/agenda/visite-des-musees-maison-d-erasme-beguinage",
+      "image": null,
+      "source": "Anderlecht (commune agenda)",
+      "price_min": null,
+      "price_max": null,
+      "uid": "3fe8d026ef4ef0fe",
       "colour": "#8A7500",
       "detail_checked": 4,
-      "category": "music",
+      "category": "other",
+      "tags": []
+    },
+    {
+      "title": "Go Away Sorrow of the World - Robbert&Frank Frank&Robbert",
+      "start": "2026-12-27T11:00:00+01:00",
+      "end": null,
+      "all_day": false,
+      "location": "",
+      "description": "27 Go Away Sorrow of the World - Robbert&Frank Frank&Robbert",
+      "url": "https://anderlecht.be/index.php/fr/agenda/go-away-sorrow-world-robbertfrank-frankrobbert",
+      "image": null,
+      "source": "Anderlecht (commune agenda)",
+      "price_min": null,
+      "price_max": null,
+      "uid": "b250c5a1285dfefb",
+      "colour": "#8A7500",
+      "detail_checked": 4,
+      "category": "other",
       "tags": []
     },
     {
@@ -2567,6 +2474,42 @@
       ]
     },
     {
+      "title": "Keur Mame Boye • TOF Théâtre 28 déc 2026 Théatre / Spectacles Marionnettes Théâtre National Wallonie-Bruxelles Bruxelles - Bruxelles La bo",
+      "start": "2026-12-28T00:00:00+01:00",
+      "end": null,
+      "all_day": true,
+      "location": "Théâtre National, Boulevard Emile Jacqmain, 111-115, 1000 Bruxelles, Bruxelles, Belgique, Bruxelles",
+      "description": "Keur Mame Boye • TOF Théâtre 28 déc 2026 Théatre / Spectacles Marionnettes Théâtre National Wallonie-Bruxelles Bruxelles - Bruxelles La boutique de Mame Boye ou l’école de la vie.La vieille marchande nous convie devant son échoppe. Là, avec l’aide de son comparse Pap’Ouille, une bonne dose d’humou",
+      "url": "https://www.out.be/fr/evenements/225751_keur-mame-boye-tof-theatre.html",
+      "image": "https://www.out.be/assets/img/logo-outbe.svg",
+      "source": "Out.be",
+      "price_min": null,
+      "price_max": null,
+      "uid": "71ec4a207af8f4bb",
+      "colour": "#8A7500",
+      "detail_checked": 4,
+      "category": "culture-arts",
+      "tags": []
+    },
+    {
+      "title": "Formation d’aide-ménagèr.e Titres services",
+      "start": "2026-12-28T10:00:00+01:00",
+      "end": null,
+      "all_day": false,
+      "location": "",
+      "description": "28 Formation d’aide-ménagèr.e Titres services",
+      "url": "https://anderlecht.be/index.php/fr/agenda/formation-d-aide-menagere-titres-services-1",
+      "image": null,
+      "source": "Anderlecht (commune agenda)",
+      "price_min": null,
+      "price_max": null,
+      "uid": "161f4786c6057fbc",
+      "colour": "#8A7500",
+      "detail_checked": 4,
+      "category": "other",
+      "tags": []
+    },
+    {
       "title": "Menacé.e d’expulsion ? Révolté.e par les expulsions ?",
       "start": "2026-12-28T16:00:00+01:00",
       "end": null,
@@ -2636,24 +2579,6 @@
       "price_max": 12.0,
       "uid": "53fcc7e2cf7246e7",
       "colour": "#7B49D6",
-      "detail_checked": 4,
-      "category": "culture-arts",
-      "tags": []
-    },
-    {
-      "title": "Opéra Punk • Brut Movement 29 déc 30 déc Théatre / Spectacles Performances Théâtre National Wallonie-Bruxelles Bruxelles - Bruxelles L’éne",
-      "start": "2026-12-29T00:00:00+01:00",
-      "end": null,
-      "all_day": true,
-      "location": "Théâtre National, Boulevard Emile Jacqmain, 111-115, 1000 Bruxelles, Bruxelles, Belgique, Bruxelles",
-      "description": "Opéra Punk • Brut Movement 29 déc 30 déc Théatre / Spectacles Performances Théâtre National Wallonie-Bruxelles Bruxelles - Bruxelles L’énergie est explosive, communicative. Opéra Punk est un voyage chorégraphique, où les mouvements évoquent et interpellent.Nous sommes dans les coulisses d’une comé",
-      "url": "https://www.out.be/fr/evenements/225752_opera-punk-brut-movement.html",
-      "image": "https://www.out.be/assets/img/logo-outbe.svg",
-      "source": "Out.be",
-      "price_min": null,
-      "price_max": null,
-      "uid": "7b36e99ed6debf2c",
-      "colour": "#8A7500",
       "detail_checked": 4,
       "category": "culture-arts",
       "tags": []
@@ -2859,6 +2784,26 @@
       "tags_llm_done": true
     },
     {
+      "title": "Club Kid",
+      "start": "2026-12-30T18:00:00+01:00",
+      "end": null,
+      "all_day": false,
+      "location": "Flagey, Flagey",
+      "description": "Club Kid Wed 30 Dec 18:00 Studio 5 cinema € 7,00–€ 10,50 dates dates Wed 30 Dec 18:00 tickets Wed 11 Nov 18:50 Past event Sat 14 Nov 21:05 Past event Sun 15 Nov 21:00 Past event Sat 21 Nov 21:00 Past event Sun 22 Nov 20:35 Past event Fri 27 Nov 18:50 Past event Sat 28 Nov 14:15 Past event Sat 5 Dec",
+      "url": "https://www.flagey.be/en/agenda/club-kid-69fq",
+      "image": null,
+      "source": "Flagey",
+      "price_min": 7.0,
+      "price_max": 10.5,
+      "uid": "fe488eab78563dda",
+      "colour": "#1B6FE0",
+      "detail_checked": 4,
+      "category": "film-cinema",
+      "tags": [
+        "evening"
+      ]
+    },
+    {
       "title": "mercredi 30 décembre 2026 Manifestation Weekly Protest Bourse Brussels Mercredi 30 décembre 2026 à 18:00 Bruxelles - 1000",
       "start": "2026-12-30T18:00:00+01:00",
       "end": null,
@@ -2874,6 +2819,26 @@
       "colour": "#E07A00",
       "detail_checked": 4,
       "category": "activism-justice",
+      "tags": [
+        "evening"
+      ]
+    },
+    {
+      "title": "You can see everything",
+      "start": "2026-12-30T20:20:00+01:00",
+      "end": null,
+      "all_day": false,
+      "location": "Flagey, Flagey",
+      "description": "You can see everything Wed 30 Dec - Sat 23 Jan Studio 5 cinema documentary € 7,00–€ 10,50 dates dates Wed 30 Dec 20:20 tickets Thu 31 Dec 15:45 tickets Sat 2 Jan 19:55 tickets Thu 7 Jan 20:50 tickets Sat 9 Jan 17:45 tickets Sun 10 Jan 15:30 tickets Wed 13 Jan 16:00 tickets Fri 15 Jan 20:55 tickets F",
+      "url": "https://www.flagey.be/en/agenda/you-can-see-everything-yhpn",
+      "image": null,
+      "source": "Flagey",
+      "price_min": 7.0,
+      "price_max": 10.5,
+      "uid": "25243dbe31e65515",
+      "colour": "#1B6FE0",
+      "detail_checked": 4,
+      "category": "film-cinema",
       "tags": [
         "evening"
       ]
@@ -2992,7 +2957,8 @@
       "category": "other",
       "tags": [
         "evening"
-      ]
+      ],
+      "stale": true
     },
     {
       "title": "Conversation Exchange - All languages are welcome",
@@ -3087,7 +3053,8 @@
       "colour": "#7B49D6",
       "detail_checked": 4,
       "category": "sport-wellbeing",
-      "tags": []
+      "tags": [],
+      "stale": true
     },
     {
       "title": "Atelier créatif : Roue des constellations",
@@ -3105,7 +3072,8 @@
       "colour": "#7B49D6",
       "detail_checked": 4,
       "category": "workshops-creative",
-      "tags": []
+      "tags": [],
+      "stale": true
     },
     {
       "title": "mercredi 6 janvier 2027 Manifestation Weekly Protest Bourse Brussels Mercredi 6 janvier 2027 à 18:00 Bruxelles - 1000",
@@ -3148,18 +3116,18 @@
       ]
     },
     {
-      "title": "Jan 07 CERAMICS: HAND-BUILDING AND PAINTING Ixelles , Belgium Atelier ponctuel Get Tickets",
+      "title": "Jan 07 Sold Out CERAMICS: HAND-BUILDING AND PAINTING Ixelles , Belgium Atelier ponctuel Sold Out Event Info",
       "start": "2027-01-07T00:00:00+01:00",
       "end": null,
       "all_day": true,
       "location": "",
-      "description": "Jan 07 CERAMICS: HAND-BUILDING AND PAINTING Ixelles , Belgium Atelier ponctuel Get Tickets",
+      "description": "Jan 07 Sold Out CERAMICS: HAND-BUILDING AND PAINTING Ixelles , Belgium Atelier ponctuel Sold Out Event Info",
       "url": "https://www.craft-studios.be/en/event/ceramics-hand-building-and-painting-364/register",
       "image": "https://www.craft-studios.be/web/image/website/1/social_default_image",
       "source": "Craft Studios",
-      "price_min": 75.0,
-      "price_max": 75.0,
-      "uid": "43bc38b9d1a1d8e3",
+      "price_min": null,
+      "price_max": null,
+      "uid": "45249afd96760c51",
       "colour": "#1B6FE0",
       "detail_checked": 4,
       "category": "workshops-creative",
@@ -3201,7 +3169,8 @@
       "category": "sport-wellbeing",
       "tags": [
         "evening"
-      ]
+      ],
+      "stale": true
     },
     {
       "title": "Tai chi avondcursus 2",
@@ -3221,7 +3190,8 @@
       "category": "sport-wellbeing",
       "tags": [
         "evening"
-      ]
+      ],
+      "stale": true
     },
     {
       "title": "Yoga en meditatie",
@@ -3241,7 +3211,8 @@
       "category": "sport-wellbeing",
       "tags": [
         "evening"
-      ]
+      ],
+      "stale": true
     },
     {
       "title": "Barber Shop Chronicles",
@@ -3320,7 +3291,8 @@
       "colour": "#7B49D6",
       "detail_checked": 4,
       "category": "sport-wellbeing",
-      "tags": []
+      "tags": [],
+      "stale": true
     },
     {
       "title": "Open Coworking Day: Join and Cowork on Your Projects",
@@ -3356,7 +3328,8 @@
       "colour": "#7B49D6",
       "detail_checked": 4,
       "category": "sport-wellbeing",
-      "tags": []
+      "tags": [],
+      "stale": true
     },
     {
       "title": "Yoga",
@@ -3374,7 +3347,8 @@
       "colour": "#7B49D6",
       "detail_checked": 4,
       "category": "sport-wellbeing",
-      "tags": []
+      "tags": [],
+      "stale": true
     },
     {
       "title": "🌟EuroMeet: Connecting with International Friends in Brussels Every Friday🍻🎉",
@@ -3453,7 +3427,8 @@
       "category": "music",
       "tags": [
         "evening"
-      ]
+      ],
+      "stale": true
     },
     {
       "title": "09 janvier 2027 #Débats & projections +",
@@ -3489,7 +3464,8 @@
       "colour": "#7B49D6",
       "detail_checked": 4,
       "category": "workshops-creative",
-      "tags": []
+      "tags": [],
+      "stale": true
     },
     {
       "title": "Café bébé (Bib Vorst)",
@@ -3507,7 +3483,8 @@
       "colour": "#7B49D6",
       "detail_checked": 4,
       "category": "other",
-      "tags": []
+      "tags": [],
+      "stale": true
     },
     {
       "title": "Sunday Electronics Workshop 040",
@@ -3566,7 +3543,8 @@
       "category": "workshops-creative",
       "tags": [
         "late-night"
-      ]
+      ],
+      "stale": true
     },
     {
       "title": "La honte. Quand le regard de l’autre nous façonne",
@@ -3639,7 +3617,7 @@
       "all_day": false,
       "location": "l'amour fou, Chaussée d'Ixelles 185, Ixelles, Ixelles",
       "description": "Would you like to improve your language skills and networking in a casual atmosphere? This event is for you! All languages welcome! Everyone is welcome! The aim is to speak with native/fluent speakers of your target language(s). You'll be around all types of people throughout the whole event. We will be in a private area. A great atmosphere is guaranteed! You'll have to order a drink to attend the event 😀 Don't hesitate to contact us for any further information",
-      "url": "https://www.meetup.com/brusselsinternationalhubevents/events/lprnrtykccbqb/",
+      "url": "https://www.meetup.com/brusselsinternationalhubevents/events/317934123/",
       "image": "https://secure.meetupstatic.com/photos/event/2/8/2/e/600_528130286.jpeg",
       "source": "Brussels International Hub Events (Meetup)",
       "price_min": 150.0,
@@ -3726,7 +3704,8 @@
       "colour": "#7B49D6",
       "detail_checked": 4,
       "category": "workshops-creative",
-      "tags": []
+      "tags": [],
+      "stale": true
     },
     {
       "title": "Ciné Kadé - Casper en Emma gaan op wintersport (3+)",
@@ -3744,7 +3723,8 @@
       "colour": "#7B49D6",
       "detail_checked": 4,
       "category": "film-cinema",
-      "tags": []
+      "tags": [],
+      "stale": true
     },
     {
       "title": "Atelier créatif : Cartes brodées",
@@ -3764,7 +3744,8 @@
       "category": "workshops-creative",
       "tags": [
         "evening"
-      ]
+      ],
+      "stale": true
     },
     {
       "title": "mercredi 13 janvier 2027 Manifestation Weekly Protest Bourse Brussels Mercredi 13 janvier 2027 à 18:00 Bruxelles - 1000",
@@ -3804,7 +3785,8 @@
       "category": "other",
       "tags": [
         "evening"
-      ]
+      ],
+      "stale": true
     },
     {
       "title": "Écouter Pause general jeu 14 janv '27 AB Club Joe Yorke + Mad Codiouf Maître du dub, chanteur et compositeur britannique, inspiré par le pos",
@@ -4219,7 +4201,8 @@
       "colour": "#7B49D6",
       "detail_checked": 4,
       "category": "other",
-      "tags": []
+      "tags": [],
+      "stale": true
     },
     {
       "title": "ForEST’OYONS 2027 !",
@@ -4237,7 +4220,8 @@
       "colour": "#7B49D6",
       "detail_checked": 4,
       "category": "other",
-      "tags": []
+      "tags": [],
+      "stale": true
     },
     {
       "title": "samedi 16 janvier 2027 Apprendre Le droit à la ville - quand les quartiers populaires s’organisent Samedi 16 janvier 2027 à 16:00 Anderlecht",
@@ -4295,7 +4279,8 @@
       "category": "music",
       "tags": [
         "evening"
-      ]
+      ],
+      "stale": true
     },
     {
       "title": "samedi 16 janvier 2027 Soutien Queer tribes Samedi 16 janvier 2027 à 22:00 Bruxelles - 1000",
@@ -5036,25 +5021,6 @@
       "detail_checked": 4,
       "category": "workshops-creative",
       "tags": []
-    },
-    {
-      "title": "Actu du 10 décembre 2026 , Bruxelles Les problèmes d’accès des personnes analphabètes aux services communaux bruxellois Petit déjeuner de la",
-      "start": "2027-01-28T09:00:00+01:00",
-      "end": null,
-      "all_day": false,
-      "location": "",
-      "description": "Actu du 10 décembre 2026 , Bruxelles Les problèmes d’accès des personnes analphabètes aux services communaux bruxellois Petit déjeuner de la recherche, le 28 janvier 2027 de 9h à 12h à Bruxelles Se rendre à la maison communale, y entrer et s’y orienter, trouver le bon service, prendre rendez-vous pa",
-      "url": "https://lire-et-ecrire.be/PetitDej",
-      "image": "https://lire-et-ecrire.be/IMG/logo/siteon0.png?1582567287",
-      "source": "Lire et Écrire",
-      "price_min": null,
-      "price_max": null,
-      "uid": "35c74316c6def53d",
-      "colour": "#0F8CA8",
-      "detail_checked": 4,
-      "category": "other",
-      "tags": [],
-      "stale": true
     },
     {
       "title": "NextCloud hackathon and plugin workshops",
@@ -7262,6 +7228,26 @@
       "detail_checked": 4,
       "category": "markets-fairs",
       "tags": []
+    },
+    {
+      "title": "lundi 5 avril 2027 Apprendre Fresque des Résistances à la Tricoterie Lundi 5 avril 2027 à 18:30 Saint-Gilles - 1060 Organisé par ProtestBase",
+      "start": "2027-04-05T18:30:00+02:00",
+      "end": null,
+      "all_day": false,
+      "location": "Saint-Gilles, Rue Théodore Verhaegen 158, Saint-Gilles",
+      "description": "lundi 5 avril 2027 Apprendre Fresque des Résistances à la Tricoterie Lundi 5 avril 2027 à 18:30 Saint-Gilles - 1060 Organisé par ProtestBase",
+      "url": "https://protestbase.be/event/d546ebc4-9deb-4d02-a676-e4f6ebe6f2da",
+      "image": "https://protestbase.be/og.jpg",
+      "source": "Protestbase Bruxelles",
+      "price_min": null,
+      "price_max": null,
+      "uid": "384a7d672d8b88a0",
+      "colour": "#E07A00",
+      "detail_checked": 4,
+      "category": "activism-justice",
+      "tags": [
+        "evening"
+      ]
     },
     {
       "title": "TechTuesday 881",
