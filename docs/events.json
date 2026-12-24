@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24T13:06:56.108939+01:00",
+  "generated": "2026-12-24T22:07:04.893767+01:00",
   "timezone": "Europe/Brussels",
   "sources": [
     {
@@ -213,7 +213,7 @@
       "name": "CBCS (Brussels social sector agenda)",
       "url": "https://cbcs.be/agenda/?ical=1",
       "colour": "#8A7500",
-      "count": 5,
+      "count": 4,
       "method": "ics",
       "stale": false,
       "last_ok": "2026-12-24"
@@ -403,8 +403,8 @@
       "url": "https://forest.brussels/fr/agenda",
       "colour": "#7B49D6",
       "count": 24,
-      "method": "recipe",
-      "stale": false,
+      "method": "none",
+      "stale": true,
       "last_ok": "2026-12-24"
     },
     {
@@ -420,9 +420,9 @@
       "name": "Lire et Écrire",
       "url": "https://lire-et-ecrire.be/",
       "colour": "#0F8CA8",
-      "count": 1,
+      "count": 0,
       "method": "recipe",
-      "stale": false,
+      "stale": true,
       "last_ok": "2026-12-24"
     },
     {
@@ -501,7 +501,7 @@
       "name": "Out.be",
       "url": "https://www.out.be/fr/",
       "colour": "#8A7500",
-      "count": 1,
+      "count": 4,
       "method": "recipe",
       "stale": false,
       "last_ok": "2026-12-24"
@@ -872,7 +872,7 @@
       "carried": 0,
       "stale": true,
       "error_class": "billing",
-      "note": "llm: 401 Unauthorized: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiLWmCCuHkmB7KiykH1oJ\"}"
+      "note": "llm: 401 Unauthorized: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiMDegogUbDBdRX7xaMgY\"}"
     },
     {
       "source": "Le Jacques Franck",
@@ -1067,8 +1067,8 @@
     {
       "source": "CBCS (Brussels social sector agenda)",
       "method": "ics",
-      "found": 6,
-      "kept": 5,
+      "found": 5,
+      "kept": 4,
       "carried": 0,
       "stale": false,
       "error_class": "",
@@ -1276,13 +1276,13 @@
     },
     {
       "source": "Forest (commune agenda)",
-      "method": "recipe",
-      "found": 24,
-      "kept": 24,
-      "carried": 0,
-      "stale": false,
-      "error_class": "",
-      "note": ""
+      "method": "none",
+      "found": 0,
+      "kept": 0,
+      "carried": 24,
+      "stale": true,
+      "error_class": "billing",
+      "note": "llm: skipped (billing failure earlier this run)"
     },
     {
       "source": "Brocantes 1060 (Saint-Gilles)",
@@ -1298,9 +1298,9 @@
       "source": "Lire et Écrire",
       "method": "recipe",
       "found": 3,
-      "kept": 1,
+      "kept": 0,
       "carried": 0,
-      "stale": false,
+      "stale": true,
       "error_class": "",
       "note": ""
     },
@@ -1388,7 +1388,7 @@
       "source": "Out.be",
       "method": "recipe",
       "found": 9,
-      "kept": 1,
+      "kept": 4,
       "carried": 0,
       "stale": false,
       "error_class": "",
@@ -1577,24 +1577,6 @@
   ],
   "events": [
     {
-      "title": "Actu du 23 décembre 2026 , Publications Ce petit \"rien\" qui changeait tout Restriction de l’indemnité de formation : la mesure de trop ! Ceu",
-      "start": "2026-12-23T14:42:00+01:00",
-      "end": null,
-      "all_day": false,
-      "location": "",
-      "description": "Actu du 23 décembre 2026 , Publications Ce petit \"rien\" qui changeait tout Restriction de l’indemnité de formation : la mesure de trop ! Ceux qui ont ces indemnités de formation, c’est pas ceux qui ont des grands moyens, donc on leur enlève encore plus, donc on les met encore plus en difficulté. Et",
-      "url": "https://lire-et-ecrire.be/Ce-petit-rien-qui-changeait-tout",
-      "image": "https://lire-et-ecrire.be/IMG/logo/siteon0.png?1582567287",
-      "source": "Lire et Écrire",
-      "price_min": 2.0,
-      "price_max": 2.0,
-      "uid": "ab794c4561144c6e",
-      "colour": "#0F8CA8",
-      "detail_checked": 4,
-      "category": "other",
-      "tags": []
-    },
-    {
       "title": "Expo TW - Collectief le 180",
       "start": "2026-12-24T09:00:00+01:00",
       "end": null,
@@ -1610,7 +1592,8 @@
       "colour": "#7B49D6",
       "detail_checked": 4,
       "category": "culture-arts",
-      "tags": []
+      "tags": [],
+      "stale": true
     },
     {
       "title": "Portia Zvavahera: Kuzviramba Mamuri",
@@ -1628,7 +1611,8 @@
       "colour": "#7B49D6",
       "detail_checked": 4,
       "category": "culture-arts",
-      "tags": []
+      "tags": [],
+      "stale": true
     },
     {
       "title": "Ali Cherri: Pray, Lips of Clay",
@@ -1646,61 +1630,8 @@
       "colour": "#7B49D6",
       "detail_checked": 4,
       "category": "culture-arts",
-      "tags": []
-    },
-    {
-      "title": "Banquet de la Street",
-      "start": "2026-12-24T12:00:00+01:00",
-      "end": "2026-12-24T15:00:00+01:00",
-      "all_day": false,
-      "location": "Place Bethléem, Place Bethléem, Bruxelles, 1060, Belgium",
-      "description": "Cette année encore, DoucheFLUX et les Gastrosophes organisent le Banquet de la Street, le jeudi 24 Décembre 2026 de 12h à 15h sur la place Bethléem à Saint-Gilles ! Tout le monde est le bienvenu, personnes avec ou sans chez-soi, avec ou sans papiers, d’ici ou d’ailleurs. L’objectif est de passer un moment convivial tou·te·s ensemble pour célébrer les fêtes de fin d’année autour d’un délicieux banquet concocté par les Gastrosophes. Le tout gratuitement! Si vous avez des questions quant au Banquet de la Street, vous pouvez les contacter : communication@doucheflux.be ­",
-      "url": "https://cbcs.be/event/banquet-de-la-street-3/",
-      "image": null,
-      "source": "CBCS (Brussels social sector agenda)",
-      "price_min": null,
-      "price_max": null,
-      "uid": "029e0c57dd91162a",
-      "colour": "#8A7500",
-      "detail_checked": 4,
-      "category": "other",
-      "tags": []
-    },
-    {
-      "title": "Le Noël d'Ernest et Célestine",
-      "start": "2026-12-24T15:00:00+01:00",
-      "end": null,
-      "all_day": false,
-      "location": "",
-      "description": "Le Noël d'Ernest et Célestine Thu 24 Dec and Fri 25 Dec Studio 5 cinema junior animation € 7,00–€ 10,50 dates dates Thu 24 Dec 15:00 tickets Fri 25 Dec 14:45 tickets",
-      "url": "https://www.flagey.be/en/agenda/le-noel-d-ernest-et-celestine-4w6x",
-      "image": null,
-      "source": "Flagey",
-      "price_min": 7.0,
-      "price_max": 10.5,
-      "uid": "16c66b142942f2fa",
-      "colour": "#1B6FE0",
-      "detail_checked": 4,
-      "category": "film-cinema",
-      "tags": []
-    },
-    {
-      "title": "Wild Horse Nine",
-      "start": "2026-12-24T16:15:00+01:00",
-      "end": null,
-      "all_day": false,
-      "location": "",
-      "description": "Wild Horse Nine Thu 24 Dec and Mon 28 Dec Studio 5 cinema new release € 7,00–€ 10,50 dates dates Thu 24 Dec 16:15 tickets Mon 28 Dec 14:00 tickets Wed 4 Nov 21:05 Past event Fri 6 Nov 18:50 Past event Sat 7 Nov 19:00 Past event Fri 13 Nov 21:25 Past event Sat 14 Nov 18:50 Past event Wed 18 Nov 19:00",
-      "url": "https://www.flagey.be/en/agenda/wild-horse-nine-8jg3",
-      "image": null,
-      "source": "Flagey",
-      "price_min": 7.0,
-      "price_max": 10.5,
-      "uid": "dc977cd9e617dada",
-      "colour": "#1B6FE0",
-      "detail_checked": 4,
-      "category": "film-cinema",
-      "tags": []
+      "tags": [],
+      "stale": true
     },
     {
       "title": "Free Affiliate 24.12 25.12.2026 Sasha Streshna: Rock Paper Scissors",
@@ -1738,7 +1669,8 @@
       "colour": "#7B49D6",
       "detail_checked": 4,
       "category": "workshops-creative",
-      "tags": []
+      "tags": [],
+      "stale": true
     },
     {
       "title": "P’tit dej. solidaire + accueil",
@@ -1792,6 +1724,24 @@
       "colour": "#8A7500",
       "detail_checked": 4,
       "category": "other",
+      "tags": []
+    },
+    {
+      "title": "Le Noël d'Ernest et Célestine",
+      "start": "2026-12-25T14:45:00+01:00",
+      "end": null,
+      "all_day": false,
+      "location": "Flagey, Flagey",
+      "description": "Le Noël d'Ernest et Célestine Fri 25 Dec 14:45 Studio 5 cinema junior animation € 7,00–€ 10,50 dates dates Fri 25 Dec 14:45 tickets Thu 24 Dec 15:00 Past event",
+      "url": "https://www.flagey.be/en/agenda/le-noel-d-ernest-et-celestine-4w6x",
+      "image": null,
+      "source": "Flagey",
+      "price_min": 7.0,
+      "price_max": 10.5,
+      "uid": "558a1f5753d0862c",
+      "colour": "#1B6FE0",
+      "detail_checked": 4,
+      "category": "film-cinema",
       "tags": []
     },
     {
@@ -1853,18 +1803,18 @@
       ]
     },
     {
-      "title": "Demain Manifestation Les Vendredis de la Palestine Vendredi 25 décembre 2026 à 18:00 Bruxelles - 1000",
+      "title": "dans 20h Manifestation Les Vendredis de la Palestine Vendredi 25 décembre 2026 à 18:00 Bruxelles - 1000",
       "start": "2026-12-25T18:00:00+01:00",
       "end": null,
       "all_day": false,
       "location": "Bruxelles, Ravensteinstraat, Bruxelles",
-      "description": "Demain Manifestation Les Vendredis de la Palestine Vendredi 25 décembre 2026 à 18:00 Bruxelles - 1000",
+      "description": "dans 20h Manifestation Les Vendredis de la Palestine Vendredi 25 décembre 2026 à 18:00 Bruxelles - 1000",
       "url": "https://protestbase.be/event/3e2ac437-da1b-4b91-8505-050dc6d1e64d",
       "image": "https://protestbase.be/og.jpg",
       "source": "Protestbase Bruxelles",
       "price_min": null,
       "price_max": null,
-      "uid": "0db297074b62e1f9",
+      "uid": "58738b18f90dd93e",
       "colour": "#E07A00",
       "detail_checked": 4,
       "category": "activism-justice",
@@ -2016,6 +1966,42 @@
       "colour": "#1B6FE0",
       "detail_checked": 4,
       "category": "other",
+      "tags": []
+    },
+    {
+      "title": "Visite thématique au Musée Old Masters 26 déc 2026 Expos Visites guidées Musées royaux des Beaux-Arts de Belgique Bruxelles - Bruxelles Ch",
+      "start": "2026-12-26T00:00:00+01:00",
+      "end": null,
+      "all_day": true,
+      "location": "Musées royaux des Beaux-Arts de Belgique, 3 Rue de la Régence, 1000 Bruxelles, Bruxelles, Belgique, Bruxelles",
+      "description": "Visite thématique au Musée Old Masters 26 déc 2026 Expos Visites guidées Musées royaux des Beaux-Arts de Belgique Bruxelles - Bruxelles Chefs-d’œuvre du Musée Old MastersVan der Weyden, Memling, Bosch, Bruegel, Rubens, van Dyck... Des Primitifs flamands aux artistes néo-classiques, découvrez les c",
+      "url": "https://www.out.be/fr/evenements/216598_visite-thematique-au-musee-old-masters.html",
+      "image": "https://www.out.be/assets/img/logo-outbe.svg",
+      "source": "Out.be",
+      "price_min": 1.0,
+      "price_max": 13.0,
+      "uid": "db2e48bf17edec7d",
+      "colour": "#8A7500",
+      "detail_checked": 4,
+      "category": "other",
+      "tags": []
+    },
+    {
+      "title": "The Nutcracker 26 déc 2026 Théatre / Spectacles Danses Forest National Forest - Bruxelles Une poupée en bois qui prend vie, un prince qui",
+      "start": "2026-12-26T00:00:00+01:00",
+      "end": null,
+      "all_day": true,
+      "location": "Forest National, Av. Victor Rousseau 208, 1190 Forest, Belgique, Forest",
+      "description": "The Nutcracker 26 déc 2026 Théatre / Spectacles Danses Forest National Forest - Bruxelles Une poupée en bois qui prend vie, un prince qui danse sous la neige et un royaume rempli de douceurs : ‘Casse-Noisette’ reste le classique incontournable de Noël. Avec la musique éclatante de Tchaïkov",
+      "url": "https://www.out.be/fr/evenements/213312_the-nutcracker.html",
+      "image": "https://www.out.be/assets/img/logo-outbe.svg",
+      "source": "Out.be",
+      "price_min": null,
+      "price_max": null,
+      "uid": "b796fb9074e7ae07",
+      "colour": "#8A7500",
+      "detail_checked": 4,
+      "category": "culture-arts",
       "tags": []
     },
     {
@@ -2349,6 +2335,24 @@
       "colour": "#8A7500",
       "detail_checked": 4,
       "category": "other",
+      "tags": []
+    },
+    {
+      "title": "Wild Horse Nine",
+      "start": "2026-12-28T14:00:00+01:00",
+      "end": null,
+      "all_day": false,
+      "location": "Flagey, Flagey",
+      "description": "Wild Horse Nine Mon 28 Dec 14:00 Studio 5 cinema new release € 7,00–€ 10,50 dates dates Mon 28 Dec 14:00 tickets Wed 4 Nov 21:05 Past event Fri 6 Nov 18:50 Past event Sat 7 Nov 19:00 Past event Fri 13 Nov 21:25 Past event Sat 14 Nov 18:50 Past event Wed 18 Nov 19:00 Past event Sat 28 Nov 16:45 Past",
+      "url": "https://www.flagey.be/en/agenda/wild-horse-nine-8jg3",
+      "image": null,
+      "source": "Flagey",
+      "price_min": 7.0,
+      "price_max": 10.5,
+      "uid": "3e21bca23a644a91",
+      "colour": "#1B6FE0",
+      "detail_checked": 4,
+      "category": "film-cinema",
       "tags": []
     },
     {
@@ -2800,6 +2804,24 @@
       "tags": []
     },
     {
+      "title": "MORRISSEY 31 déc 2026 Concerts Pop / Rock / Pop-Rock Forest National Forest - Bruxelles Le soir du Nouvel An, Morrissey se produira à Fore",
+      "start": "2026-12-31T00:00:00+01:00",
+      "end": null,
+      "all_day": true,
+      "location": "Forest National, Av. Victor Rousseau 208, 1190 Forest, Belgique, Forest",
+      "description": "MORRISSEY 31 déc 2026 Concerts Pop / Rock / Pop-Rock Forest National Forest - Bruxelles Le soir du Nouvel An, Morrissey se produira à Forest National à Bruxelles avec un concept de soirée complète. Connu comme le frontman de The Smiths, il est une figure majeure de la pop alternative et",
+      "url": "https://www.out.be/fr/evenements/208562_morrissey.html",
+      "image": "https://www.out.be/assets/img/logo-outbe.svg",
+      "source": "Out.be",
+      "price_min": 20.99,
+      "price_max": 27.99,
+      "uid": "14c97952acf6de69",
+      "colour": "#8A7500",
+      "detail_checked": 4,
+      "category": "music",
+      "tags": []
+    },
+    {
       "title": "Appel à candidatures",
       "start": "2026-12-31T23:00:00+01:00",
       "end": "2026-12-31T23:55:00+01:00",
@@ -2895,7 +2917,8 @@
       "category": "other",
       "tags": [
         "evening"
-      ]
+      ],
+      "stale": true
     },
     {
       "title": "Conversation Exchange - All languages are welcome",
@@ -2990,7 +3013,8 @@
       "colour": "#7B49D6",
       "detail_checked": 4,
       "category": "sport-wellbeing",
-      "tags": []
+      "tags": [],
+      "stale": true
     },
     {
       "title": "Atelier créatif : Roue des constellations",
@@ -3008,7 +3032,8 @@
       "colour": "#7B49D6",
       "detail_checked": 4,
       "category": "workshops-creative",
-      "tags": []
+      "tags": [],
+      "stale": true
     },
     {
       "title": "mercredi 6 janvier 2027 Manifestation Weekly Protest Bourse Brussels Mercredi 6 janvier 2027 à 18:00 Bruxelles - 1000",
@@ -3122,7 +3147,8 @@
       "category": "sport-wellbeing",
       "tags": [
         "evening"
-      ]
+      ],
+      "stale": true
     },
     {
       "title": "Tai chi avondcursus 2",
@@ -3142,7 +3168,8 @@
       "category": "sport-wellbeing",
       "tags": [
         "evening"
-      ]
+      ],
+      "stale": true
     },
     {
       "title": "Yoga en meditatie",
@@ -3162,7 +3189,8 @@
       "category": "sport-wellbeing",
       "tags": [
         "evening"
-      ]
+      ],
+      "stale": true
     },
     {
       "title": "Barber Shop Chronicles",
@@ -3241,7 +3269,8 @@
       "colour": "#7B49D6",
       "detail_checked": 4,
       "category": "sport-wellbeing",
-      "tags": []
+      "tags": [],
+      "stale": true
     },
     {
       "title": "Open Coworking Day: Join and Cowork on Your Projects",
@@ -3277,7 +3306,8 @@
       "colour": "#7B49D6",
       "detail_checked": 4,
       "category": "sport-wellbeing",
-      "tags": []
+      "tags": [],
+      "stale": true
     },
     {
       "title": "Yoga",
@@ -3295,7 +3325,8 @@
       "colour": "#7B49D6",
       "detail_checked": 4,
       "category": "sport-wellbeing",
-      "tags": []
+      "tags": [],
+      "stale": true
     },
     {
       "title": "🌟EuroMeet: Connecting with International Friends in Brussels Every Friday🍻🎉",
@@ -3374,7 +3405,8 @@
       "category": "music",
       "tags": [
         "evening"
-      ]
+      ],
+      "stale": true
     },
     {
       "title": "09 janvier 2027 #Débats & projections +",
@@ -3410,7 +3442,8 @@
       "colour": "#7B49D6",
       "detail_checked": 4,
       "category": "workshops-creative",
-      "tags": []
+      "tags": [],
+      "stale": true
     },
     {
       "title": "Café bébé (Bib Vorst)",
@@ -3428,7 +3461,8 @@
       "colour": "#7B49D6",
       "detail_checked": 4,
       "category": "other",
-      "tags": []
+      "tags": [],
+      "stale": true
     },
     {
       "title": "Sunday Electronics Workshop 040",
@@ -3487,7 +3521,8 @@
       "category": "workshops-creative",
       "tags": [
         "late-night"
-      ]
+      ],
+      "stale": true
     },
     {
       "title": "Financité Talk #72 : Le cash, les banques et l'inclusion financière... Où en sommes-nous?",
@@ -3701,7 +3736,8 @@
       "colour": "#7B49D6",
       "detail_checked": 4,
       "category": "workshops-creative",
-      "tags": []
+      "tags": [],
+      "stale": true
     },
     {
       "title": "Ciné Kadé - Casper en Emma gaan op wintersport (3+)",
@@ -3719,7 +3755,8 @@
       "colour": "#7B49D6",
       "detail_checked": 4,
       "category": "film-cinema",
-      "tags": []
+      "tags": [],
+      "stale": true
     },
     {
       "title": "Atelier créatif : Cartes brodées",
@@ -3739,7 +3776,8 @@
       "category": "workshops-creative",
       "tags": [
         "evening"
-      ]
+      ],
+      "stale": true
     },
     {
       "title": "mercredi 13 janvier 2027 Manifestation Weekly Protest Bourse Brussels Mercredi 13 janvier 2027 à 18:00 Bruxelles - 1000",
@@ -3779,7 +3817,8 @@
       "category": "other",
       "tags": [
         "evening"
-      ]
+      ],
+      "stale": true
     },
     {
       "title": "Écouter Pause general jeu 14 janv '27 AB Club Joe Yorke + Mad Codiouf Maître du dub, chanteur et compositeur britannique, inspiré par le pos",
@@ -4194,7 +4233,8 @@
       "colour": "#7B49D6",
       "detail_checked": 4,
       "category": "other",
-      "tags": []
+      "tags": [],
+      "stale": true
     },
     {
       "title": "ForEST’OYONS 2027 !",
@@ -4212,7 +4252,8 @@
       "colour": "#7B49D6",
       "detail_checked": 4,
       "category": "other",
-      "tags": []
+      "tags": [],
+      "stale": true
     },
     {
       "title": "samedi 16 janvier 2027 Apprendre Le droit à la ville - quand les quartiers populaires s’organisent Samedi 16 janvier 2027 à 16:00 Anderlecht",
@@ -4270,7 +4311,8 @@
       "category": "music",
       "tags": [
         "evening"
-      ]
+      ],
+      "stale": true
     },
     {
       "title": "samedi 16 janvier 2027 Soutien Queer tribes Samedi 16 janvier 2027 à 22:00 Bruxelles - 1000",
