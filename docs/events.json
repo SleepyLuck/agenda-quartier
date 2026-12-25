@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-25T13:02:58.147330+01:00",
+  "generated": "2026-12-25T22:12:21.643244+01:00",
   "timezone": "Europe/Brussels",
   "sources": [
     {
@@ -61,9 +61,9 @@
       "url": "https://goudblommekeinpapier.be/agenda/",
       "colour": "#0F8CA8",
       "count": 2,
-      "method": "none",
-      "stale": true,
-      "last_ok": "2026-12-24"
+      "method": "wordpress",
+      "stale": false,
+      "last_ok": "2026-12-25"
     },
     {
       "name": "Le Poche",
@@ -97,18 +97,18 @@
       "url": "https://www.lebrass.be/",
       "colour": "#00937A",
       "count": 4,
-      "method": "none",
-      "stale": true,
-      "last_ok": "2026-12-24"
+      "method": "recipe",
+      "stale": false,
+      "last_ok": "2026-12-25"
     },
     {
       "name": "WIELS",
       "url": "https://wiels.org/en/events",
       "colour": "#E07A00",
       "count": 5,
-      "method": "none",
-      "stale": true,
-      "last_ok": "2026-12-24"
+      "method": "browser",
+      "stale": false,
+      "last_ok": "2026-12-25"
     },
     {
       "name": "Maison Poème",
@@ -151,7 +151,7 @@
       "url": "https://www.senghor.be/agenda/",
       "colour": "#E8336D",
       "count": 6,
-      "method": "browser",
+      "method": "none",
       "stale": true,
       "last_ok": "2026-10-03"
     },
@@ -160,9 +160,9 @@
       "url": "https://www.flagey.be/agenda",
       "colour": "#1B6FE0",
       "count": 18,
-      "method": "none",
-      "stale": true,
-      "last_ok": "2026-12-24"
+      "method": "recipe",
+      "stale": false,
+      "last_ok": "2026-12-25"
     },
     {
       "name": "BOZAR",
@@ -321,7 +321,7 @@
       "name": "Protestbase Bruxelles",
       "url": "https://protestbase.be/manifestations/bruxelles",
       "colour": "#E07A00",
-      "count": 12,
+      "count": 11,
       "method": "recipe",
       "stale": false,
       "last_ok": "2026-12-25"
@@ -412,9 +412,9 @@
       "url": "https://www.brocantes1060.be/",
       "colour": "#C0392B",
       "count": 1,
-      "method": "none",
-      "stale": true,
-      "last_ok": "2026-12-24"
+      "method": "recipe",
+      "stale": false,
+      "last_ok": "2026-12-25"
     },
     {
       "name": "Lire et Écrire",
@@ -501,7 +501,7 @@
       "name": "Out.be",
       "url": "https://www.out.be/fr/",
       "colour": "#8A7500",
-      "count": 2,
+      "count": 3,
       "method": "recipe",
       "stale": false,
       "last_ok": "2026-12-25"
@@ -574,7 +574,7 @@
       "url": "https://klimaatcoalitie-coalitionclimat.be/events/?ical=1",
       "colour": "#8A7500",
       "count": 0,
-      "method": "none",
+      "method": "ics",
       "stale": true,
       "last_ok": "2026-11-27"
     },
@@ -852,7 +852,7 @@
       "carried": 0,
       "stale": true,
       "error_class": "billing",
-      "note": "browser: 401 Unauthorized: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiNQAMsQq92CkdXpsyofB\"}"
+      "note": "browser: 401 Unauthorized: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiP7xMFm2CLKhkjChbmA9\"}"
     },
     {
       "source": "La Tricoterie",
@@ -896,13 +896,13 @@
     },
     {
       "source": "Goudblommeke in Papier",
-      "method": "none",
-      "found": 0,
-      "kept": 0,
-      "carried": 2,
-      "stale": true,
-      "error_class": "billing",
-      "note": "llm: skipped (billing failure earlier this run)"
+      "method": "wordpress",
+      "found": 2,
+      "kept": 2,
+      "carried": 0,
+      "stale": false,
+      "error_class": "",
+      "note": ""
     },
     {
       "source": "Le Poche",
@@ -936,23 +936,23 @@
     },
     {
       "source": "BRASS",
-      "method": "none",
-      "found": 0,
-      "kept": 0,
-      "carried": 4,
-      "stale": true,
-      "error_class": "billing",
-      "note": "llm: skipped (billing failure earlier this run)"
+      "method": "recipe",
+      "found": 4,
+      "kept": 4,
+      "carried": 0,
+      "stale": false,
+      "error_class": "",
+      "note": ""
     },
     {
       "source": "WIELS",
-      "method": "none",
-      "found": 0,
-      "kept": 0,
-      "carried": 5,
-      "stale": true,
-      "error_class": "billing",
-      "note": "browser: jsonld/recipe empty, llm skipped (billing failure earlier this run)"
+      "method": "browser",
+      "found": 8,
+      "kept": 5,
+      "carried": 0,
+      "stale": false,
+      "error_class": "",
+      "note": ""
     },
     {
       "source": "Maison Poème",
@@ -996,23 +996,23 @@
     },
     {
       "source": "Le Senghor",
-      "method": "browser",
-      "found": 9,
-      "kept": 0,
-      "carried": 6,
-      "stale": true,
-      "error_class": "",
-      "note": ""
-    },
-    {
-      "source": "Flagey",
       "method": "none",
       "found": 0,
       "kept": 0,
-      "carried": 18,
+      "carried": 6,
       "stale": true,
       "error_class": "billing",
-      "note": "llm: skipped (billing failure earlier this run)"
+      "note": "browser: jsonld/recipe empty, llm skipped (billing failure earlier this run)"
+    },
+    {
+      "source": "Flagey",
+      "method": "recipe",
+      "found": 18,
+      "kept": 18,
+      "carried": 0,
+      "stale": false,
+      "error_class": "",
+      "note": ""
     },
     {
       "source": "BOZAR",
@@ -1188,7 +1188,7 @@
       "source": "Protestbase Bruxelles",
       "method": "recipe",
       "found": 12,
-      "kept": 12,
+      "kept": 11,
       "carried": 0,
       "stale": false,
       "error_class": "",
@@ -1286,13 +1286,13 @@
     },
     {
       "source": "Brocantes 1060 (Saint-Gilles)",
-      "method": "none",
-      "found": 0,
-      "kept": 0,
-      "carried": 1,
-      "stale": true,
-      "error_class": "billing",
-      "note": "llm: skipped (billing failure earlier this run)"
+      "method": "recipe",
+      "found": 10,
+      "kept": 1,
+      "carried": 0,
+      "stale": false,
+      "error_class": "",
+      "note": ""
     },
     {
       "source": "Lire et Écrire",
@@ -1321,8 +1321,8 @@
       "kept": 0,
       "carried": 0,
       "stale": false,
-      "error_class": "site",
-      "note": "ics: ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+      "error_class": "parse",
+      "note": "ics: nothing found"
     },
     {
       "source": "Saint-Gilles Culture (agenda)",
@@ -1388,7 +1388,7 @@
       "source": "Out.be",
       "method": "recipe",
       "found": 9,
-      "kept": 2,
+      "kept": 3,
       "carried": 0,
       "stale": false,
       "error_class": "",
@@ -1466,13 +1466,13 @@
     },
     {
       "source": "Klimaatcoalitie (Climate Coalition Belgium)",
-      "method": "none",
-      "found": 0,
+      "method": "ics",
+      "found": 2,
       "kept": 0,
       "carried": 0,
       "stale": true,
-      "error_class": "parse",
-      "note": "ics: nothing found"
+      "error_class": "",
+      "note": ""
     },
     {
       "source": "Hackerspace Brussels (HSBXL)",
@@ -1577,6 +1577,26 @@
   ],
   "events": [
     {
+      "title": "Free Affiliate 25.12 25.12.2026 Sasha Streshna: Rock Paper Scissors",
+      "start": "2026-12-25T00:00:00+01:00",
+      "end": null,
+      "all_day": true,
+      "location": "",
+      "description": "Free Affiliate 25.12 25.12.2026 Sasha Streshna: Rock Paper Scissors",
+      "url": "https://wiels.org/en/events/sasha-streshna-rock-paper-scissors",
+      "image": "https://wiels.org/actions/assets/generate-transform?transformId=7",
+      "source": "WIELS",
+      "price_min": 0.0,
+      "price_max": 12.0,
+      "uid": "4681b67299470f15",
+      "colour": "#E07A00",
+      "detail_checked": 4,
+      "category": "other",
+      "tags": [
+        "free"
+      ]
+    },
+    {
       "title": "Morning Routine avec Rosas",
       "start": "2026-12-25T09:00:00+01:00",
       "end": null,
@@ -1665,147 +1685,6 @@
       "detail_checked": 4,
       "category": "culture-arts",
       "tags": []
-    },
-    {
-      "title": "Le Noël d'Ernest et Célestine",
-      "start": "2026-12-25T14:45:00+01:00",
-      "end": null,
-      "all_day": false,
-      "location": "Flagey, Flagey",
-      "description": "Le Noël d'Ernest et Célestine Fri 25 Dec 14:45 Studio 5 cinema junior animation € 7,00–€ 10,50 dates dates Fri 25 Dec 14:45 tickets Thu 24 Dec 15:00 Past event",
-      "url": "https://www.flagey.be/en/agenda/le-noel-d-ernest-et-celestine-4w6x",
-      "image": null,
-      "source": "Flagey",
-      "price_min": 7.0,
-      "price_max": 10.5,
-      "uid": "558a1f5753d0862c",
-      "colour": "#1B6FE0",
-      "detail_checked": 4,
-      "category": "film-cinema",
-      "tags": [],
-      "stale": true
-    },
-    {
-      "title": "Free Affiliate 24.12 25.12.2026 Sasha Streshna: Rock Paper Scissors",
-      "start": "2026-12-25T16:00:00+01:00",
-      "end": null,
-      "all_day": false,
-      "location": "",
-      "description": "Free Affiliate 24.12 25.12.2026 Sasha Streshna: Rock Paper Scissors",
-      "url": "https://wiels.org/en/events/sasha-streshna-rock-paper-scissors",
-      "image": "https://wiels.org/actions/assets/generate-transform?transformId=7",
-      "source": "WIELS",
-      "price_min": 0.0,
-      "price_max": 12.0,
-      "uid": "19b84a9976642392",
-      "colour": "#E07A00",
-      "detail_checked": 4,
-      "category": "other",
-      "tags": [
-        "free"
-      ],
-      "stale": true
-    },
-    {
-      "title": "Dirty Dancing",
-      "start": "2026-12-25T16:00:00+01:00",
-      "end": null,
-      "all_day": false,
-      "location": "",
-      "description": "Dirty Dancing Fri 25 Dec 16:00 Studio 5 cinema cinema classics special screening € 7,00–€ 10,50 dates dates Fri 25 Dec 16:00 tickets Thu 17 Dec 21:00 Past event Le ciné club des Sous-Entendu·e·s",
-      "url": "https://www.flagey.be/en/agenda/dirty-dancing-nt7m",
-      "image": null,
-      "source": "Flagey",
-      "price_min": 7.0,
-      "price_max": 10.5,
-      "uid": "855e3af99f1c545e",
-      "colour": "#1B6FE0",
-      "detail_checked": 4,
-      "category": "film-cinema",
-      "tags": [],
-      "stale": true
-    },
-    {
-      "title": "Visites de la Brasserie de l'Ermitage",
-      "start": "2026-12-25T17:00:00+01:00",
-      "end": null,
-      "all_day": false,
-      "location": "",
-      "description": "25 Visites de la Brasserie de l'Ermitage",
-      "url": "https://anderlecht.be/fr/agenda/visites-de-la-brasserie-de-l-ermitage",
-      "image": null,
-      "source": "Anderlecht (commune agenda)",
-      "price_min": null,
-      "price_max": null,
-      "uid": "7c619ec8ccdcebd7",
-      "colour": "#8A7500",
-      "detail_checked": 4,
-      "category": "food-drink",
-      "tags": [
-        "evening"
-      ]
-    },
-    {
-      "title": "Le Faux Soir",
-      "start": "2026-12-25T18:00:00+01:00",
-      "end": null,
-      "all_day": false,
-      "location": "",
-      "description": "Le Faux Soir Fri 25 Dec - Wed 6 Jan Studio 5 cinema new release € 7,00–€ 10,50 dates dates Fri 25 Dec 18:00 tickets Mon 28 Dec 16:15 tickets Wed 6 Jan 16:20 tickets Wed 2 Dec 16:30 Past event Fri 4 Dec 18:50 Past event Fri 11 Dec 18:45 Past event Thu 17 Dec 16:15 Past event Sat 19 Dec 18:35 Past eve",
-      "url": "https://www.flagey.be/en/agenda/le-faux-soir-lzkh",
-      "image": null,
-      "source": "Flagey",
-      "price_min": 7.0,
-      "price_max": 10.5,
-      "uid": "613b4e3180aa1f21",
-      "colour": "#1B6FE0",
-      "detail_checked": 4,
-      "category": "film-cinema",
-      "tags": [
-        "evening"
-      ],
-      "stale": true
-    },
-    {
-      "title": "dans 5h Manifestation Les Vendredis de la Palestine Vendredi 25 décembre 2026 à 18:00 Bruxelles - 1000",
-      "start": "2026-12-25T18:00:00+01:00",
-      "end": null,
-      "all_day": false,
-      "location": "Bruxelles, Ravensteinstraat, Bruxelles",
-      "description": "dans 5h Manifestation Les Vendredis de la Palestine Vendredi 25 décembre 2026 à 18:00 Bruxelles - 1000",
-      "url": "https://protestbase.be/event/3e2ac437-da1b-4b91-8505-050dc6d1e64d",
-      "image": "https://protestbase.be/og.jpg",
-      "source": "Protestbase Bruxelles",
-      "price_min": null,
-      "price_max": null,
-      "uid": "b1266cf96d3cc73e",
-      "colour": "#E07A00",
-      "detail_checked": 4,
-      "category": "activism-justice",
-      "tags": [
-        "evening"
-      ]
-    },
-    {
-      "title": "La Gradiva",
-      "start": "2026-12-25T20:30:00+01:00",
-      "end": null,
-      "all_day": false,
-      "location": "Flagey, Flagey",
-      "description": "La Gradiva Fri 25 Dec and Fri 1 Jan Studio 5 cinema € 7,00–€ 10,50 dates dates Fri 25 Dec 20:30 tickets Fri 1 Jan 17:45 tickets Wed 28 Oct 20:15 Past event Fri 30 Oct 20:30 Past event Sun 1 Nov 16:00 Past event Thu 5 Nov 21:05 Past event Sun 8 Nov 15:45 Past event Fri 13 Nov 18:45 Past event Sun 15",
-      "url": "https://www.flagey.be/en/agenda/la-gradiva-mbb1",
-      "image": null,
-      "source": "Flagey",
-      "price_min": 7.0,
-      "price_max": 10.5,
-      "uid": "0ad9a04039d35e27",
-      "colour": "#1B6FE0",
-      "detail_checked": 4,
-      "category": "film-cinema",
-      "tags": [
-        "evening"
-      ],
-      "stale": true
     },
     {
       "title": "Festival Noël au Théâtre 2026 samedi 26 déc. mercredi 30 déc.",
@@ -1954,6 +1833,24 @@
       ]
     },
     {
+      "title": "The Nutcracker 26 déc 2026 Théatre / Spectacles Danses Forest National Forest - Bruxelles Une poupée en bois qui prend vie, un prince qui",
+      "start": "2026-12-26T00:00:00+01:00",
+      "end": null,
+      "all_day": true,
+      "location": "Forest National, Av. Victor Rousseau 208, 1190 Forest, Belgique, Forest",
+      "description": "The Nutcracker 26 déc 2026 Théatre / Spectacles Danses Forest National Forest - Bruxelles Une poupée en bois qui prend vie, un prince qui danse sous la neige et un royaume rempli de douceurs : ‘Casse-Noisette’ reste le classique incontournable de Noël. Avec la musique éclatante de Tchaïkov",
+      "url": "https://www.out.be/fr/evenements/213312_the-nutcracker.html",
+      "image": "https://www.out.be/assets/img/logo-outbe.svg",
+      "source": "Out.be",
+      "price_min": null,
+      "price_max": null,
+      "uid": "b796fb9074e7ae07",
+      "colour": "#8A7500",
+      "detail_checked": 4,
+      "category": "culture-arts",
+      "tags": []
+    },
+    {
       "title": "Visite des Musées Maison d'Erasme & Béguinage",
       "start": "2026-12-26T11:00:00+01:00",
       "end": null,
@@ -2023,8 +1920,7 @@
       "colour": "#1B6FE0",
       "detail_checked": 4,
       "category": "film-cinema",
-      "tags": [],
-      "stale": true
+      "tags": []
     },
     {
       "title": "Visites de la Brasserie de l'Ermitage",
@@ -2060,8 +1956,7 @@
       "colour": "#1B6FE0",
       "detail_checked": 4,
       "category": "film-cinema",
-      "tags": [],
-      "stale": true
+      "tags": []
     },
     {
       "title": "A 'Soir' Full of Joy",
@@ -2081,8 +1976,7 @@
       "category": "film-cinema",
       "tags": [
         "evening"
-      ],
-      "stale": true
+      ]
     },
     {
       "title": "Fjord",
@@ -2102,8 +1996,7 @@
       "category": "film-cinema",
       "tags": [
         "evening"
-      ],
-      "stale": true
+      ]
     },
     {
       "title": "December 27",
@@ -2175,8 +2068,7 @@
       "colour": "#1B6FE0",
       "detail_checked": 4,
       "category": "film-cinema",
-      "tags": [],
-      "stale": true
+      "tags": []
     },
     {
       "title": "A Fox Under A Pink Moon",
@@ -2254,6 +2146,44 @@
       "tags": []
     },
     {
+      "title": "Keur Mame Boye • TOF Théâtre 28 déc 2026 Théatre / Spectacles Marionnettes Théâtre National Wallonie-Bruxelles Bruxelles - Bruxelles La bo",
+      "start": "2026-12-28T00:00:00+01:00",
+      "end": null,
+      "all_day": true,
+      "location": "Théâtre National, Boulevard Emile Jacqmain, 111-115, 1000 Bruxelles, Bruxelles, Belgique, Bruxelles",
+      "description": "Keur Mame Boye • TOF Théâtre 28 déc 2026 Théatre / Spectacles Marionnettes Théâtre National Wallonie-Bruxelles Bruxelles - Bruxelles La boutique de Mame Boye ou l’école de la vie.La vieille marchande nous convie devant son échoppe. Là, avec l’aide de son comparse Pap’Ouille, une bonne dose d’humou",
+      "url": "https://www.out.be/fr/evenements/225751_keur-mame-boye-tof-theatre.html",
+      "image": "https://www.out.be/assets/img/logo-outbe.svg",
+      "source": "Out.be",
+      "price_min": null,
+      "price_max": null,
+      "uid": "71ec4a207af8f4bb",
+      "colour": "#8A7500",
+      "detail_checked": 4,
+      "category": "culture-arts",
+      "tags": []
+    },
+    {
+      "title": "Régis, le Régisseur • Iceberg Company 28 déc 2026 Théatre / Spectacles Théâtre National Wallonie-Bruxelles Bruxelles - Bruxelles Un régiss",
+      "start": "2026-12-28T19:30:00+01:00",
+      "end": null,
+      "all_day": false,
+      "location": "Théâtre National, Boulevard Emile Jacqmain, 111-115, 1000 Bruxelles, Bruxelles, Belgique, Bruxelles",
+      "description": "Régis, le Régisseur • Iceberg Company 28 déc 2026 Théatre / Spectacles Théâtre National Wallonie-Bruxelles Bruxelles - Bruxelles Un régisseur, un rocher et une flaque d’eau deviennent les héros d’une fiction qui fait vaciller les règles du théâtre.Quelque part, dans un théâtre, Régis, régisseur, d",
+      "url": "https://www.out.be/fr/evenements/225750_regis-le-regisseur-iceberg-company.html",
+      "image": "https://www.out.be/assets/img/logo-outbe.svg",
+      "source": "Out.be",
+      "price_min": 20.0,
+      "price_max": 20.0,
+      "uid": "dba87d4d1a7928f4",
+      "colour": "#8A7500",
+      "detail_checked": 4,
+      "category": "culture-arts",
+      "tags": [
+        "evening"
+      ]
+    },
+    {
       "title": "Formation d’aide-ménagèr.e Titres services",
       "start": "2026-12-28T10:00:00+01:00",
       "end": null,
@@ -2287,8 +2217,7 @@
       "colour": "#1B6FE0",
       "detail_checked": 4,
       "category": "film-cinema",
-      "tags": [],
-      "stale": true
+      "tags": []
     },
     {
       "title": "Zootopie 2",
@@ -2324,6 +2253,24 @@
       "colour": "#7B49D6",
       "detail_checked": 4,
       "category": "other",
+      "tags": []
+    },
+    {
+      "title": "Le Faux Soir",
+      "start": "2026-12-28T16:15:00+01:00",
+      "end": null,
+      "all_day": false,
+      "location": "Flagey, Flagey",
+      "description": "Le Faux Soir Mon 28 Dec and Wed 6 Jan Studio 5 cinema new release € 7,00–€ 10,50 dates dates Mon 28 Dec 16:15 tickets Wed 6 Jan 16:20 tickets Wed 2 Dec 16:30 Past event Fri 4 Dec 18:50 Past event Fri 11 Dec 18:45 Past event Thu 17 Dec 16:15 Past event Sat 19 Dec 18:35 Past event Fri 25 Dec 18:00 Pas",
+      "url": "https://www.flagey.be/en/agenda/le-faux-soir-lzkh",
+      "image": null,
+      "source": "Flagey",
+      "price_min": 7.0,
+      "price_max": 10.5,
+      "uid": "337691a5ecf16e56",
+      "colour": "#1B6FE0",
+      "detail_checked": 4,
+      "category": "film-cinema",
       "tags": []
     },
     {
@@ -2384,8 +2331,7 @@
       "category": "film-cinema",
       "tags": [
         "evening"
-      ],
-      "stale": true
+      ]
     },
     {
       "title": "17h-19h paniers « bio » Ferme de Nadir",
@@ -2419,24 +2365,6 @@
       "price_max": 12.0,
       "uid": "53fcc7e2cf7246e7",
       "colour": "#7B49D6",
-      "detail_checked": 4,
-      "category": "culture-arts",
-      "tags": []
-    },
-    {
-      "title": "Opéra Punk • Brut Movement 29 déc 30 déc Théatre / Spectacles Performances Théâtre National Wallonie-Bruxelles Bruxelles - Bruxelles L’éne",
-      "start": "2026-12-29T00:00:00+01:00",
-      "end": null,
-      "all_day": true,
-      "location": "Théâtre National, Boulevard Emile Jacqmain, 111-115, 1000 Bruxelles, Bruxelles, Belgique, Bruxelles",
-      "description": "Opéra Punk • Brut Movement 29 déc 30 déc Théatre / Spectacles Performances Théâtre National Wallonie-Bruxelles Bruxelles - Bruxelles L’énergie est explosive, communicative. Opéra Punk est un voyage chorégraphique, où les mouvements évoquent et interpellent.Nous sommes dans les coulisses d’une comé",
-      "url": "https://www.out.be/fr/evenements/225752_opera-punk-brut-movement.html",
-      "image": "https://www.out.be/assets/img/logo-outbe.svg",
-      "source": "Out.be",
-      "price_min": null,
-      "price_max": null,
-      "uid": "7b36e99ed6debf2c",
-      "colour": "#8A7500",
       "detail_checked": 4,
       "category": "culture-arts",
       "tags": []
@@ -2496,6 +2424,24 @@
       "tags": []
     },
     {
+      "title": "Go Away Sorrow of the World - Robbert&Frank Frank&Robbert",
+      "start": "2026-12-29T11:00:00+01:00",
+      "end": null,
+      "all_day": false,
+      "location": "",
+      "description": "29 Go Away Sorrow of the World - Robbert&Frank Frank&Robbert",
+      "url": "https://anderlecht.be/fr/agenda/go-away-sorrow-world-robbertfrank-frankrobbert",
+      "image": null,
+      "source": "Anderlecht (commune agenda)",
+      "price_min": null,
+      "price_max": null,
+      "uid": "693e584040e1cd8f",
+      "colour": "#8A7500",
+      "detail_checked": 4,
+      "category": "other",
+      "tags": []
+    },
+    {
       "title": "The Lost City of Z",
       "start": "2026-12-29T15:45:00+01:00",
       "end": null,
@@ -2511,8 +2457,7 @@
       "colour": "#1B6FE0",
       "detail_checked": 4,
       "category": "film-cinema",
-      "tags": [],
-      "stale": true
+      "tags": []
     },
     {
       "title": "Gathering: Against colonialism, fascism, wars and genocides!",
@@ -2596,8 +2541,7 @@
       "category": "film-cinema",
       "tags": [
         "evening"
-      ],
-      "stale": true
+      ]
     },
     {
       "title": "TechTuesday 867",
@@ -2637,8 +2581,7 @@
       "category": "film-cinema",
       "tags": [
         "evening"
-      ],
-      "stale": true
+      ]
     },
     {
       "title": "Festival Noël au Théâtre 2026 26 – 30.12.2026",
@@ -2674,8 +2617,7 @@
       "colour": "#1B6FE0",
       "detail_checked": 4,
       "category": "film-cinema",
-      "tags": [],
-      "stale": true
+      "tags": []
     },
     {
       "title": "Lucy Lost",
@@ -2693,8 +2635,7 @@
       "colour": "#1B6FE0",
       "detail_checked": 4,
       "category": "film-cinema",
-      "tags": [],
-      "stale": true
+      "tags": []
     },
     {
       "title": "Gathering: Back to la Bourse for Palestine!",
@@ -2738,8 +2679,7 @@
       "category": "film-cinema",
       "tags": [
         "evening"
-      ],
-      "stale": true
+      ]
     },
     {
       "title": "dans 5 jours Manifestation Weekly Protest Bourse Brussels Mercredi 30 décembre 2026 à 18:00 Bruxelles - 1000",
@@ -2779,8 +2719,7 @@
       "category": "film-cinema",
       "tags": [
         "evening"
-      ],
-      "stale": true
+      ]
     },
     {
       "title": "Fuse presents: NYE w/ Len Faki & Steffi",
@@ -2801,24 +2740,6 @@
       "tags": []
     },
     {
-      "title": "MORRISSEY 31 déc 2026 Concerts Pop / Rock / Pop-Rock Forest National Forest - Bruxelles Le soir du Nouvel An, Morrissey se produira à Fore",
-      "start": "2026-12-31T00:00:00+01:00",
-      "end": null,
-      "all_day": true,
-      "location": "Forest National, Av. Victor Rousseau 208, 1190 Forest, Belgique, Forest",
-      "description": "MORRISSEY 31 déc 2026 Concerts Pop / Rock / Pop-Rock Forest National Forest - Bruxelles Le soir du Nouvel An, Morrissey se produira à Forest National à Bruxelles avec un concept de soirée complète. Connu comme le frontman de The Smiths, il est une figure majeure de la pop alternative et",
-      "url": "https://www.out.be/fr/evenements/208562_morrissey.html",
-      "image": "https://www.out.be/assets/img/logo-outbe.svg",
-      "source": "Out.be",
-      "price_min": 20.99,
-      "price_max": 27.99,
-      "uid": "14c97952acf6de69",
-      "colour": "#8A7500",
-      "detail_checked": 4,
-      "category": "music",
-      "tags": []
-    },
-    {
       "title": "Appel à candidatures",
       "start": "2026-12-31T23:00:00+01:00",
       "end": "2026-12-31T23:55:00+01:00",
@@ -2836,6 +2757,44 @@
       "tags": [
         "late-night"
       ]
+    },
+    {
+      "title": "La Gradiva",
+      "start": "2027-01-01T17:45:00+01:00",
+      "end": null,
+      "all_day": false,
+      "location": "Flagey, Flagey",
+      "description": "La Gradiva Fri 1 Jan 17:45 Studio 5 cinema € 7,00–€ 10,50 dates dates Fri 1 Jan 17:45 tickets Wed 28 Oct 20:15 Past event Fri 30 Oct 20:30 Past event Sun 1 Nov 16:00 Past event Thu 5 Nov 21:05 Past event Sun 8 Nov 15:45 Past event Fri 13 Nov 18:45 Past event Sun 15 Nov 18:15 Past event Sat 21 Nov 15",
+      "url": "https://www.flagey.be/en/agenda/la-gradiva-mbb1",
+      "image": null,
+      "source": "Flagey",
+      "price_min": 7.0,
+      "price_max": 10.5,
+      "uid": "c8610f71e9939690",
+      "colour": "#1B6FE0",
+      "detail_checked": 4,
+      "category": "film-cinema",
+      "tags": [
+        "evening"
+      ]
+    },
+    {
+      "title": "Twin Peaks S02",
+      "start": "2027-01-03T14:00:00+01:00",
+      "end": null,
+      "all_day": false,
+      "location": "Flagey, Flagey",
+      "description": "Twin Peaks S02 Sun 3 Jan 14:00 Studio 5 cinema special screening Tickets Normal € 30,00 -12 € 25,00 -26 € 25,00 65+ € 25,00 € 25,00–€ 30,00 last tickets",
+      "url": "https://www.flagey.be/en/agenda/twin-peaks-s02-nt76",
+      "image": null,
+      "source": "Flagey",
+      "price_min": 12.0,
+      "price_max": 30.0,
+      "uid": "d8ad310361c01fea",
+      "colour": "#1B6FE0",
+      "detail_checked": 4,
+      "category": "film-cinema",
+      "tags": []
     },
     {
       "title": "The Drama",
@@ -3045,6 +3004,26 @@
       "colour": "#E07A00",
       "detail_checked": 4,
       "category": "activism-justice",
+      "tags": [
+        "evening"
+      ]
+    },
+    {
+      "title": "Werewulf",
+      "start": "2027-01-06T18:50:00+01:00",
+      "end": null,
+      "all_day": false,
+      "location": "Flagey, Flagey",
+      "description": "Werewulf Wed 6 Jan - Fri 22 Jan Studio 5 cinema new release € 7,00–€ 10,50 dates dates Wed 6 Jan 18:50 tickets Fri 8 Jan 18:45 tickets Sat 9 Jan 21:00 tickets Fri 15 Jan 18:40 tickets Sat 16 Jan 21:30 tickets Thu 21 Jan 17:00 tickets Fri 22 Jan 21:10 tickets",
+      "url": "https://www.flagey.be/en/agenda/werewulf-691r",
+      "image": null,
+      "source": "Flagey",
+      "price_min": 7.0,
+      "price_max": 10.5,
+      "uid": "842ac25b650265eb",
+      "colour": "#1B6FE0",
+      "detail_checked": 4,
+      "category": "film-cinema",
       "tags": [
         "evening"
       ]
@@ -4051,7 +4030,7 @@
       "all_day": false,
       "location": "Brasserie Quartier Leopold, Place du Luxembourg 9, Bruxelles, Bruxelles",
       "description": "✨ **Meet new people in Brussels every Friday evening!** Looking to expand your social circle, meet international people and enjoy relaxed conversations in the heart of Brussels? Join **EuroMeet every Friday anytime from 18:30 until at least 22:30** at the **Quartier Leopold brasserie**, located on Place du Luxembourg, directly opposite the European Parliament. Our meetup offers a friendly, relaxed and international atmosphere where it is easy to talk and get to know people—without loud music or a chaotic party environment. . 🍻 Drinks, food and dinner available 🌍 Internationals, expats, newcome",
-      "url": "https://www.meetup.com/brussels-meetup/events/bshkcvykccbtb/",
+      "url": "https://www.meetup.com/brussels-meetup/events/317958221/",
       "image": "https://secure.meetupstatic.com/photos/event/1/7/b/3/600_533826067.jpeg",
       "source": "Brussels Language Meetup",
       "price_min": 150.0,
@@ -4269,8 +4248,7 @@
       "category": "music",
       "tags": [
         "evening"
-      ],
-      "stale": true
+      ]
     },
     {
       "title": "Youmna Saba + Sophia Djebel Rose + Bajla Goldberg",
@@ -4428,6 +4406,26 @@
       ]
     },
     {
+      "title": "Free 20.01.2027 Book launch, Free Book presentation: Yves Zurstrassen. À taille réelle",
+      "start": "2027-01-20T16:00:00+01:00",
+      "end": null,
+      "all_day": false,
+      "location": "",
+      "description": "Free 20.01.2027 Book launch, Free Book presentation: Yves Zurstrassen. À taille réelle",
+      "url": "https://wiels.org/en/events/boekpresentatie-yves-zurstrassen-a-taille-reelle",
+      "image": "https://wiels.org/actions/assets/generate-transform?transformId=7",
+      "source": "WIELS",
+      "price_min": 0.0,
+      "price_max": 12.0,
+      "uid": "47bc699ea4a70416",
+      "colour": "#E07A00",
+      "detail_checked": 4,
+      "category": "other",
+      "tags": [
+        "free"
+      ]
+    },
+    {
       "title": "Chronicle of a Summer",
       "start": "2027-01-20T00:00:00+01:00",
       "end": "2027-01-29T00:00:00+01:00",
@@ -4469,27 +4467,6 @@
       "detail_checked": 4,
       "category": "other",
       "tags": []
-    },
-    {
-      "title": "Free 20.01.2027 Book launch, Free Book presentation: Yves Zurstrassen. À taille réelle",
-      "start": "2027-01-20T16:00:00+01:00",
-      "end": null,
-      "all_day": false,
-      "location": "",
-      "description": "Free 20.01.2027 Book launch, Free Book presentation: Yves Zurstrassen. À taille réelle",
-      "url": "https://wiels.org/en/events/boekpresentatie-yves-zurstrassen-a-taille-reelle",
-      "image": "https://wiels.org/actions/assets/generate-transform?transformId=7",
-      "source": "WIELS",
-      "price_min": 0.0,
-      "price_max": 12.0,
-      "uid": "47bc699ea4a70416",
-      "colour": "#E07A00",
-      "detail_checked": 4,
-      "category": "other",
-      "tags": [
-        "free"
-      ],
-      "stale": true
     },
     {
       "title": "J'peux pas j'ai gravure - engraving workshop at Mazette",
@@ -4764,8 +4741,7 @@
       "category": "music",
       "tags": [
         "evening"
-      ],
-      "stale": true
+      ]
     },
     {
       "title": "Nkul Nnam",
@@ -5016,8 +4992,7 @@
       "category": "other",
       "tags": [
         "free"
-      ],
-      "stale": true
+      ]
     },
     {
       "title": "January 28",
@@ -5448,8 +5423,7 @@
       "colour": "#0F8CA8",
       "detail_checked": 4,
       "category": "culture-arts",
-      "tags": [],
-      "stale": true
+      "tags": []
     },
     {
       "title": "Amrun",
@@ -5584,8 +5558,7 @@
       "colour": "#E07A00",
       "detail_checked": 4,
       "category": "other",
-      "tags": [],
-      "stale": true
+      "tags": []
     },
     {
       "title": "04.02.27 ― 06.02.27 Moussem Cities Johannesburg Darling(s) MOYA MICHAEL & IGOR SHYSHKO / KVS",
@@ -5680,8 +5653,7 @@
       "category": "music",
       "tags": [
         "evening"
-      ],
-      "stale": true
+      ]
     },
     {
       "title": "Ma chérie : à propos d’amour, d’aventure et de guérison",
@@ -6076,6 +6048,24 @@
       "tags": []
     },
     {
+      "title": "Workshop 09.01 13.02.2027 Visit & Practice: Batik workshop (FR/NL)",
+      "start": "2027-02-13T11:00:00+01:00",
+      "end": null,
+      "all_day": false,
+      "location": "",
+      "description": "Workshop 09.01 13.02.2027 Visit & Practice: Batik workshop (FR/NL)",
+      "url": "https://wiels.org/en/events/visit-practice-atelier-de-batik",
+      "image": "https://wiels.org/actions/assets/generate-transform?transformId=7",
+      "source": "WIELS",
+      "price_min": 0.0,
+      "price_max": 12.0,
+      "uid": "0e978aa753e94fec",
+      "colour": "#E07A00",
+      "detail_checked": 4,
+      "category": "workshops-creative",
+      "tags": []
+    },
+    {
       "title": "Cabaret Téhéran Gurshad Shaheman / Cie La Ligne d'ombre 03 – 13.02.2027",
       "start": "2027-02-13T00:00:00+01:00",
       "end": null,
@@ -6092,25 +6082,6 @@
       "detail_checked": 4,
       "category": "other",
       "tags": []
-    },
-    {
-      "title": "Workshop 09.01 13.02.2027 Visit & Practice: Batik workshop (FR/NL)",
-      "start": "2027-02-13T11:00:00+01:00",
-      "end": null,
-      "all_day": false,
-      "location": "",
-      "description": "Workshop 09.01 13.02.2027 Visit & Practice: Batik workshop (FR/NL)",
-      "url": "https://wiels.org/en/events/visit-practice-atelier-de-batik",
-      "image": "https://wiels.org/actions/assets/generate-transform?transformId=7",
-      "source": "WIELS",
-      "price_min": 0.0,
-      "price_max": 12.0,
-      "uid": "0e978aa753e94fec",
-      "colour": "#E07A00",
-      "detail_checked": 4,
-      "category": "workshops-creative",
-      "tags": [],
-      "stale": true
     },
     {
       "title": "Zoe Heselton + Farida Amadou + Jun Sandson",
@@ -6130,8 +6101,7 @@
       "category": "music",
       "tags": [
         "evening"
-      ],
-      "stale": true
+      ]
     },
     {
       "title": "L’amour c’est super",
@@ -6688,8 +6658,7 @@
       "colour": "#0F8CA8",
       "detail_checked": 4,
       "category": "other",
-      "tags": [],
-      "stale": true
+      "tags": []
     },
     {
       "title": "Au Poche Saison 26-27 9 — 27 mars 2027 CONVERSATIONS AFTER SEX Mark O’Halloran / Magali Pinglaut Découvrir",
@@ -7266,8 +7235,7 @@
       "colour": "#C0392B",
       "detail_checked": 4,
       "category": "markets-fairs",
-      "tags": [],
-      "stale": true
+      "tags": []
     },
     {
       "title": "lundi 5 avril 2027 Apprendre Fresque des Résistances à la Tricoterie Lundi 5 avril 2027 à 18:30 Saint-Gilles - 1060 Organisé par ProtestBase",
