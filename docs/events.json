@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-26T12:30:49.042480+01:00",
+  "generated": "2026-12-26T20:55:01.752437+01:00",
   "timezone": "Europe/Brussels",
   "sources": [
     {
@@ -394,9 +394,9 @@
       "url": "https://www.lamaisondulivre.be/agenda/",
       "colour": "#E07A00",
       "count": 7,
-      "method": "none",
-      "stale": true,
-      "last_ok": "2026-12-25"
+      "method": "recipe",
+      "stale": false,
+      "last_ok": "2026-12-26"
     },
     {
       "name": "Forest (commune agenda)",
@@ -501,7 +501,7 @@
       "name": "Out.be",
       "url": "https://www.out.be/fr/",
       "colour": "#8A7500",
-      "count": 1,
+      "count": 3,
       "method": "recipe",
       "stale": false,
       "last_ok": "2026-12-26"
@@ -547,16 +547,16 @@
       "url": "https://www.cncd.be/",
       "colour": "#7B49D6",
       "count": 5,
-      "method": "none",
-      "stale": true,
-      "last_ok": "2026-12-25"
+      "method": "recipe",
+      "stale": false,
+      "last_ok": "2026-12-26"
     },
     {
       "name": "Gresea",
       "url": "https://gresea.be/",
       "colour": "#C0392B",
       "count": 0,
-      "method": "none",
+      "method": "recipe",
       "stale": true,
       "last_ok": "2026-12-16"
     },
@@ -837,7 +837,7 @@
     {
       "source": "La Vieille Chéchette",
       "method": "jsonld",
-      "found": 16,
+      "found": 17,
       "kept": 1,
       "carried": 0,
       "stale": false,
@@ -851,8 +851,8 @@
       "kept": 0,
       "carried": 0,
       "stale": true,
-      "error_class": "billing",
-      "note": "browser: 401 Unauthorized: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiQFcWFsbngx2Rk3fXWep\"}"
+      "error_class": "site",
+      "note": "browser: robots.txt disallows https://www.pianofabriek.be/activiteiten"
     },
     {
       "source": "La Tricoterie",
@@ -872,7 +872,7 @@
       "carried": 0,
       "stale": true,
       "error_class": "billing",
-      "note": "llm: skipped (billing failure earlier this run)"
+      "note": "llm: 401 Unauthorized: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiQv5GsdsxPRnJnEWA5kF\"}"
     },
     {
       "source": "Le Jacques Franck",
@@ -982,7 +982,7 @@
       "carried": 0,
       "stale": true,
       "error_class": "site",
-      "note": "impersonate: ModuleNotFoundError: No module named 'curl_cffi'"
+      "note": "impersonate: robots.txt disallows https://www.tenweyngaert.be/activiteiten"
     },
     {
       "source": "Park Poétik",
@@ -991,8 +991,8 @@
       "kept": 0,
       "carried": 0,
       "stale": false,
-      "error_class": "site",
-      "note": "recipe: robots.txt disallows https://parkpoetik.be/nl/agenda/"
+      "error_class": "billing",
+      "note": "llm: skipped (billing failure earlier this run)"
     },
     {
       "source": "Le Senghor",
@@ -1266,13 +1266,13 @@
     },
     {
       "source": "La Maison du Livre",
-      "method": "none",
-      "found": 0,
-      "kept": 0,
-      "carried": 7,
-      "stale": true,
-      "error_class": "billing",
-      "note": "llm: skipped (billing failure earlier this run)"
+      "method": "recipe",
+      "found": 7,
+      "kept": 7,
+      "carried": 0,
+      "stale": false,
+      "error_class": "",
+      "note": ""
     },
     {
       "source": "Forest (commune agenda)",
@@ -1388,7 +1388,7 @@
       "source": "Out.be",
       "method": "recipe",
       "found": 9,
-      "kept": 1,
+      "kept": 3,
       "carried": 0,
       "stale": false,
       "error_class": "",
@@ -1436,23 +1436,23 @@
     },
     {
       "source": "CNCD-11.11.11",
-      "method": "none",
-      "found": 0,
-      "kept": 0,
-      "carried": 5,
-      "stale": true,
-      "error_class": "parse",
-      "note": "recipe: nothing found"
+      "method": "recipe",
+      "found": 5,
+      "kept": 5,
+      "carried": 0,
+      "stale": false,
+      "error_class": "",
+      "note": ""
     },
     {
       "source": "Gresea",
-      "method": "none",
-      "found": 0,
+      "method": "recipe",
+      "found": 12,
       "kept": 0,
       "carried": 0,
       "stale": true,
-      "error_class": "parse",
-      "note": "recipe: nothing found"
+      "error_class": "",
+      "note": ""
     },
     {
       "source": "POUR.press",
@@ -1723,6 +1723,42 @@
       ]
     },
     {
+      "title": "Visite thématique au Musée Old Masters 26 déc 2026 Expos Visites guidées Musées royaux des Beaux-Arts de Belgique Bruxelles - Bruxelles Ch",
+      "start": "2026-12-26T00:00:00+01:00",
+      "end": null,
+      "all_day": true,
+      "location": "Musées royaux des Beaux-Arts de Belgique, 3 Rue de la Régence, 1000 Bruxelles, Bruxelles, Belgique, Bruxelles",
+      "description": "Visite thématique au Musée Old Masters 26 déc 2026 Expos Visites guidées Musées royaux des Beaux-Arts de Belgique Bruxelles - Bruxelles Chefs-d’œuvre du Musée Old MastersVan der Weyden, Memling, Bosch, Bruegel, Rubens, van Dyck... Des Primitifs flamands aux artistes néo-classiques, découvrez les c",
+      "url": "https://www.out.be/fr/evenements/216598_visite-thematique-au-musee-old-masters.html",
+      "image": "https://www.out.be/assets/img/logo-outbe.svg",
+      "source": "Out.be",
+      "price_min": 1.0,
+      "price_max": 13.0,
+      "uid": "db2e48bf17edec7d",
+      "colour": "#8A7500",
+      "detail_checked": 4,
+      "category": "other",
+      "tags": []
+    },
+    {
+      "title": "CONSULTER",
+      "start": "2026-12-26T00:00:00+01:00",
+      "end": null,
+      "all_day": true,
+      "location": "",
+      "description": "Etude Rapport sur l'investissement socialement responsable en Belgique 2026 Décembre 2026 CONSULTER",
+      "url": "https://www.financite.be/sites/default/files/references/images/Rapport%20ISR%202026.pdf",
+      "image": null,
+      "source": "Financité",
+      "price_min": null,
+      "price_max": null,
+      "uid": "90159a0fed39b4d1",
+      "colour": "#00937A",
+      "detail_checked": 4,
+      "category": "other",
+      "tags": []
+    },
+    {
       "title": "Expo TW - Collectief le 180",
       "start": "2026-12-26T09:00:00+01:00",
       "end": null,
@@ -1793,80 +1829,6 @@
       "detail_checked": 4,
       "category": "workshops-creative",
       "tags": []
-    },
-    {
-      "title": "Viva Carmen !",
-      "start": "2026-12-26T14:15:00+01:00",
-      "end": null,
-      "all_day": false,
-      "location": "Flagey, Flagey",
-      "description": "Viva Carmen ! Sat 26 Dec - Sun 10 Jan Studio 5 cinema new release € 7,00–€ 10,50 dates dates Sat 26 Dec 14:15 tickets Tue 29 Dec 14:00 tickets Thu 31 Dec 14:00 tickets Sun 10 Jan 13:45 tickets Wed 23 Dec 14:45 Past event",
-      "url": "https://www.flagey.be/en/agenda/viva-carmen-rslt",
-      "image": null,
-      "source": "Flagey",
-      "price_min": 7.0,
-      "price_max": 10.5,
-      "uid": "bc270bd655dffe2a",
-      "colour": "#1B6FE0",
-      "detail_checked": 4,
-      "category": "film-cinema",
-      "tags": []
-    },
-    {
-      "title": "Visites de la Brasserie de l'Ermitage",
-      "start": "2026-12-26T15:00:00+01:00",
-      "end": null,
-      "all_day": false,
-      "location": "",
-      "description": "26 Visites de la Brasserie de l'Ermitage",
-      "url": "https://anderlecht.be/fr/agenda/visites-de-la-brasserie-de-l-ermitage",
-      "image": null,
-      "source": "Anderlecht (commune agenda)",
-      "price_min": null,
-      "price_max": null,
-      "uid": "8c4a70d6d129f408",
-      "colour": "#8A7500",
-      "detail_checked": 4,
-      "category": "food-drink",
-      "tags": []
-    },
-    {
-      "title": "La Bola Negra",
-      "start": "2026-12-26T16:00:00+01:00",
-      "end": null,
-      "all_day": false,
-      "location": "Flagey, Flagey",
-      "description": "La Bola Negra Sat 26 Dec - Sun 17 Jan Studio 5 cinema € 7,00–€ 10,50 dates dates Sat 26 Dec 16:00 tickets Mon 28 Dec 21:00 tickets Fri 1 Jan 20:30 tickets Sat 2 Jan 16:55 tickets Wed 6 Jan 21:05 tickets Fri 8 Jan 21:00 tickets Sun 17 Jan 15:35 tickets Wed 16 Dec 17:30 Past event Fri 18 Dec 21:00 Pas",
-      "url": "https://www.flagey.be/en/agenda/la-bola-negra-q1sq",
-      "image": null,
-      "source": "Flagey",
-      "price_min": 7.0,
-      "price_max": 10.5,
-      "uid": "0c3310814b55bdb7",
-      "colour": "#1B6FE0",
-      "detail_checked": 4,
-      "category": "film-cinema",
-      "tags": []
-    },
-    {
-      "title": "A 'Soir' Full of Joy",
-      "start": "2026-12-26T19:00:00+01:00",
-      "end": null,
-      "all_day": false,
-      "location": "Flagey, Flagey",
-      "description": "A 'Soir' Full of Joy Sat 26 Dec 19:00 Studio 5 cinema € 7,00–€ 10,50 dates dates Sat 26 Dec 19:00 tickets Sat 5 Dec 16:50 Past event Thu 10 Dec 17:00 Past event Mon 21 Dec 16:45 Past event",
-      "url": "https://www.flagey.be/en/agenda/a-soir-full-of-joy-18l8",
-      "image": null,
-      "source": "Flagey",
-      "price_min": 7.0,
-      "price_max": 10.5,
-      "uid": "bd2a426d765988a1",
-      "colour": "#1B6FE0",
-      "detail_checked": 4,
-      "category": "film-cinema",
-      "tags": [
-        "evening"
-      ]
     },
     {
       "title": "Fjord",
@@ -2036,22 +1998,24 @@
       "tags": []
     },
     {
-      "title": "Keur Mame Boye • TOF Théâtre 28 déc 2026 Théatre / Spectacles Marionnettes Théâtre National Wallonie-Bruxelles Bruxelles - Bruxelles La bo",
-      "start": "2026-12-28T00:00:00+01:00",
+      "title": "Régis, le Régisseur • Iceberg Company 28 déc 2026 Théatre / Spectacles Théâtre National Wallonie-Bruxelles Bruxelles - Bruxelles Un régiss",
+      "start": "2026-12-28T19:30:00+01:00",
       "end": null,
-      "all_day": true,
+      "all_day": false,
       "location": "Théâtre National, Boulevard Emile Jacqmain, 111-115, 1000 Bruxelles, Bruxelles, Belgique, Bruxelles",
-      "description": "Keur Mame Boye • TOF Théâtre 28 déc 2026 Théatre / Spectacles Marionnettes Théâtre National Wallonie-Bruxelles Bruxelles - Bruxelles La boutique de Mame Boye ou l’école de la vie.La vieille marchande nous convie devant son échoppe. Là, avec l’aide de son comparse Pap’Ouille, une bonne dose d’humou",
-      "url": "https://www.out.be/fr/evenements/225751_keur-mame-boye-tof-theatre.html",
+      "description": "Régis, le Régisseur • Iceberg Company 28 déc 2026 Théatre / Spectacles Théâtre National Wallonie-Bruxelles Bruxelles - Bruxelles Un régisseur, un rocher et une flaque d’eau deviennent les héros d’une fiction qui fait vaciller les règles du théâtre.Quelque part, dans un théâtre, Régis, régisseur, d",
+      "url": "https://www.out.be/fr/evenements/225750_regis-le-regisseur-iceberg-company.html",
       "image": "https://www.out.be/assets/img/logo-outbe.svg",
       "source": "Out.be",
-      "price_min": null,
-      "price_max": null,
-      "uid": "71ec4a207af8f4bb",
+      "price_min": 20.0,
+      "price_max": 20.0,
+      "uid": "dba87d4d1a7928f4",
       "colour": "#8A7500",
       "detail_checked": 4,
       "category": "culture-arts",
-      "tags": []
+      "tags": [
+        "evening"
+      ]
     },
     {
       "title": "Formation d’aide-ménagèr.e Titres services",
@@ -2204,6 +2168,26 @@
       ]
     },
     {
+      "title": "La Bola Negra",
+      "start": "2026-12-28T21:00:00+01:00",
+      "end": null,
+      "all_day": false,
+      "location": "",
+      "description": "La Bola Negra Mon 28 Dec - Sun 17 Jan Studio 5 cinema € 7,00–€ 10,50 dates dates Mon 28 Dec 21:00 tickets Fri 1 Jan 20:30 tickets Sat 2 Jan 16:55 tickets Wed 6 Jan 21:05 tickets Fri 8 Jan 21:00 tickets Sun 17 Jan 15:35 tickets Wed 16 Dec 17:30 Past event Fri 18 Dec 21:00 Past event Sun 20 Dec 20:30",
+      "url": "https://www.flagey.be/en/agenda/la-bola-negra-q1sq",
+      "image": null,
+      "source": "Flagey",
+      "price_min": 7.0,
+      "price_max": 10.5,
+      "uid": "692ec8fa567ffafd",
+      "colour": "#1B6FE0",
+      "detail_checked": 4,
+      "category": "film-cinema",
+      "tags": [
+        "evening"
+      ]
+    },
+    {
       "title": "17h-19h paniers « bio » Ferme de Nadir",
       "start": "2026-12-29T00:00:00+01:00",
       "end": "2026-12-29T00:00:00+01:00",
@@ -2309,6 +2293,24 @@
       "colour": "#8A7500",
       "detail_checked": 4,
       "category": "other",
+      "tags": []
+    },
+    {
+      "title": "Viva Carmen !",
+      "start": "2026-12-29T14:00:00+01:00",
+      "end": null,
+      "all_day": false,
+      "location": "",
+      "description": "Viva Carmen ! Tue 29 Dec - Sun 10 Jan Studio 5 cinema new release € 7,00–€ 10,50 dates dates Tue 29 Dec 14:00 tickets Thu 31 Dec 14:00 tickets Sun 10 Jan 13:45 tickets Wed 23 Dec 14:45 Past event Sat 26 Dec 14:15 Past event",
+      "url": "https://www.flagey.be/en/agenda/viva-carmen-rslt",
+      "image": null,
+      "source": "Flagey",
+      "price_min": 7.0,
+      "price_max": 10.5,
+      "uid": "2772eaae29d80ef4",
+      "colour": "#1B6FE0",
+      "detail_checked": 4,
+      "category": "film-cinema",
       "tags": []
     },
     {
@@ -2528,6 +2530,24 @@
       "tags": []
     },
     {
+      "title": "Formation d’aide-ménagèr.e Titres services",
+      "start": "2026-12-30T10:00:00+01:00",
+      "end": null,
+      "all_day": false,
+      "location": "",
+      "description": "30 Formation d’aide-ménagèr.e Titres services",
+      "url": "https://anderlecht.be/fr/agenda/formation-d-aide-menagere-titres-services-1",
+      "image": null,
+      "source": "Anderlecht (commune agenda)",
+      "price_min": null,
+      "price_max": null,
+      "uid": "e36d54fdcdb164f8",
+      "colour": "#8A7500",
+      "detail_checked": 4,
+      "category": "other",
+      "tags": []
+    },
+    {
       "title": "Armageddon Time",
       "start": "2026-12-30T14:00:00+01:00",
       "end": null,
@@ -2663,6 +2683,24 @@
       "colour": "#C0392B",
       "detail_checked": 4,
       "category": "other",
+      "tags": []
+    },
+    {
+      "title": "MORRISSEY 31 déc 2026 Concerts Pop / Rock / Pop-Rock Forest National Forest - Bruxelles Le soir du Nouvel An, Morrissey se produira à Fore",
+      "start": "2026-12-31T00:00:00+01:00",
+      "end": null,
+      "all_day": true,
+      "location": "Forest National, Av. Victor Rousseau 208, 1190 Forest, Belgique, Forest",
+      "description": "MORRISSEY 31 déc 2026 Concerts Pop / Rock / Pop-Rock Forest National Forest - Bruxelles Le soir du Nouvel An, Morrissey se produira à Forest National à Bruxelles avec un concept de soirée complète. Connu comme le frontman de The Smiths, il est une figure majeure de la pop alternative et",
+      "url": "https://www.out.be/fr/evenements/208562_morrissey.html",
+      "image": "https://www.out.be/assets/img/logo-outbe.svg",
+      "source": "Out.be",
+      "price_min": 20.99,
+      "price_max": 27.99,
+      "uid": "14c97952acf6de69",
+      "colour": "#8A7500",
+      "detail_checked": 4,
+      "category": "music",
       "tags": []
     },
     {
@@ -2993,24 +3031,6 @@
       "tags": []
     },
     {
-      "title": "Arpentage du Financité Magazine : Lire, échanger, réfléchir ensemble",
-      "start": "2027-01-07T00:00:00+01:00",
-      "end": null,
-      "all_day": true,
-      "location": "",
-      "description": "jeu 07.01.2027 Comblain-au-Pont Soirée thématique Arpentage du Financité Magazine : Lire, échanger, réfléchir ensemble Plus d'info",
-      "url": "https://www.financite.be/activit%C3%A9/arpentage-du-financite-magazine-lire-echanger-reflechir-ensemble",
-      "image": null,
-      "source": "Financité",
-      "price_min": null,
-      "price_max": null,
-      "uid": "2f184e33844804ff",
-      "colour": "#00937A",
-      "detail_checked": 4,
-      "category": "other",
-      "tags": []
-    },
-    {
       "title": "7 jan",
       "start": "2027-01-07T00:00:00+01:00",
       "end": null,
@@ -3026,8 +3046,7 @@
       "colour": "#7B49D6",
       "detail_checked": 4,
       "category": "other",
-      "tags": [],
-      "stale": true
+      "tags": []
     },
     {
       "title": "Tai chi avondcursus 1",
@@ -3045,6 +3064,26 @@
       "colour": "#7B49D6",
       "detail_checked": 4,
       "category": "sport-wellbeing",
+      "tags": [
+        "evening"
+      ]
+    },
+    {
+      "title": "The Witch",
+      "start": "2027-01-07T19:00:00+01:00",
+      "end": null,
+      "all_day": false,
+      "location": "",
+      "description": "The Witch Thu 7 Jan - Sat 16 Jan Studio 5 cinema cinema classics € 7,00–€ 10,50 dates dates Thu 7 Jan 19:00 tickets Sun 10 Jan 21:15 tickets Sat 16 Jan 18:00 tickets",
+      "url": "https://www.flagey.be/en/agenda/the-witch-rsz3",
+      "image": null,
+      "source": "Flagey",
+      "price_min": 7.0,
+      "price_max": 10.5,
+      "uid": "7c8a4ace52309aef",
+      "colour": "#1B6FE0",
+      "detail_checked": 4,
+      "category": "film-cinema",
       "tags": [
         "evening"
       ]
@@ -3148,8 +3187,7 @@
       "colour": "#7B49D6",
       "detail_checked": 4,
       "category": "music",
-      "tags": [],
-      "stale": true
+      "tags": []
     },
     {
       "title": "Pilates 2",
@@ -3416,24 +3454,6 @@
       ]
     },
     {
-      "title": "Financité Talk #72 : Le cash, les banques et l'inclusion financière... Où en sommes-nous?",
-      "start": "2027-01-11T00:00:00+01:00",
-      "end": null,
-      "all_day": true,
-      "location": "",
-      "description": "lun 11.01.2027 En ligne Conférence Financité Talk #72 : Le cash, les banques et l'inclusion financière... Où en sommes-nous? Plus d'info",
-      "url": "https://www.financite.be/activit%C3%A9/financite-talk-72-le-cash-les-banques-et-linclusion-financiere-ou-en-sommes-nous",
-      "image": null,
-      "source": "Financité",
-      "price_min": null,
-      "price_max": null,
-      "uid": "ca4b4bf6d1062f9c",
-      "colour": "#00937A",
-      "detail_checked": 4,
-      "category": "talks-discussions",
-      "tags": []
-    },
-    {
       "title": "La honte. Quand le regard de l’autre nous façonne",
       "start": "2027-01-11T19:30:00+01:00",
       "end": "2027-01-11T21:00:00+01:00",
@@ -3496,42 +3516,6 @@
         "registration-required"
       ],
       "tags_llm_done": true
-    },
-    {
-      "title": "Objectif 10 milliards : aidons les riches à contribuer - Atelier 2",
-      "start": "2027-01-12T00:00:00+01:00",
-      "end": null,
-      "all_day": true,
-      "location": "",
-      "description": "mar 12.01.2027 Ixelles Atelier Objectif 10 milliards : aidons les riches à contribuer - Atelier 2 Plus d'info",
-      "url": "https://www.financite.be/activit%C3%A9/objectif-10-milliards-aidons-les-riches-contribuer-atelier-2",
-      "image": null,
-      "source": "Financité",
-      "price_min": null,
-      "price_max": null,
-      "uid": "56ddea7932a27136",
-      "colour": "#00937A",
-      "detail_checked": 4,
-      "category": "workshops-creative",
-      "tags": []
-    },
-    {
-      "title": "Apéro Livre : «La Constitution belge en 50 questions » - Rencontre avec Frédéric Bouhon",
-      "start": "2027-01-12T00:00:00+01:00",
-      "end": null,
-      "all_day": true,
-      "location": "",
-      "description": "mar 12.01.2027 Liège Soirée thématique Apéro Livre : «La Constitution belge en 50 questions » - Rencontre avec Frédéric Bouhon Plus d'info",
-      "url": "https://www.financite.be/activit%C3%A9/apero-livre-la-constitution-belge-en-50-questions-rencontre-avec-frederic-bouhon",
-      "image": null,
-      "source": "Financité",
-      "price_min": null,
-      "price_max": null,
-      "uid": "f9ef8c8199731523",
-      "colour": "#00937A",
-      "detail_checked": 4,
-      "category": "food-drink",
-      "tags": []
     },
     {
       "title": "Conversation Exchange - All languages are welcome",
@@ -4464,6 +4448,42 @@
       ]
     },
     {
+      "title": "Jan 21 EMBROIDERY ON PHOTOS Ixelles , Belgium Atelier ponctuel Get Tickets",
+      "start": "2027-01-21T00:00:00+01:00",
+      "end": null,
+      "all_day": true,
+      "location": "",
+      "description": "Jan 21 EMBROIDERY ON PHOTOS Ixelles , Belgium Atelier ponctuel Get Tickets",
+      "url": "https://www.craft-studios.be/en/event/embroidery-on-photos-424/register",
+      "image": "https://www.craft-studios.be/web/image/website/1/social_default_image",
+      "source": "Craft Studios",
+      "price_min": 30.0,
+      "price_max": 30.0,
+      "uid": "9dc24a7757699c56",
+      "colour": "#1B6FE0",
+      "detail_checked": 4,
+      "category": "workshops-creative",
+      "tags": []
+    },
+    {
+      "title": "Jan 21 LEATHER NOTEBOOK COVER Ixelles , Belgium Atelier ponctuel Event Get Tickets",
+      "start": "2027-01-21T00:00:00+01:00",
+      "end": null,
+      "all_day": true,
+      "location": "",
+      "description": "Jan 21 LEATHER NOTEBOOK COVER Ixelles , Belgium Atelier ponctuel Event Get Tickets",
+      "url": "https://www.craft-studios.be/en/event/leather-notebook-cover-423/register",
+      "image": "https://www.craft-studios.be/web/image/website/1/social_default_image",
+      "source": "Craft Studios",
+      "price_min": 55.0,
+      "price_max": 55.0,
+      "uid": "b696ed89c7fed972",
+      "colour": "#1B6FE0",
+      "detail_checked": 4,
+      "category": "workshops-creative",
+      "tags": []
+    },
+    {
       "title": "Surveillée et Punie Tickets",
       "start": "2027-01-21T20:00:00+01:00",
       "end": null,
@@ -4709,24 +4729,6 @@
       ]
     },
     {
-      "title": "Jan 24 BRUSSELS HOUSES IN COLLAGE Ixelles , Belgium Atelier ponctuel Get Tickets",
-      "start": "2027-01-24T00:00:00+01:00",
-      "end": null,
-      "all_day": true,
-      "location": "",
-      "description": "Jan 24 BRUSSELS HOUSES IN COLLAGE Ixelles , Belgium Atelier ponctuel Get Tickets",
-      "url": "https://www.craft-studios.be/en/event/brussels-houses-in-collage-392/register",
-      "image": "https://www.craft-studios.be/web/image/website/1/social_default_image",
-      "source": "Craft Studios",
-      "price_min": 30.0,
-      "price_max": 30.0,
-      "uid": "1609c1ca16a8c7eb",
-      "colour": "#1B6FE0",
-      "detail_checked": 4,
-      "category": "workshops-creative",
-      "tags": []
-    },
-    {
       "title": "Sunday Electronics Workshop 042",
       "start": "2027-01-24T14:00:00+01:00",
       "end": "2027-01-24T20:00:00+01:00",
@@ -4956,24 +4958,6 @@
       "colour": "#00937A",
       "detail_checked": 4,
       "category": "other",
-      "tags": []
-    },
-    {
-      "title": "Jan 28 BEADS FLOWER RING Ixelles , Belgium Atelier ponctuel Get Tickets",
-      "start": "2027-01-28T00:00:00+01:00",
-      "end": null,
-      "all_day": true,
-      "location": "",
-      "description": "Jan 28 BEADS FLOWER RING Ixelles , Belgium Atelier ponctuel Get Tickets",
-      "url": "https://www.craft-studios.be/en/event/beads-flower-ring-355/register",
-      "image": "https://www.craft-studios.be/web/image/website/1/social_default_image",
-      "source": "Craft Studios",
-      "price_min": 25.0,
-      "price_max": 25.0,
-      "uid": "c07cbbd5f34f2ed1",
-      "colour": "#1B6FE0",
-      "detail_checked": 4,
-      "category": "workshops-creative",
       "tags": []
     },
     {
@@ -5446,8 +5430,7 @@
       "colour": "#E07A00",
       "detail_checked": 4,
       "category": "workshops-creative",
-      "tags": [],
-      "stale": true
+      "tags": []
     },
     {
       "title": "TechTuesday 872",
@@ -5561,8 +5544,7 @@
       "colour": "#7B49D6",
       "detail_checked": 4,
       "category": "other",
-      "tags": [],
-      "stale": true
+      "tags": []
     },
     {
       "title": "Autour de Wendy Delorme",
@@ -5939,8 +5921,7 @@
       "colour": "#E07A00",
       "detail_checked": 4,
       "category": "workshops-creative",
-      "tags": [],
-      "stale": true
+      "tags": []
     },
     {
       "title": "Ichraf Nasri",
@@ -6294,8 +6275,7 @@
       "colour": "#E07A00",
       "detail_checked": 4,
       "category": "workshops-creative",
-      "tags": [],
-      "stale": true
+      "tags": []
     },
     {
       "title": "Sunday Electronics Workshop 046",
@@ -6331,8 +6311,7 @@
       "colour": "#E07A00",
       "detail_checked": 4,
       "category": "other",
-      "tags": [],
-      "stale": true
+      "tags": []
     },
     {
       "title": "TechTuesday 875",
@@ -6537,8 +6516,7 @@
       "colour": "#E07A00",
       "detail_checked": 4,
       "category": "film-cinema",
-      "tags": [],
-      "stale": true
+      "tags": []
     },
     {
       "title": "4 mar",
@@ -6556,8 +6534,7 @@
       "colour": "#7B49D6",
       "detail_checked": 4,
       "category": "other",
-      "tags": [],
-      "stale": true
+      "tags": []
     },
     {
       "title": "Open Coworking Day: Join and Cowork on Your Projects",
@@ -6708,8 +6685,7 @@
       "colour": "#E07A00",
       "detail_checked": 4,
       "category": "talks-discussions",
-      "tags": [],
-      "stale": true
+      "tags": []
     },
     {
       "title": "Open Coworking Day: Join and Cowork on Your Projects",
@@ -6780,8 +6756,7 @@
       "colour": "#7B49D6",
       "detail_checked": 4,
       "category": "environment",
-      "tags": [],
-      "stale": true
+      "tags": []
     },
     {
       "title": "TechTuesday 878",
@@ -6819,8 +6794,7 @@
       "colour": "#E07A00",
       "detail_checked": 4,
       "category": "workshops-creative",
-      "tags": [],
-      "stale": true
+      "tags": []
     },
     {
       "title": "Épuiser les soleils Héloïse Ravet / Saintes Patronnes 10 – 19.03.2027",
