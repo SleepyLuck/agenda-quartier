@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-27T12:40:06.838247+01:00",
+  "generated": "2026-12-27T21:21:59.350862+01:00",
   "timezone": "Europe/Brussels",
   "sources": [
     {
@@ -61,9 +61,9 @@
       "url": "https://goudblommekeinpapier.be/agenda/",
       "colour": "#0F8CA8",
       "count": 2,
-      "method": "none",
-      "stale": true,
-      "last_ok": "2026-12-26"
+      "method": "wordpress",
+      "stale": false,
+      "last_ok": "2026-12-27"
     },
     {
       "name": "Le Poche",
@@ -106,9 +106,9 @@
       "url": "https://wiels.org/en/events",
       "colour": "#E07A00",
       "count": 4,
-      "method": "none",
-      "stale": true,
-      "last_ok": "2026-12-26"
+      "method": "browser",
+      "stale": false,
+      "last_ok": "2026-12-27"
     },
     {
       "name": "Maison Poème",
@@ -159,10 +159,10 @@
       "name": "Flagey",
       "url": "https://www.flagey.be/agenda",
       "colour": "#1B6FE0",
-      "count": 18,
-      "method": "none",
-      "stale": true,
-      "last_ok": "2026-12-26"
+      "count": 17,
+      "method": "recipe",
+      "stale": false,
+      "last_ok": "2026-12-27"
     },
     {
       "name": "BOZAR",
@@ -286,8 +286,8 @@
       "url": "https://www.theatrenational.be/en/program/",
       "colour": "#8A7500",
       "count": 16,
-      "method": "recipe",
-      "stale": false,
+      "method": "none",
+      "stale": true,
       "last_ok": "2026-12-27"
     },
     {
@@ -412,9 +412,9 @@
       "url": "https://www.brocantes1060.be/",
       "colour": "#C0392B",
       "count": 1,
-      "method": "none",
-      "stale": true,
-      "last_ok": "2026-12-26"
+      "method": "recipe",
+      "stale": false,
+      "last_ok": "2026-12-27"
     },
     {
       "name": "Lire et Écrire",
@@ -501,7 +501,7 @@
       "name": "Out.be",
       "url": "https://www.out.be/fr/",
       "colour": "#8A7500",
-      "count": 2,
+      "count": 3,
       "method": "recipe",
       "stale": false,
       "last_ok": "2026-12-27"
@@ -574,7 +574,7 @@
       "url": "https://klimaatcoalitie-coalitionclimat.be/events/?ical=1",
       "colour": "#8A7500",
       "count": 0,
-      "method": "none",
+      "method": "ics",
       "stale": true,
       "last_ok": "2026-11-27"
     },
@@ -851,8 +851,8 @@
       "kept": 0,
       "carried": 0,
       "stale": true,
-      "error_class": "billing",
-      "note": "browser: 401 Unauthorized: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiSA8Wbbm3fcUaNdEMQf2\"}"
+      "error_class": "site",
+      "note": "browser: robots.txt disallows https://www.pianofabriek.be/activiteiten"
     },
     {
       "source": "La Tricoterie",
@@ -872,12 +872,12 @@
       "carried": 0,
       "stale": true,
       "error_class": "billing",
-      "note": "llm: skipped (billing failure earlier this run)"
+      "note": "llm: 401 Unauthorized: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiSqzYKUgdvxK98xtpase\"}"
     },
     {
       "source": "Le Jacques Franck",
       "method": "recipe",
-      "found": 6,
+      "found": 4,
       "kept": 3,
       "carried": 0,
       "stale": false,
@@ -896,13 +896,13 @@
     },
     {
       "source": "Goudblommeke in Papier",
-      "method": "none",
-      "found": 0,
-      "kept": 0,
-      "carried": 2,
-      "stale": true,
-      "error_class": "billing",
-      "note": "llm: skipped (billing failure earlier this run)"
+      "method": "wordpress",
+      "found": 2,
+      "kept": 2,
+      "carried": 0,
+      "stale": false,
+      "error_class": "",
+      "note": ""
     },
     {
       "source": "Le Poche",
@@ -946,13 +946,13 @@
     },
     {
       "source": "WIELS",
-      "method": "none",
-      "found": 0,
-      "kept": 0,
-      "carried": 4,
-      "stale": true,
-      "error_class": "billing",
-      "note": "browser: jsonld/recipe empty, llm skipped (billing failure earlier this run)"
+      "method": "browser",
+      "found": 7,
+      "kept": 4,
+      "carried": 0,
+      "stale": false,
+      "error_class": "",
+      "note": ""
     },
     {
       "source": "Maison Poème",
@@ -982,7 +982,7 @@
       "carried": 0,
       "stale": true,
       "error_class": "site",
-      "note": "impersonate: ModuleNotFoundError: No module named 'curl_cffi'"
+      "note": "impersonate: robots.txt disallows https://www.tenweyngaert.be/activiteiten"
     },
     {
       "source": "Park Poétik",
@@ -1006,13 +1006,13 @@
     },
     {
       "source": "Flagey",
-      "method": "none",
-      "found": 0,
-      "kept": 0,
-      "carried": 18,
-      "stale": true,
-      "error_class": "billing",
-      "note": "llm: skipped (billing failure earlier this run)"
+      "method": "recipe",
+      "found": 17,
+      "kept": 17,
+      "carried": 0,
+      "stale": false,
+      "error_class": "",
+      "note": ""
     },
     {
       "source": "BOZAR",
@@ -1146,13 +1146,13 @@
     },
     {
       "source": "Théâtre National Wallonie-Bruxelles",
-      "method": "recipe",
-      "found": 19,
-      "kept": 16,
-      "carried": 0,
-      "stale": false,
-      "error_class": "",
-      "note": ""
+      "method": "none",
+      "found": 0,
+      "kept": 0,
+      "carried": 16,
+      "stale": true,
+      "error_class": "site",
+      "note": "recipe: ConnectionError: HTTPSConnectionPool(host='www.theatrenational.be', port=443): Max retries exceeded with url: /en/program/ (Caused by NameResolutionError(\"HTTPSConnection(host='www.theatrenati"
     },
     {
       "source": "La Bellone",
@@ -1286,13 +1286,13 @@
     },
     {
       "source": "Brocantes 1060 (Saint-Gilles)",
-      "method": "none",
-      "found": 0,
-      "kept": 0,
-      "carried": 1,
-      "stale": true,
-      "error_class": "billing",
-      "note": "llm: skipped (billing failure earlier this run)"
+      "method": "recipe",
+      "found": 10,
+      "kept": 1,
+      "carried": 0,
+      "stale": false,
+      "error_class": "",
+      "note": ""
     },
     {
       "source": "Lire et Écrire",
@@ -1321,8 +1321,8 @@
       "kept": 0,
       "carried": 0,
       "stale": false,
-      "error_class": "site",
-      "note": "ics: ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+      "error_class": "parse",
+      "note": "ics: nothing found"
     },
     {
       "source": "Saint-Gilles Culture (agenda)",
@@ -1388,7 +1388,7 @@
       "source": "Out.be",
       "method": "recipe",
       "found": 9,
-      "kept": 2,
+      "kept": 3,
       "carried": 0,
       "stale": false,
       "error_class": "",
@@ -1466,13 +1466,13 @@
     },
     {
       "source": "Klimaatcoalitie (Climate Coalition Belgium)",
-      "method": "none",
-      "found": 0,
+      "method": "ics",
+      "found": 2,
       "kept": 0,
       "carried": 0,
       "stale": true,
-      "error_class": "parse",
-      "note": "ics: nothing found"
+      "error_class": "",
+      "note": ""
     },
     {
       "source": "Hackerspace Brussels (HSBXL)",
@@ -1577,27 +1577,6 @@
   ],
   "events": [
     {
-      "title": "Fjord",
-      "start": "2026-12-26T21:15:00+01:00",
-      "end": null,
-      "all_day": false,
-      "location": "Flagey, Flagey",
-      "description": "Fjord Sat 26 Dec - Sat 9 Jan Studio 5 cinema new release € 7,00–€ 10,50 dates dates Sat 26 Dec 21:15 tickets Fri 1 Jan 15:00 tickets Sat 9 Jan 15:00 tickets Wed 9 Dec 20:30 Past event Sat 12 Dec 18:25 Past event Sun 13 Dec 20:40 Past event Fri 18 Dec 18:15 Past event Sat 19 Dec 14:00 Past event Mon",
-      "url": "https://www.flagey.be/en/agenda/fjord-5qr9",
-      "image": null,
-      "source": "Flagey",
-      "price_min": 7.0,
-      "price_max": 10.5,
-      "uid": "c971ebff4b65bd95",
-      "colour": "#1B6FE0",
-      "detail_checked": 4,
-      "category": "film-cinema",
-      "tags": [
-        "evening"
-      ],
-      "stale": true
-    },
-    {
       "title": "December 27",
       "start": "2026-12-27T00:00:00+01:00",
       "end": null,
@@ -1613,24 +1592,6 @@
       "colour": "#00937A",
       "detail_checked": 4,
       "category": "other",
-      "tags": []
-    },
-    {
-      "title": "Atelier d'art-thérapie 27 déc 12 déc 2027 Concerts Festival BELvue Museum Bruxelles - Bruxelles Envie d'un moment de créativité et d'expre",
-      "start": "2026-12-27T00:00:00+01:00",
-      "end": null,
-      "all_day": true,
-      "location": "Musée BELvue, 7 Place des Palais, 1000 Bruxelles, Bruxelles, Belgique, Bruxelles",
-      "description": "Atelier d'art-thérapie 27 déc 12 déc 2027 Concerts Festival BELvue Museum Bruxelles - Bruxelles Envie d'un moment de créativité et d'expression personnelle ?Découvrez chaque mois un nouvel atelier d’art-thérapie au BELvue ! Chaque atelier s’inspire de l’un des thèmes du musée : démocratie, prosp",
-      "url": "https://www.out.be/fr/evenements/228147_atelier-d-art-therapie.html",
-      "image": "https://www.out.be/assets/img/logo-outbe.svg",
-      "source": "Out.be",
-      "price_min": 12.0,
-      "price_max": 12.0,
-      "uid": "7a6a9e1aa8149c79",
-      "colour": "#8A7500",
-      "detail_checked": 4,
-      "category": "music",
       "tags": []
     },
     {
@@ -1686,25 +1647,6 @@
       "detail_checked": 4,
       "category": "culture-arts",
       "tags": []
-    },
-    {
-      "title": "Twin Peaks S01",
-      "start": "2026-12-27T14:00:00+01:00",
-      "end": null,
-      "all_day": false,
-      "location": "Flagey, Flagey",
-      "description": "Twin Peaks S01 Sun 27 Dec 14:00 Studio 5 cinema special screening sold-out",
-      "url": "https://www.flagey.be/en/agenda/twin-peaks-s01-5qrm",
-      "image": null,
-      "source": "Flagey",
-      "price_min": 22.5,
-      "price_max": 38.0,
-      "uid": "1a313d170302e897",
-      "colour": "#1B6FE0",
-      "detail_checked": 4,
-      "category": "film-cinema",
-      "tags": [],
-      "stale": true
     },
     {
       "title": "Atelier mécanique vélo des Déchainé·es",
@@ -1800,6 +1742,24 @@
       "tags": []
     },
     {
+      "title": "Keur Mame Boye • TOF Théâtre 28 déc 2026 Théatre / Spectacles Marionnettes Théâtre National Wallonie-Bruxelles Bruxelles - Bruxelles La bo",
+      "start": "2026-12-28T00:00:00+01:00",
+      "end": null,
+      "all_day": true,
+      "location": "Théâtre National, Boulevard Emile Jacqmain, 111-115, 1000 Bruxelles, Bruxelles, Belgique, Bruxelles",
+      "description": "Keur Mame Boye • TOF Théâtre 28 déc 2026 Théatre / Spectacles Marionnettes Théâtre National Wallonie-Bruxelles Bruxelles - Bruxelles La boutique de Mame Boye ou l’école de la vie.La vieille marchande nous convie devant son échoppe. Là, avec l’aide de son comparse Pap’Ouille, une bonne dose d’humou",
+      "url": "https://www.out.be/fr/evenements/225751_keur-mame-boye-tof-theatre.html",
+      "image": "https://www.out.be/assets/img/logo-outbe.svg",
+      "source": "Out.be",
+      "price_min": null,
+      "price_max": null,
+      "uid": "71ec4a207af8f4bb",
+      "colour": "#8A7500",
+      "detail_checked": 4,
+      "category": "culture-arts",
+      "tags": []
+    },
+    {
       "title": "Formation d’aide-ménagèr.e Titres services",
       "start": "2026-12-28T10:00:00+01:00",
       "end": null,
@@ -1833,8 +1793,7 @@
       "colour": "#1B6FE0",
       "detail_checked": 4,
       "category": "film-cinema",
-      "tags": [],
-      "stale": true
+      "tags": []
     },
     {
       "title": "Zootopie 2",
@@ -1888,8 +1847,7 @@
       "colour": "#1B6FE0",
       "detail_checked": 4,
       "category": "film-cinema",
-      "tags": [],
-      "stale": true
+      "tags": []
     },
     {
       "title": "Permanence bibliothèque de l’anarchive",
@@ -1949,8 +1907,7 @@
       "category": "film-cinema",
       "tags": [
         "evening"
-      ],
-      "stale": true
+      ]
     },
     {
       "title": "La Bola Negra",
@@ -1970,8 +1927,7 @@
       "category": "film-cinema",
       "tags": [
         "evening"
-      ],
-      "stale": true
+      ]
     },
     {
       "title": "17h-19h paniers « bio » Ferme de Nadir",
@@ -2005,24 +1961,6 @@
       "price_max": 12.0,
       "uid": "53fcc7e2cf7246e7",
       "colour": "#7B49D6",
-      "detail_checked": 4,
-      "category": "culture-arts",
-      "tags": []
-    },
-    {
-      "title": "Opéra Punk • Brut Movement 29 déc 30 déc Théatre / Spectacles Performances Théâtre National Wallonie-Bruxelles Bruxelles - Bruxelles L’éne",
-      "start": "2026-12-29T00:00:00+01:00",
-      "end": null,
-      "all_day": true,
-      "location": "Théâtre National, Boulevard Emile Jacqmain, 111-115, 1000 Bruxelles, Bruxelles, Belgique, Bruxelles",
-      "description": "Opéra Punk • Brut Movement 29 déc 30 déc Théatre / Spectacles Performances Théâtre National Wallonie-Bruxelles Bruxelles - Bruxelles L’énergie est explosive, communicative. Opéra Punk est un voyage chorégraphique, où les mouvements évoquent et interpellent.Nous sommes dans les coulisses d’une comé",
-      "url": "https://www.out.be/fr/evenements/225752_opera-punk-brut-movement.html",
-      "image": "https://www.out.be/assets/img/logo-outbe.svg",
-      "source": "Out.be",
-      "price_min": null,
-      "price_max": null,
-      "uid": "7b36e99ed6debf2c",
-      "colour": "#8A7500",
       "detail_checked": 4,
       "category": "culture-arts",
       "tags": []
@@ -2115,8 +2053,7 @@
       "colour": "#1B6FE0",
       "detail_checked": 4,
       "category": "film-cinema",
-      "tags": [],
-      "stale": true
+      "tags": []
     },
     {
       "title": "Zootopie 2",
@@ -2152,8 +2089,7 @@
       "colour": "#1B6FE0",
       "detail_checked": 4,
       "category": "film-cinema",
-      "tags": [],
-      "stale": true
+      "tags": []
     },
     {
       "title": "Gathering: Against colonialism, fascism, wars and genocides!",
@@ -2257,8 +2193,7 @@
       "category": "film-cinema",
       "tags": [
         "evening"
-      ],
-      "stale": true
+      ]
     },
     {
       "title": "TechTuesday 867",
@@ -2298,8 +2233,7 @@
       "category": "film-cinema",
       "tags": [
         "evening"
-      ],
-      "stale": true
+      ]
     },
     {
       "title": "Permanence d’impression BOURAGE Papiir",
@@ -2407,8 +2341,7 @@
       "colour": "#1B6FE0",
       "detail_checked": 4,
       "category": "film-cinema",
-      "tags": [],
-      "stale": true
+      "tags": []
     },
     {
       "title": "Lucy Lost",
@@ -2426,8 +2359,7 @@
       "colour": "#1B6FE0",
       "detail_checked": 4,
       "category": "film-cinema",
-      "tags": [],
-      "stale": true
+      "tags": []
     },
     {
       "title": "Gathering: Back to la Bourse for Palestine!",
@@ -2471,8 +2403,7 @@
       "category": "film-cinema",
       "tags": [
         "evening"
-      ],
-      "stale": true
+      ]
     },
     {
       "title": "dans 3 jours Manifestation Weekly Protest Bourse Brussels Mercredi 30 décembre 2026 à 18:00 Bruxelles - 1000",
@@ -2512,8 +2443,7 @@
       "category": "film-cinema",
       "tags": [
         "evening"
-      ],
-      "stale": true
+      ]
     },
     {
       "title": "Fuse presents: NYE w/ Len Faki & Steffi",
@@ -2532,6 +2462,26 @@
       "detail_checked": 4,
       "category": "other",
       "tags": []
+    },
+    {
+      "title": "MORRISSEY 31 déc 2026 Concerts Pop / Rock / Pop-Rock Forest National Forest - Bruxelles Le soir du Nouvel An, Morrissey se produira à Fore",
+      "start": "2026-12-31T19:30:00+01:00",
+      "end": null,
+      "all_day": false,
+      "location": "Forest National, Av. Victor Rousseau 208, 1190 Forest, Belgique, Forest",
+      "description": "MORRISSEY 31 déc 2026 Concerts Pop / Rock / Pop-Rock Forest National Forest - Bruxelles Le soir du Nouvel An, Morrissey se produira à Forest National à Bruxelles avec un concept de soirée complète. Connu comme le frontman de The Smiths, il est une figure majeure de la pop alternative et",
+      "url": "https://www.out.be/fr/evenements/208562_morrissey.html",
+      "image": "https://www.out.be/assets/img/logo-outbe.svg",
+      "source": "Out.be",
+      "price_min": 20.0,
+      "price_max": 27.99,
+      "uid": "14c97952acf6de69",
+      "colour": "#8A7500",
+      "detail_checked": 4,
+      "category": "music",
+      "tags": [
+        "evening"
+      ]
     },
     {
       "title": "Appel à candidatures",
@@ -2553,6 +2503,24 @@
       ]
     },
     {
+      "title": "Fjord",
+      "start": "2027-01-01T15:00:00+01:00",
+      "end": null,
+      "all_day": false,
+      "location": "Flagey, Flagey",
+      "description": "Fjord Fri 1 Jan and Sat 9 Jan Studio 5 cinema new release € 7,00–€ 10,50 dates dates Fri 1 Jan 15:00 tickets Sat 9 Jan 15:00 tickets Wed 9 Dec 20:30 Past event Sat 12 Dec 18:25 Past event Sun 13 Dec 20:40 Past event Fri 18 Dec 18:15 Past event Sat 19 Dec 14:00 Past event Mon 21 Dec 14:00 Past event",
+      "url": "https://www.flagey.be/en/agenda/fjord-5qr9",
+      "image": null,
+      "source": "Flagey",
+      "price_min": 7.0,
+      "price_max": 10.5,
+      "uid": "a3ce64e2698f1a34",
+      "colour": "#1B6FE0",
+      "detail_checked": 4,
+      "category": "film-cinema",
+      "tags": []
+    },
+    {
       "title": "La Gradiva",
       "start": "2027-01-01T17:45:00+01:00",
       "end": null,
@@ -2570,8 +2538,25 @@
       "category": "film-cinema",
       "tags": [
         "evening"
-      ],
-      "stale": true
+      ]
+    },
+    {
+      "title": "The Nutcracker - Ballet and Orchestra 02 janv 2027 Théatre / Spectacles Danses Forest National Forest - Bruxelles « Casse-Noisette » est u",
+      "start": "2027-01-02T00:00:00+01:00",
+      "end": null,
+      "all_day": true,
+      "location": "Forest National, Av. Victor Rousseau 208, 1190 Forest, Belgique, Forest",
+      "description": "The Nutcracker - Ballet and Orchestra 02 janv 2027 Théatre / Spectacles Danses Forest National Forest - Bruxelles « Casse-Noisette » est une fête pour les sens. Le Paris Ballet Theater présente le chef-d’œuvre de Tchaïkovski avec une troupe de danseurs d’exception, un orchestre riche et un spectac",
+      "url": "https://www.out.be/fr/evenements/192749_the-nutcracker-ballet-and-orchestra.html",
+      "image": "https://www.out.be/assets/img/logo-outbe.svg",
+      "source": "Out.be",
+      "price_min": null,
+      "price_max": null,
+      "uid": "862c1cd9d54ba531",
+      "colour": "#8A7500",
+      "detail_checked": 4,
+      "category": "culture-arts",
+      "tags": []
     },
     {
       "title": "Twin Peaks S02",
@@ -2589,8 +2574,7 @@
       "colour": "#1B6FE0",
       "detail_checked": 4,
       "category": "film-cinema",
-      "tags": [],
-      "stale": true
+      "tags": []
     },
     {
       "title": "The Drama",
@@ -2822,8 +2806,7 @@
       "category": "film-cinema",
       "tags": [
         "evening"
-      ],
-      "stale": true
+      ]
     },
     {
       "title": "general jeu 7 janv '27 GC Essegem Gelukkig Zijn Sessie @ GC Essegem Pratiquez le néerlandais à Bruxelles en chantant ! Concert De Gelukkig Z",
@@ -2937,8 +2920,7 @@
       "category": "film-cinema",
       "tags": [
         "evening"
-      ],
-      "stale": true
+      ]
     },
     {
       "title": "Yoga en meditatie",
@@ -3003,21 +2985,22 @@
         "recurring",
         "registration-required"
       ],
-      "tags_llm_done": true
+      "tags_llm_done": true,
+      "stale": true
     },
     {
-      "title": "Jan 08 Registrations Closed VISION BOARD NIGHT Ixelles , Belgium Atelier ponctuel Event Registrations Closed Event Info",
+      "title": "Jan 08 Sold Out VISION BOARD NIGHT Ixelles , Belgium Atelier ponctuel Event Sold Out Event Info",
       "start": "2027-01-08T00:00:00+01:00",
       "end": null,
       "all_day": true,
       "location": "",
-      "description": "Jan 08 Registrations Closed VISION BOARD NIGHT Ixelles , Belgium Atelier ponctuel Event Registrations Closed Event Info",
+      "description": "Jan 08 Sold Out VISION BOARD NIGHT Ixelles , Belgium Atelier ponctuel Event Sold Out Event Info",
       "url": "https://www.craft-studios.be/en/event/vision-board-night-269/register",
       "image": "https://www.craft-studios.be/web/image/website/1/social_default_image",
       "source": "Craft Studios",
       "price_min": null,
       "price_max": null,
-      "uid": "cb6ed1ece662bd9e",
+      "uid": "fcfaf54f8ea5fe17",
       "colour": "#1B6FE0",
       "detail_checked": 4,
       "category": "workshops-creative",
@@ -3385,7 +3368,8 @@
         "recurring",
         "registration-required"
       ],
-      "tags_llm_done": true
+      "tags_llm_done": true,
+      "stale": true
     },
     {
       "title": "Objectif 10 milliards : aidons les riches à contribuer - Atelier 2",
@@ -4242,6 +4226,26 @@
       ]
     },
     {
+      "title": "Free 20.01.2027 Book launch, Free Book presentation: Yves Zurstrassen. À taille réelle (FR)",
+      "start": "2027-01-20T11:00:00+01:00",
+      "end": null,
+      "all_day": false,
+      "location": "",
+      "description": "Free 20.01.2027 Book launch, Free Book presentation: Yves Zurstrassen. À taille réelle (FR)",
+      "url": "https://wiels.org/en/events/boekpresentatie-yves-zurstrassen-a-taille-reelle",
+      "image": "https://wiels.org/actions/assets/generate-transform?transformId=7",
+      "source": "WIELS",
+      "price_min": 0.0,
+      "price_max": 12.0,
+      "uid": "e6f33214b9096bb0",
+      "colour": "#E07A00",
+      "detail_checked": 4,
+      "category": "other",
+      "tags": [
+        "free"
+      ]
+    },
+    {
       "title": "Chronicle of a Summer",
       "start": "2027-01-20T00:00:00+01:00",
       "end": "2027-01-29T00:00:00+01:00",
@@ -4264,7 +4268,8 @@
         "recurring",
         "registration-required"
       ],
-      "tags_llm_done": true
+      "tags_llm_done": true,
+      "stale": true
     },
     {
       "title": "Jan 20 LINOCUT - POSTCARD Ixelles , Belgium Cours régulier Get Tickets",
@@ -4283,27 +4288,6 @@
       "detail_checked": 4,
       "category": "other",
       "tags": []
-    },
-    {
-      "title": "Free 20.01.2027 Book launch, Free Book presentation: Yves Zurstrassen. À taille réelle (FR)",
-      "start": "2027-01-20T11:00:00+01:00",
-      "end": null,
-      "all_day": false,
-      "location": "",
-      "description": "Free 20.01.2027 Book launch, Free Book presentation: Yves Zurstrassen. À taille réelle (FR)",
-      "url": "https://wiels.org/en/events/boekpresentatie-yves-zurstrassen-a-taille-reelle",
-      "image": "https://wiels.org/actions/assets/generate-transform?transformId=7",
-      "source": "WIELS",
-      "price_min": 0.0,
-      "price_max": 12.0,
-      "uid": "e6f33214b9096bb0",
-      "colour": "#E07A00",
-      "detail_checked": 4,
-      "category": "other",
-      "tags": [
-        "free"
-      ],
-      "stale": true
     },
     {
       "title": "J'peux pas j'ai gravure - engraving workshop at Mazette",
@@ -4712,7 +4696,8 @@
       "category": "music",
       "tags": [
         "recurring"
-      ]
+      ],
+      "stale": true
     },
     {
       "title": "mardi 26 janvier 2027 Soutien Les nuances de l’outreach : hors les murs, aux côtés des personnes, entre les maillons Mardi 26 janvier 2027 à",
@@ -4847,8 +4832,7 @@
       "category": "other",
       "tags": [
         "free"
-      ],
-      "stale": true
+      ]
     },
     {
       "title": "January 28",
@@ -5261,8 +5245,7 @@
       "colour": "#0F8CA8",
       "detail_checked": 4,
       "category": "culture-arts",
-      "tags": [],
-      "stale": true
+      "tags": []
     },
     {
       "title": "Amrun",
@@ -5321,7 +5304,8 @@
       "category": "culture-arts",
       "tags": [
         "recurring"
-      ]
+      ],
+      "stale": true
     },
     {
       "title": "Satoru Toma 02.02.2027 > 29.06.2027 Kanji Atelier Calligraphie",
@@ -5397,8 +5381,7 @@
       "colour": "#E07A00",
       "detail_checked": 4,
       "category": "other",
-      "tags": [],
-      "stale": true
+      "tags": []
     },
     {
       "title": "04.02.27 ― 06.02.27 Moussem Cities Johannesburg Darling(s) MOYA MICHAEL & IGOR SHYSHKO / KVS",
@@ -5436,7 +5419,8 @@
       "category": "culture-arts",
       "tags": [
         "recurring"
-      ]
+      ],
+      "stale": true
     },
     {
       "title": "4 fév",
@@ -5758,7 +5742,8 @@
       "category": "culture-arts",
       "tags": [
         "recurring"
-      ]
+      ],
+      "stale": true
     },
     {
       "title": "Et pourtant le soleil se lève",
@@ -5888,6 +5873,24 @@
       "tags": []
     },
     {
+      "title": "Workshop 09.01 13.02.2027 Visit & Practice: Batik workshop (FR/NL)",
+      "start": "2027-02-13T11:00:00+01:00",
+      "end": null,
+      "all_day": false,
+      "location": "",
+      "description": "Workshop 09.01 13.02.2027 Visit & Practice: Batik workshop (FR/NL)",
+      "url": "https://wiels.org/en/events/visit-practice-atelier-de-batik",
+      "image": "https://wiels.org/actions/assets/generate-transform?transformId=7",
+      "source": "WIELS",
+      "price_min": 0.0,
+      "price_max": 12.0,
+      "uid": "0e978aa753e94fec",
+      "colour": "#E07A00",
+      "detail_checked": 4,
+      "category": "workshops-creative",
+      "tags": []
+    },
+    {
       "title": "Cabaret Téhéran Gurshad Shaheman / Cie La Ligne d'ombre 03 – 13.02.2027",
       "start": "2027-02-13T00:00:00+01:00",
       "end": null,
@@ -5904,25 +5907,6 @@
       "detail_checked": 4,
       "category": "other",
       "tags": []
-    },
-    {
-      "title": "Workshop 09.01 13.02.2027 Visit & Practice: Batik workshop (FR/NL)",
-      "start": "2027-02-13T11:00:00+01:00",
-      "end": null,
-      "all_day": false,
-      "location": "",
-      "description": "Workshop 09.01 13.02.2027 Visit & Practice: Batik workshop (FR/NL)",
-      "url": "https://wiels.org/en/events/visit-practice-atelier-de-batik",
-      "image": "https://wiels.org/actions/assets/generate-transform?transformId=7",
-      "source": "WIELS",
-      "price_min": 0.0,
-      "price_max": 12.0,
-      "uid": "0e978aa753e94fec",
-      "colour": "#E07A00",
-      "detail_checked": 4,
-      "category": "workshops-creative",
-      "tags": [],
-      "stale": true
     },
     {
       "title": "Zoe Heselton + Farida Amadou + Jun Sandson",
@@ -6017,7 +6001,8 @@
       "colour": "#8A7500",
       "detail_checked": 4,
       "category": "other",
-      "tags": []
+      "tags": [],
+      "stale": true
     },
     {
       "title": "Ravages éditions : Soirée anniversaire",
@@ -6056,7 +6041,8 @@
       "category": "culture-arts",
       "tags": [
         "recurring"
-      ]
+      ],
+      "stale": true
     },
     {
       "title": "TechTuesday 874",
@@ -6389,7 +6375,8 @@
       "category": "culture-arts",
       "tags": [
         "recurring"
-      ]
+      ],
+      "stale": true
     },
     {
       "title": "TechTuesday 876",
@@ -6499,8 +6486,7 @@
       "colour": "#0F8CA8",
       "detail_checked": 4,
       "category": "other",
-      "tags": [],
-      "stale": true
+      "tags": []
     },
     {
       "title": "Au Poche Saison 26-27 9 — 27 mars 2027 CONVERSATIONS AFTER SEX Mark O’Halloran / Magali Pinglaut Découvrir",
@@ -6560,7 +6546,8 @@
       "category": "culture-arts",
       "tags": [
         "recurring"
-      ]
+      ],
+      "stale": true
     },
     {
       "title": "La nouvelle compagnie des sens",
@@ -6799,7 +6786,8 @@
       "category": "culture-arts",
       "tags": [
         "recurring"
-      ]
+      ],
+      "stale": true
     },
     {
       "title": "TechTuesday 879",
@@ -6837,7 +6825,8 @@
       "colour": "#8A7500",
       "detail_checked": 4,
       "category": "culture-arts",
-      "tags": []
+      "tags": [],
+      "stale": true
     },
     {
       "title": "ReLiées",
@@ -7077,8 +7066,7 @@
       "colour": "#C0392B",
       "detail_checked": 4,
       "category": "markets-fairs",
-      "tags": [],
-      "stale": true
+      "tags": []
     },
     {
       "title": "lundi 5 avril 2027 Apprendre Fresque des Résistances à la Tricoterie Lundi 5 avril 2027 à 18:30 Saint-Gilles - 1060 Organisé par ProtestBase",
@@ -7138,7 +7126,8 @@
       "category": "music",
       "tags": [
         "recurring"
-      ]
+      ],
+      "stale": true
     },
     {
       "title": "Gahugu Gato (Petit Pays) Gaël Faye Dida Nibagwire Frédéric Fisbach",
@@ -7158,7 +7147,8 @@
       "category": "music",
       "tags": [
         "recurring"
-      ]
+      ],
+      "stale": true
     },
     {
       "title": "Open Coworking Day: Join and Cowork on Your Projects",
@@ -7270,7 +7260,8 @@
       "colour": "#8A7500",
       "detail_checked": 4,
       "category": "culture-arts",
-      "tags": []
+      "tags": [],
+      "stale": true
     },
     {
       "title": "Open Coworking Day: Join and Cowork on Your Projects",
