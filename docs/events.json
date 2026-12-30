@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-30T13:32:48.884882+01:00",
+  "generated": "2026-12-30T22:55:48.388844+01:00",
   "timezone": "Europe/Brussels",
   "sources": [
     {
@@ -151,7 +151,7 @@
       "url": "https://www.senghor.be/agenda/",
       "colour": "#E8336D",
       "count": 5,
-      "method": "browser",
+      "method": "none",
       "stale": true,
       "last_ok": "2026-10-03"
     },
@@ -286,9 +286,9 @@
       "url": "https://www.theatrenational.be/en/program/",
       "colour": "#8A7500",
       "count": 16,
-      "method": "none",
-      "stale": true,
-      "last_ok": "2026-12-27"
+      "method": "recipe",
+      "stale": false,
+      "last_ok": "2026-12-30"
     },
     {
       "name": "La Bellone",
@@ -429,7 +429,7 @@
       "name": "Anderlecht (commune agenda)",
       "url": "https://anderlecht.be/",
       "colour": "#8A7500",
-      "count": 7,
+      "count": 9,
       "method": "recipe",
       "stale": false,
       "last_ok": "2026-12-30"
@@ -501,10 +501,10 @@
       "name": "Out.be",
       "url": "https://www.out.be/fr/",
       "colour": "#8A7500",
-      "count": 3,
+      "count": 2,
       "method": "recipe",
-      "stale": true,
-      "last_ok": "2026-12-29"
+      "stale": false,
+      "last_ok": "2026-12-30"
     },
     {
       "name": "Brasserie Illegaal",
@@ -851,8 +851,8 @@
       "kept": 0,
       "carried": 0,
       "stale": true,
-      "error_class": "site",
-      "note": "browser: robots.txt disallows https://www.pianofabriek.be/activiteiten"
+      "error_class": "billing",
+      "note": "browser: 401 Unauthorized: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiYeJ2gPfxm13KFPrtq6t\"}"
     },
     {
       "source": "La Tricoterie",
@@ -872,7 +872,7 @@
       "carried": 0,
       "stale": true,
       "error_class": "billing",
-      "note": "llm: 401 Unauthorized: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiXuW1sMVsP5HrpFWYDT7\"}"
+      "note": "llm: skipped (billing failure earlier this run)"
     },
     {
       "source": "Le Jacques Franck",
@@ -982,7 +982,7 @@
       "carried": 0,
       "stale": true,
       "error_class": "site",
-      "note": "impersonate: robots.txt disallows https://www.tenweyngaert.be/activiteiten"
+      "note": "impersonate: ModuleNotFoundError: No module named 'curl_cffi'"
     },
     {
       "source": "Park Poétik",
@@ -996,13 +996,13 @@
     },
     {
       "source": "Le Senghor",
-      "method": "browser",
-      "found": 9,
+      "method": "none",
+      "found": 0,
       "kept": 0,
       "carried": 5,
       "stale": true,
-      "error_class": "",
-      "note": ""
+      "error_class": "billing",
+      "note": "browser: jsonld/recipe empty, llm skipped (billing failure earlier this run)"
     },
     {
       "source": "Flagey",
@@ -1146,13 +1146,13 @@
     },
     {
       "source": "Théâtre National Wallonie-Bruxelles",
-      "method": "none",
-      "found": 0,
-      "kept": 0,
-      "carried": 16,
-      "stale": true,
-      "error_class": "site",
-      "note": "recipe: ConnectionError: HTTPSConnectionPool(host='www.theatrenational.be', port=443): Max retries exceeded with url: /en/program/ (Caused by NameResolutionError(\"HTTPSConnection(host='www.theatrenati"
+      "method": "recipe",
+      "found": 19,
+      "kept": 16,
+      "carried": 0,
+      "stale": false,
+      "error_class": "",
+      "note": ""
     },
     {
       "source": "La Bellone",
@@ -1307,8 +1307,8 @@
     {
       "source": "Anderlecht (commune agenda)",
       "method": "recipe",
-      "found": 7,
-      "kept": 7,
+      "found": 9,
+      "kept": 9,
       "carried": 0,
       "stale": false,
       "error_class": "",
@@ -1388,9 +1388,9 @@
       "source": "Out.be",
       "method": "recipe",
       "found": 9,
-      "kept": 0,
-      "carried": 3,
-      "stale": true,
+      "kept": 2,
+      "carried": 0,
+      "stale": false,
       "error_class": "",
       "note": ""
     },
@@ -1401,8 +1401,8 @@
       "kept": 0,
       "carried": 0,
       "stale": true,
-      "error_class": "site",
-      "note": "ics: ReadTimeout: HTTPSConnectionPool(host='brasserie-illegaal.com', port=443): Read timed out. (read timeout=25)"
+      "error_class": "parse",
+      "note": "ics: nothing found"
     },
     {
       "source": "Craft Studios",
@@ -1667,42 +1667,6 @@
       "tags": []
     },
     {
-      "title": "Armageddon Time",
-      "start": "2026-12-30T14:00:00+01:00",
-      "end": null,
-      "all_day": false,
-      "location": "Flagey, Flagey",
-      "description": "Armageddon Time Wed 30 Dec 14:00 Studio 5 cinema € 7,00–€ 10,50 dates dates Wed 30 Dec 14:00 tickets Sun 13 Dec 18:30 Past event Tue 22 Dec 15:45 Past event",
-      "url": "https://www.flagey.be/en/agenda/armageddon-time-fc8d",
-      "image": null,
-      "source": "Flagey",
-      "price_min": 7.0,
-      "price_max": 10.5,
-      "uid": "cb5c9b6704722c08",
-      "colour": "#1B6FE0",
-      "detail_checked": 4,
-      "category": "film-cinema",
-      "tags": []
-    },
-    {
-      "title": "Lucy Lost",
-      "start": "2026-12-30T16:10:00+01:00",
-      "end": null,
-      "all_day": false,
-      "location": "Flagey, Flagey",
-      "description": "Lucy Lost Wed 30 Dec 16:10 Studio 5 cinema animation € 7,00–€ 10,50 dates dates Wed 30 Dec 16:10 tickets Wed 28 Oct 14:45 Past event Fri 30 Oct 14:00 Past event Sun 8 Nov 14:00 Past event Tue 22 Dec 14:00 Past event",
-      "url": "https://www.flagey.be/en/agenda/lucy-lost-b55c",
-      "image": null,
-      "source": "Flagey",
-      "price_min": 7.0,
-      "price_max": 10.5,
-      "uid": "9f65c1f1168360ab",
-      "colour": "#1B6FE0",
-      "detail_checked": 4,
-      "category": "film-cinema",
-      "tags": []
-    },
-    {
       "title": "Gathering: Back to la Bourse for Palestine!",
       "start": "2026-12-30T18:00:00+00:00",
       "end": "2026-12-30T19:00:00+00:00",
@@ -1725,46 +1689,6 @@
         "evening"
       ],
       "tags_llm_done": true
-    },
-    {
-      "title": "Club Kid",
-      "start": "2026-12-30T18:00:00+01:00",
-      "end": null,
-      "all_day": false,
-      "location": "Flagey, Flagey",
-      "description": "Club Kid Wed 30 Dec 18:00 Studio 5 cinema € 7,00–€ 10,50 dates dates Wed 30 Dec 18:00 tickets Wed 11 Nov 18:50 Past event Sat 14 Nov 21:05 Past event Sun 15 Nov 21:00 Past event Sat 21 Nov 21:00 Past event Sun 22 Nov 20:35 Past event Fri 27 Nov 18:50 Past event Sat 28 Nov 14:15 Past event Sat 5 Dec",
-      "url": "https://www.flagey.be/en/agenda/club-kid-69fq",
-      "image": null,
-      "source": "Flagey",
-      "price_min": 7.0,
-      "price_max": 10.5,
-      "uid": "fe488eab78563dda",
-      "colour": "#1B6FE0",
-      "detail_checked": 4,
-      "category": "film-cinema",
-      "tags": [
-        "evening"
-      ]
-    },
-    {
-      "title": "dans 5h Manifestation Weekly Protest Bourse Brussels Mercredi 30 décembre 2026 à 18:00 Bruxelles - 1000",
-      "start": "2026-12-30T18:00:00+01:00",
-      "end": null,
-      "all_day": false,
-      "location": "Bruxelles, Bourse, 1000 Brussels, Bruxelles",
-      "description": "dans 5h Manifestation Weekly Protest Bourse Brussels Mercredi 30 décembre 2026 à 18:00 Bruxelles - 1000",
-      "url": "https://protestbase.be/event/eae6b092-0c6a-4cf1-b817-d9413d231e66",
-      "image": "https://protestbase.be/og.jpg",
-      "source": "Protestbase Bruxelles",
-      "price_min": null,
-      "price_max": null,
-      "uid": "54c5c9a67241b807",
-      "colour": "#E07A00",
-      "detail_checked": 4,
-      "category": "activism-justice",
-      "tags": [
-        "evening"
-      ]
     },
     {
       "title": "CUBA - Rassemblement Solidarité",
@@ -1807,26 +1731,6 @@
       ]
     },
     {
-      "title": "You can see everything",
-      "start": "2026-12-30T20:20:00+01:00",
-      "end": null,
-      "all_day": false,
-      "location": "Flagey, Flagey",
-      "description": "You can see everything Wed 30 Dec - Sat 23 Jan Studio 5 cinema documentary € 7,00–€ 10,50 dates dates Wed 30 Dec 20:20 sold-out Thu 31 Dec 15:45 tickets Sat 2 Jan 19:55 last tickets Thu 7 Jan 20:50 tickets Sat 9 Jan 17:45 tickets Sun 10 Jan 15:30 tickets Wed 13 Jan 16:00 tickets Fri 15 Jan 20:55 tic",
-      "url": "https://www.flagey.be/en/agenda/you-can-see-everything-yhpn",
-      "image": null,
-      "source": "Flagey",
-      "price_min": 7.0,
-      "price_max": 10.5,
-      "uid": "25243dbe31e65515",
-      "colour": "#1B6FE0",
-      "detail_checked": 4,
-      "category": "film-cinema",
-      "tags": [
-        "evening"
-      ]
-    },
-    {
       "title": "Fuse presents: NYE w/ Len Faki & Steffi",
       "start": "2026-12-31T00:00:00+01:00",
       "end": null,
@@ -1863,25 +1767,6 @@
       "tags": []
     },
     {
-      "title": "MORRISSEY 31 déc 2026 Concerts Pop / Rock / Pop-Rock Forest National Forest - Bruxelles Le soir du Nouvel An, Morrissey se produira à Fore",
-      "start": "2026-12-31T00:00:00+01:00",
-      "end": null,
-      "all_day": true,
-      "location": "Forest National, Av. Victor Rousseau 208, 1190 Forest, Belgique, Forest",
-      "description": "MORRISSEY 31 déc 2026 Concerts Pop / Rock / Pop-Rock Forest National Forest - Bruxelles Le soir du Nouvel An, Morrissey se produira à Forest National à Bruxelles avec un concept de soirée complète. Connu comme le frontman de The Smiths, il est une figure majeure de la pop alternative et",
-      "url": "https://www.out.be/fr/evenements/208562_morrissey.html",
-      "image": "https://www.out.be/assets/img/logo-outbe.svg",
-      "source": "Out.be",
-      "price_min": 20.99,
-      "price_max": 27.99,
-      "uid": "14c97952acf6de69",
-      "colour": "#8A7500",
-      "detail_checked": 4,
-      "category": "music",
-      "tags": [],
-      "stale": true
-    },
-    {
       "title": "Viva Carmen !",
       "start": "2026-12-31T14:00:00+01:00",
       "end": null,
@@ -1894,6 +1779,24 @@
       "price_min": 7.0,
       "price_max": 10.5,
       "uid": "3f76d7f634ab5e0c",
+      "colour": "#1B6FE0",
+      "detail_checked": 4,
+      "category": "film-cinema",
+      "tags": []
+    },
+    {
+      "title": "You can see everything",
+      "start": "2026-12-31T15:45:00+01:00",
+      "end": null,
+      "all_day": false,
+      "location": "Flagey, Flagey",
+      "description": "You can see everything Thu 31 Dec - Sat 23 Jan Studio 5 cinema documentary € 7,00–€ 10,50 dates dates Thu 31 Dec 15:45 tickets Sat 2 Jan 19:55 last tickets Thu 7 Jan 20:50 tickets Sat 9 Jan 17:45 tickets Sun 10 Jan 15:30 tickets Wed 13 Jan 16:00 tickets Fri 15 Jan 20:55 tickets Fri 22 Jan 16:00 tick",
+      "url": "https://www.flagey.be/en/agenda/you-can-see-everything-yhpn",
+      "image": null,
+      "source": "Flagey",
+      "price_min": 7.0,
+      "price_max": 10.5,
+      "uid": "4f2b52f81d911d78",
       "colour": "#1B6FE0",
       "detail_checked": 4,
       "category": "film-cinema",
@@ -2053,25 +1956,6 @@
       ]
     },
     {
-      "title": "The Nutcracker - Ballet and Orchestra 02 janv 2027 Théatre / Spectacles Danses Forest National Forest - Bruxelles « Casse-Noisette » est u",
-      "start": "2027-01-02T00:00:00+01:00",
-      "end": null,
-      "all_day": true,
-      "location": "Forest National, Av. Victor Rousseau 208, 1190 Forest, Belgique, Forest",
-      "description": "The Nutcracker - Ballet and Orchestra 02 janv 2027 Théatre / Spectacles Danses Forest National Forest - Bruxelles « Casse-Noisette » est une fête pour les sens. Le Paris Ballet Theater présente le chef-d’œuvre de Tchaïkovski avec une troupe de danseurs d’exception, un orchestre riche et un spectac",
-      "url": "https://www.out.be/fr/evenements/192749_the-nutcracker-ballet-and-orchestra.html",
-      "image": "https://www.out.be/assets/img/logo-outbe.svg",
-      "source": "Out.be",
-      "price_min": null,
-      "price_max": null,
-      "uid": "862c1cd9d54ba531",
-      "colour": "#8A7500",
-      "detail_checked": 4,
-      "category": "culture-arts",
-      "tags": [],
-      "stale": true
-    },
-    {
       "title": "Go Away Sorrow of the World - Robbert&Frank Frank&Robbert",
       "start": "2027-01-02T11:00:00+01:00",
       "end": null,
@@ -2159,6 +2043,42 @@
       "colour": "#8A7500",
       "detail_checked": 4,
       "category": "other",
+      "tags": []
+    },
+    {
+      "title": "Visite de la Maison d'Erasme",
+      "start": "2027-01-03T11:00:00+01:00",
+      "end": null,
+      "all_day": false,
+      "location": "",
+      "description": "03 Visite de la Maison d'Erasme",
+      "url": "https://anderlecht.be/fr/agenda/visite-de-la-maison-d-erasme",
+      "image": null,
+      "source": "Anderlecht (commune agenda)",
+      "price_min": null,
+      "price_max": null,
+      "uid": "f518ef3da09cad3f",
+      "colour": "#8A7500",
+      "detail_checked": 4,
+      "category": "other",
+      "tags": []
+    },
+    {
+      "title": "Concert de nouvel an avec le Belgian National Orchestra 03 janv 2027 Concerts Classique / Contemporain / Baroque / Carillons Palais des Beau",
+      "start": "2027-01-03T11:00:00+01:00",
+      "end": null,
+      "all_day": false,
+      "location": "Palais des Beaux-Arts de Bruxelles - Bozar, Rue Ravenstein 23, 1000 Bruxelles, Belgique, Bruxelles",
+      "description": "Concert de nouvel an avec le Belgian National Orchestra 03 janv 2027 Concerts Classique / Contemporain / Baroque / Carillons Palais des Beaux-Arts de Bruxelles - Bozar Bruxelles - Bruxelles Le concert du Nouvel An est une tradition festive : une musique pour lever son verre, ouvrir l’année avec le",
+      "url": "https://www.out.be/fr/evenements/222976_concert-de-nouvel-an-avec-le-belgian-national-orchestra.html",
+      "image": "https://www.out.be/assets/img/logo-outbe.svg",
+      "source": "Out.be",
+      "price_min": null,
+      "price_max": null,
+      "uid": "38884e7bc930f115",
+      "colour": "#8A7500",
+      "detail_checked": 4,
+      "category": "music",
       "tags": []
     },
     {
@@ -2257,6 +2177,24 @@
       "tags": []
     },
     {
+      "title": "Formation d’aide-ménagèr.e Titres services",
+      "start": "2027-01-04T10:00:00+01:00",
+      "end": null,
+      "all_day": false,
+      "location": "",
+      "description": "04 Formation d’aide-ménagèr.e Titres services",
+      "url": "https://anderlecht.be/fr/agenda/formation-d-aide-menagere-titres-services-1",
+      "image": null,
+      "source": "Anderlecht (commune agenda)",
+      "price_min": null,
+      "price_max": null,
+      "uid": "755bd85ebc19c5d5",
+      "colour": "#8A7500",
+      "detail_checked": 4,
+      "category": "other",
+      "tags": []
+    },
+    {
       "title": "Au Poche Saison 26-27 5 — 23 janvier 2027 PARADIS Kae Tempest / Denis Laujol Découvrir",
       "start": "2027-01-05T00:00:00+01:00",
       "end": "2027-01-23T00:00:00+01:00",
@@ -2275,6 +2213,24 @@
       "tags": [
         "recurring"
       ]
+    },
+    {
+      "title": "FEMMES DÉVOILÉES ET HOMMES EN FLEURS 05 janv 2027 Expos Le Marni Ixelles - Bruxelles Meurtri, ravagé, exploité de toutes parts et endeuill",
+      "start": "2027-01-05T00:00:00+01:00",
+      "end": null,
+      "all_day": true,
+      "location": "Théâtre Marni, 25 Rue de Vergnies, 1050 Ixelles, Bruxelles, Belgique, Ixelles",
+      "description": "FEMMES DÉVOILÉES ET HOMMES EN FLEURS 05 janv 2027 Expos Le Marni Ixelles - Bruxelles Meurtri, ravagé, exploité de toutes parts et endeuillé sans discontinu depuis tant de décennies, l'Afghanistan est pourtant un pays de beautés… trop souvent cachées (la burqa est l'instrument le plus",
+      "url": "https://www.out.be/fr/evenements/226976_femmes-devoilees-et-hommes-en-fleurs.html",
+      "image": "https://www.out.be/assets/img/logo-outbe.svg",
+      "source": "Out.be",
+      "price_min": 5.0,
+      "price_max": 5.0,
+      "uid": "d17334012ffdecef",
+      "colour": "#8A7500",
+      "detail_checked": 4,
+      "category": "other",
+      "tags": []
     },
     {
       "title": "Club de lecture",
@@ -2662,8 +2618,7 @@
         "recurring",
         "registration-required"
       ],
-      "tags_llm_done": true,
-      "stale": true
+      "tags_llm_done": true
     },
     {
       "title": "Jan 08 Sold Out VISION BOARD NIGHT Ixelles , Belgium Atelier ponctuel Event Sold Out Event Info",
@@ -3101,8 +3056,7 @@
         "recurring",
         "registration-required"
       ],
-      "tags_llm_done": true,
-      "stale": true
+      "tags_llm_done": true
     },
     {
       "title": "Objectif 10 milliards : aidons les riches à contribuer - Atelier 2",
@@ -3353,6 +3307,26 @@
       ]
     },
     {
+      "title": "Fini de rire",
+      "start": "2027-01-13T20:50:00+01:00",
+      "end": null,
+      "all_day": false,
+      "location": "Flagey, Flagey",
+      "description": "Fini de rire Wed 13 Jan - Sat 23 Jan Studio 5 cinema new release € 7,00–€ 10,50 dates dates Wed 13 Jan 20:50 tickets Fri 15 Jan 16:45 tickets Sat 23 Jan 14:30 tickets",
+      "url": "https://www.flagey.be/en/agenda/fini-de-rire-jgkf",
+      "image": null,
+      "source": "Flagey",
+      "price_min": 7.0,
+      "price_max": 10.5,
+      "uid": "bb1ce960e42f7d3a",
+      "colour": "#1B6FE0",
+      "detail_checked": 4,
+      "category": "film-cinema",
+      "tags": [
+        "evening"
+      ]
+    },
+    {
       "title": "Écouter Pause general jeu 14 janv '27 AB Club Joe Yorke + Mad Codiouf Maître du dub, chanteur et compositeur britannique, inspiré par le pos",
       "start": "2027-01-14T19:00:00+01:00",
       "end": null,
@@ -3427,6 +3401,46 @@
       "detail_checked": 4,
       "category": "activism-justice",
       "tags": []
+    },
+    {
+      "title": "Jazz on Screen",
+      "start": "2027-01-14T17:00:00+01:00",
+      "end": null,
+      "all_day": false,
+      "location": "Flagey, Flagey",
+      "description": "Jazz on Screen Everybody digs Bill Evans Brussels Jazz Festival Thu 14 Jan and Sun 24 Jan Studio 5 cinema documentary special screening € 7,00–€ 10,50 dates dates Thu 14 Jan 17:00 tickets Sun 24 Jan 18:30 tickets",
+      "url": "https://www.flagey.be/en/agenda/jazz-on-screen-9f1q",
+      "image": null,
+      "source": "Flagey",
+      "price_min": 7.0,
+      "price_max": 10.5,
+      "uid": "7a38822cd64e9ba4",
+      "colour": "#1B6FE0",
+      "detail_checked": 4,
+      "category": "film-cinema",
+      "tags": [
+        "evening"
+      ]
+    },
+    {
+      "title": "La maison au bout de la rue",
+      "start": "2027-01-14T19:00:00+01:00",
+      "end": null,
+      "all_day": false,
+      "location": "Flagey, Flagey",
+      "description": "La maison au bout de la rue Thu 14 Jan 19:00 Studio 5 cinema new release documentary special screening Tickets Normal € 10,50 -12 € 7,00 -26 € 8,50 65+ € 8,50 € 7,00–€ 10,50 tickets",
+      "url": "https://www.flagey.be/en/agenda/la-maison-au-bout-de-la-rue-9f81",
+      "image": null,
+      "source": "Flagey",
+      "price_min": 7.0,
+      "price_max": 26.0,
+      "uid": "8c87f5d60da609b5",
+      "colour": "#1B6FE0",
+      "detail_checked": 4,
+      "category": "film-cinema",
+      "tags": [
+        "evening"
+      ]
     },
     {
       "title": "Bâtir Tickets",
@@ -3528,7 +3542,7 @@
       "end": null,
       "all_day": false,
       "location": "",
-      "description": "general ven 15 janv '27 AB Grande salle Imminence + August Burns Red Live in Concert – Axis Mundi: Europe 2027. Live with String Quartet Concert Acheter",
+      "description": "general ven 15 janv '27 AB Grande salle Imminence + August Burns Red Live in Concert – Axis Mundi: Europe 2027. Live with String Quartet Concert Derniers tickets",
       "url": "https://www.abconcerts.be/fr/agenda/imminence/a10Qw00000FCUrJIAX",
       "image": "https://abconcerts.be/assets/website/components/images/og-image.1c2180e4.png",
       "source": "Ancienne Belgique",
@@ -3999,7 +4013,7 @@
       "all_day": false,
       "location": "l'amour fou, Chaussée d'Ixelles 185, Ixelles, Ixelles",
       "description": "Would you like to improve your language skills and networking in a casual atmosphere? This event is for you! All languages welcome! Everyone is welcome! The aim is to speak with native/fluent speakers of your target language(s). You'll be around all types of people throughout the whole event. We will be in a private area. A great atmosphere is guaranteed! You'll have to order a drink to attend the event 😀 Don't hesitate to contact us for any further information",
-      "url": "https://www.meetup.com/brusselsinternationalhubevents/events/lprnrtykccbzb/",
+      "url": "https://www.meetup.com/brusselsinternationalhubevents/events/318020213/",
       "image": "https://secure.meetupstatic.com/photos/event/2/8/2/e/600_528130286.jpeg",
       "source": "Brussels International Hub Events (Meetup)",
       "price_min": 150.0,
@@ -4075,22 +4089,21 @@
         "recurring",
         "registration-required"
       ],
-      "tags_llm_done": true,
-      "stale": true
+      "tags_llm_done": true
     },
     {
-      "title": "Jan 20 LINOCUT - POSTCARD Ixelles , Belgium Cours régulier Get Tickets",
+      "title": "Jan 20 Sold Out LINOCUT - POSTCARD Ixelles , Belgium Cours régulier Sold Out Event Info",
       "start": "2027-01-20T00:00:00+01:00",
       "end": null,
       "all_day": true,
       "location": "",
-      "description": "Jan 20 LINOCUT - POSTCARD Ixelles , Belgium Cours régulier Get Tickets",
+      "description": "Jan 20 Sold Out LINOCUT - POSTCARD Ixelles , Belgium Cours régulier Sold Out Event Info",
       "url": "https://www.craft-studios.be/en/event/linocut-postcard-310/register",
       "image": "https://www.craft-studios.be/web/image/website/1/social_default_image",
       "source": "Craft Studios",
-      "price_min": 35.0,
-      "price_max": 35.0,
-      "uid": "9046c2722bf40633",
+      "price_min": null,
+      "price_max": null,
+      "uid": "835990cf70a96f2d",
       "colour": "#1B6FE0",
       "detail_checked": 4,
       "category": "other",
@@ -4334,25 +4347,6 @@
       "tags": []
     },
     {
-      "title": "Paradis 04 23 janv 2027 Théatre / Spectacles Théâtre de Poche Bruxelles - Bruxelles De Kae Tempest par Denis LaujolLa presse : Un texte au",
-      "start": "2027-01-23T00:00:00+01:00",
-      "end": null,
-      "all_day": true,
-      "location": "",
-      "description": "Paradis 04 23 janv 2027 Théatre / Spectacles Théâtre de Poche Bruxelles - Bruxelles De Kae Tempest par Denis LaujolLa presse : Un texte au rythme effréné, captivant et solaire. Rares sont les scènes qui ne vibrent pas de drame, d'humour, ou des deux… The Londonist à la création de Pa",
-      "url": "https://www.out.be/fr/evenements/207299_paradis.html",
-      "image": "https://www.out.be/assets/img/logo-outbe.svg",
-      "source": "Out.be",
-      "price_min": null,
-      "price_max": null,
-      "uid": "a84e6faddf05264c",
-      "colour": "#8A7500",
-      "detail_checked": 4,
-      "category": "culture-arts",
-      "tags": [],
-      "stale": true
-    },
-    {
       "title": "Surveillée et Punie Tickets",
       "start": "2027-01-23T18:00:00+01:00",
       "end": null,
@@ -4488,8 +4482,7 @@
       "category": "music",
       "tags": [
         "recurring"
-      ],
-      "stale": true
+      ]
     },
     {
       "title": "mardi 26 janvier 2027 Soutien Les nuances de l’outreach : hors les murs, aux côtés des personnes, entre les maillons Mardi 26 janvier 2027 à",
@@ -4583,6 +4576,24 @@
       "price_max": 20.0,
       "uid": "aeafd099d29b9571",
       "colour": "#00937A",
+      "detail_checked": 4,
+      "category": "other",
+      "tags": []
+    },
+    {
+      "title": "mercredi 27 janvier 2027 Soutien Collecte citoyenne de téléphones portables pour les personnes détenues en centres fermés Mercredi 27 janvie",
+      "start": "2027-01-27T14:00:00+01:00",
+      "end": null,
+      "all_day": false,
+      "location": "Schaerbeek, 297 Rue du Tilleul - Lindestraat, Schaerbeek",
+      "description": "mercredi 27 janvier 2027 Soutien Collecte citoyenne de téléphones portables pour les personnes détenues en centres fermés Mercredi 27 janvier 2027 à 14:00 Schaerbeek - 1030",
+      "url": "https://protestbase.be/event/64855448-b07f-48f0-ad23-7e511eea6100",
+      "image": "https://protestbase.be/og.jpg",
+      "source": "Protestbase Bruxelles",
+      "price_min": null,
+      "price_max": null,
+      "uid": "70ad9f337ba4e6c3",
+      "colour": "#E07A00",
       "detail_checked": 4,
       "category": "other",
       "tags": []
@@ -5060,8 +5071,7 @@
       "category": "culture-arts",
       "tags": [
         "recurring"
-      ],
-      "stale": true
+      ]
     },
     {
       "title": "Satoru Toma 02.02.2027 > 29.06.2027 Kanji Atelier Calligraphie",
@@ -5175,8 +5185,7 @@
       "category": "culture-arts",
       "tags": [
         "recurring"
-      ],
-      "stale": true
+      ]
     },
     {
       "title": "4 fév",
@@ -5462,8 +5471,7 @@
       "category": "culture-arts",
       "tags": [
         "recurring"
-      ],
-      "stale": true
+      ]
     },
     {
       "title": "Et pourtant le soleil se lève",
@@ -5703,8 +5711,7 @@
       "colour": "#8A7500",
       "detail_checked": 4,
       "category": "other",
-      "tags": [],
-      "stale": true
+      "tags": []
     },
     {
       "title": "Ravages éditions : Soirée anniversaire",
@@ -5743,8 +5750,7 @@
       "category": "culture-arts",
       "tags": [
         "recurring"
-      ],
-      "stale": true
+      ]
     },
     {
       "title": "TechTuesday 874",
@@ -6097,8 +6103,7 @@
       "category": "culture-arts",
       "tags": [
         "recurring"
-      ],
-      "stale": true
+      ]
     },
     {
       "title": "TechTuesday 876",
@@ -6286,8 +6291,7 @@
       "category": "culture-arts",
       "tags": [
         "recurring"
-      ],
-      "stale": true
+      ]
     },
     {
       "title": "La nouvelle compagnie des sens",
@@ -6508,8 +6512,7 @@
       "category": "culture-arts",
       "tags": [
         "recurring"
-      ],
-      "stale": true
+      ]
     },
     {
       "title": "TechTuesday 879",
@@ -6547,8 +6550,7 @@
       "colour": "#8A7500",
       "detail_checked": 4,
       "category": "culture-arts",
-      "tags": [],
-      "stale": true
+      "tags": []
     },
     {
       "title": "ReLiées",
@@ -6813,27 +6815,6 @@
       ]
     },
     {
-      "title": "Hewa Rwanda",
-      "start": "2027-04-07T00:00:00+02:00",
-      "end": "2027-04-11T00:00:00+02:00",
-      "all_day": true,
-      "location": "",
-      "description": "7 > 11 April 2027 Musical lecture Hewa Rwanda Dorcy Rugamba Majnun A leading figure on the Rwandan cultural scene, the writer Dorcy Rugamba offers us a deeply moving account, conveyed by a voice of rare intensity.",
-      "url": "https://www.theatrenational.be/en/activities/4704-hewa-rwanda-o-dorcy-rugamba-majnun",
-      "image": "https://www.theatrenational.be/en/image/og/image/7175",
-      "source": "Théâtre National Wallonie-Bruxelles",
-      "price_min": null,
-      "price_max": null,
-      "uid": "b5f277ffd2a79478",
-      "colour": "#8A7500",
-      "detail_checked": 4,
-      "category": "music",
-      "tags": [
-        "recurring"
-      ],
-      "stale": true
-    },
-    {
       "title": "Gahugu Gato (Petit Pays) Gaël Faye Dida Nibagwire Frédéric Fisbach",
       "start": "2027-04-07T00:00:00+02:00",
       "end": "2027-04-11T00:00:00+02:00",
@@ -6851,8 +6832,27 @@
       "category": "music",
       "tags": [
         "recurring"
-      ],
-      "stale": true
+      ]
+    },
+    {
+      "title": "Hewa Rwanda",
+      "start": "2027-04-07T00:00:00+02:00",
+      "end": "2027-04-11T00:00:00+02:00",
+      "all_day": true,
+      "location": "",
+      "description": "7 > 11 April 2027 Musical lecture Hewa Rwanda Dorcy Rugamba Majnun A leading figure on the Rwandan cultural scene, the writer Dorcy Rugamba offers us a deeply moving account, conveyed by a voice of rare intensity.",
+      "url": "https://www.theatrenational.be/en/activities/4704-hewa-rwanda-o-dorcy-rugamba-majnun",
+      "image": "https://www.theatrenational.be/en/image/og/image/7175",
+      "source": "Théâtre National Wallonie-Bruxelles",
+      "price_min": null,
+      "price_max": null,
+      "uid": "b5f277ffd2a79478",
+      "colour": "#8A7500",
+      "detail_checked": 4,
+      "category": "music",
+      "tags": [
+        "recurring"
+      ]
     },
     {
       "title": "Open Coworking Day: Join and Cowork on Your Projects",
@@ -6928,8 +6928,7 @@
       "colour": "#8A7500",
       "detail_checked": 4,
       "category": "culture-arts",
-      "tags": [],
-      "stale": true
+      "tags": []
     },
     {
       "title": "Open Coworking Day: Join and Cowork on Your Projects",
