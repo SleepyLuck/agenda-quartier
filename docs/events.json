@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-31T13:59:32.729774+01:00",
+  "generated": "2026-12-31T22:44:44.072346+01:00",
   "timezone": "Europe/Brussels",
   "sources": [
     {
@@ -42,7 +42,7 @@
       "name": "Le Jacques Franck",
       "url": "https://www.lejacquesfranck.be/agenda",
       "colour": "#7B49D6",
-      "count": 3,
+      "count": 4,
       "method": "recipe",
       "stale": false,
       "last_ok": "2026-12-31"
@@ -151,7 +151,7 @@
       "url": "https://www.senghor.be/agenda/",
       "colour": "#E8336D",
       "count": 5,
-      "method": "none",
+      "method": "browser",
       "stale": true,
       "last_ok": "2026-10-03"
     },
@@ -214,9 +214,9 @@
       "url": "https://cbcs.be/agenda/?ical=1",
       "colour": "#8A7500",
       "count": 4,
-      "method": "none",
-      "stale": true,
-      "last_ok": "2026-12-30"
+      "method": "ics",
+      "stale": false,
+      "last_ok": "2026-12-31"
     },
     {
       "name": "Quefaire.be brocantes (Brussels region)",
@@ -501,7 +501,7 @@
       "name": "Out.be",
       "url": "https://www.out.be/fr/",
       "colour": "#8A7500",
-      "count": 5,
+      "count": 1,
       "method": "recipe",
       "stale": false,
       "last_ok": "2026-12-31"
@@ -851,8 +851,8 @@
       "kept": 0,
       "carried": 0,
       "stale": true,
-      "error_class": "billing",
-      "note": "browser: 401 Unauthorized: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiZqF4VUcrTjbKV6oucL5\"}"
+      "error_class": "site",
+      "note": "browser: robots.txt disallows https://www.pianofabriek.be/activiteiten"
     },
     {
       "source": "La Tricoterie",
@@ -872,13 +872,13 @@
       "carried": 0,
       "stale": true,
       "error_class": "billing",
-      "note": "llm: skipped (billing failure earlier this run)"
+      "note": "llm: 401 Unauthorized: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiaXZ9BRjcoyzXVdb5MoP\"}"
     },
     {
       "source": "Le Jacques Franck",
       "method": "recipe",
-      "found": 3,
-      "kept": 3,
+      "found": 4,
+      "kept": 4,
       "carried": 0,
       "stale": false,
       "error_class": "",
@@ -982,7 +982,7 @@
       "carried": 0,
       "stale": true,
       "error_class": "site",
-      "note": "impersonate: ModuleNotFoundError: No module named 'curl_cffi'"
+      "note": "impersonate: robots.txt disallows https://www.tenweyngaert.be/activiteiten"
     },
     {
       "source": "Park Poétik",
@@ -996,13 +996,13 @@
     },
     {
       "source": "Le Senghor",
-      "method": "none",
-      "found": 0,
+      "method": "browser",
+      "found": 9,
       "kept": 0,
       "carried": 5,
       "stale": true,
-      "error_class": "billing",
-      "note": "browser: jsonld/recipe empty, llm skipped (billing failure earlier this run)"
+      "error_class": "",
+      "note": ""
     },
     {
       "source": "Flagey",
@@ -1066,13 +1066,13 @@
     },
     {
       "source": "CBCS (Brussels social sector agenda)",
-      "method": "none",
-      "found": 0,
-      "kept": 0,
-      "carried": 4,
-      "stale": true,
-      "error_class": "site",
-      "note": "ics: HTTPError: 503 Server Error: Service Unavailable for url: https://cbcs.be/agenda/?ical=1"
+      "method": "ics",
+      "found": 5,
+      "kept": 4,
+      "carried": 0,
+      "stale": false,
+      "error_class": "",
+      "note": ""
     },
     {
       "source": "Quefaire.be brocantes (Brussels region)",
@@ -1388,7 +1388,7 @@
       "source": "Out.be",
       "method": "recipe",
       "found": 9,
-      "kept": 5,
+      "kept": 1,
       "carried": 0,
       "stale": false,
       "error_class": "",
@@ -1613,26 +1613,6 @@
       "tags": []
     },
     {
-      "title": "MORRISSEY 31 déc 2026 Concerts Pop / Rock / Pop-Rock Forest National Forest - Bruxelles Le soir du Nouvel An, Morrissey se produira à Fore",
-      "start": "2026-12-31T22:30:00+01:00",
-      "end": null,
-      "all_day": false,
-      "location": "Forest National, Av. Victor Rousseau 208, 1190 Forest, Belgique, Forest",
-      "description": "MORRISSEY 31 déc 2026 Concerts Pop / Rock / Pop-Rock Forest National Forest - Bruxelles Le soir du Nouvel An, Morrissey se produira à Forest National à Bruxelles avec un concept de soirée complète. Connu comme le frontman de The Smiths, il est une figure majeure de la pop alternative et",
-      "url": "https://www.out.be/fr/evenements/208562_morrissey.html",
-      "image": "https://www.out.be/assets/img/logo-outbe.svg",
-      "source": "Out.be",
-      "price_min": 10.0,
-      "price_max": 27.99,
-      "uid": "14c97952acf6de69",
-      "colour": "#8A7500",
-      "detail_checked": 4,
-      "category": "music",
-      "tags": [
-        "late-night"
-      ]
-    },
-    {
       "title": "Expo TW - Collectief le 180",
       "start": "2026-12-31T09:00:00+01:00",
       "end": null,
@@ -1684,42 +1664,6 @@
       "colour": "#7B49D6",
       "detail_checked": 4,
       "category": "culture-arts",
-      "tags": []
-    },
-    {
-      "title": "Viva Carmen !",
-      "start": "2026-12-31T14:00:00+01:00",
-      "end": null,
-      "all_day": false,
-      "location": "Flagey, Flagey",
-      "description": "Viva Carmen ! Thu 31 Dec and Sun 10 Jan Studio 5 cinema new release € 7,00–€ 10,50 dates dates Thu 31 Dec 14:00 tickets Sun 10 Jan 13:45 tickets Wed 23 Dec 14:45 Past event Sat 26 Dec 14:15 Past event Tue 29 Dec 14:00 Past event",
-      "url": "https://www.flagey.be/en/agenda/viva-carmen-rslt",
-      "image": null,
-      "source": "Flagey",
-      "price_min": 7.0,
-      "price_max": 10.5,
-      "uid": "3f76d7f634ab5e0c",
-      "colour": "#1B6FE0",
-      "detail_checked": 4,
-      "category": "film-cinema",
-      "tags": []
-    },
-    {
-      "title": "You can see everything",
-      "start": "2026-12-31T15:45:00+01:00",
-      "end": null,
-      "all_day": false,
-      "location": "Flagey, Flagey",
-      "description": "You can see everything Thu 31 Dec - Sat 23 Jan Studio 5 cinema documentary € 7,00–€ 10,50 dates dates Thu 31 Dec 15:45 tickets Sat 2 Jan 19:55 last tickets Thu 7 Jan 20:50 tickets Sat 9 Jan 17:45 tickets Sun 10 Jan 15:30 tickets Wed 13 Jan 16:00 tickets Fri 15 Jan 20:55 tickets Fri 22 Jan 16:00 tick",
-      "url": "https://www.flagey.be/en/agenda/you-can-see-everything-yhpn",
-      "image": null,
-      "source": "Flagey",
-      "price_min": 7.0,
-      "price_max": 10.5,
-      "uid": "4f2b52f81d911d78",
-      "colour": "#1B6FE0",
-      "detail_checked": 4,
-      "category": "film-cinema",
       "tags": []
     },
     {
@@ -1786,7 +1730,7 @@
       "all_day": false,
       "location": "",
       "description": "01 Formation d’aide-ménagèr.e Titres services",
-      "url": "https://anderlecht.be/index.php/fr/agenda/formation-d-aide-menagere-titres-services-1",
+      "url": "https://anderlecht.be/fr/agenda/formation-d-aide-menagere-titres-services-1",
       "image": null,
       "source": "Anderlecht (commune agenda)",
       "price_min": null,
@@ -1804,7 +1748,7 @@
       "all_day": false,
       "location": "",
       "description": "01 Go Away Sorrow of the World - Robbert&Frank Frank&Robbert",
-      "url": "https://anderlecht.be/index.php/fr/agenda/go-away-sorrow-world-robbertfrank-frankrobbert",
+      "url": "https://anderlecht.be/fr/agenda/go-away-sorrow-world-robbertfrank-frankrobbert",
       "image": null,
       "source": "Anderlecht (commune agenda)",
       "price_min": null,
@@ -1840,7 +1784,7 @@
       "all_day": false,
       "location": "",
       "description": "01 Visites de la Brasserie de l'Ermitage",
-      "url": "https://anderlecht.be/index.php/fr/agenda/visites-de-la-brasserie-de-l-ermitage",
+      "url": "https://anderlecht.be/fr/agenda/visites-de-la-brasserie-de-l-ermitage",
       "image": null,
       "source": "Anderlecht (commune agenda)",
       "price_min": null,
@@ -1900,7 +1844,7 @@
       "all_day": false,
       "location": "",
       "description": "02 Go Away Sorrow of the World - Robbert&Frank Frank&Robbert",
-      "url": "https://anderlecht.be/index.php/fr/agenda/go-away-sorrow-world-robbertfrank-frankrobbert",
+      "url": "https://anderlecht.be/fr/agenda/go-away-sorrow-world-robbertfrank-frankrobbert",
       "image": null,
       "source": "Anderlecht (commune agenda)",
       "price_min": null,
@@ -1918,7 +1862,7 @@
       "all_day": false,
       "location": "",
       "description": "02 Visite de la Maison d'Erasme",
-      "url": "https://anderlecht.be/index.php/fr/agenda/visite-de-la-maison-d-erasme",
+      "url": "https://anderlecht.be/fr/agenda/visite-de-la-maison-d-erasme",
       "image": null,
       "source": "Anderlecht (commune agenda)",
       "price_min": null,
@@ -1954,7 +1898,7 @@
       "all_day": false,
       "location": "",
       "description": "02 Visites de la Brasserie de l'Ermitage",
-      "url": "https://anderlecht.be/index.php/fr/agenda/visites-de-la-brasserie-de-l-ermitage",
+      "url": "https://anderlecht.be/fr/agenda/visites-de-la-brasserie-de-l-ermitage",
       "image": null,
       "source": "Anderlecht (commune agenda)",
       "price_min": null,
@@ -1986,13 +1930,33 @@
       ]
     },
     {
+      "title": "You can see everything",
+      "start": "2027-01-02T19:55:00+01:00",
+      "end": null,
+      "all_day": false,
+      "location": "Flagey, Flagey",
+      "description": "You can see everything Sat 2 Jan - Sat 23 Jan Studio 5 cinema documentary € 7,00–€ 10,50 dates dates Sat 2 Jan 19:55 last tickets Thu 7 Jan 20:50 tickets Sat 9 Jan 17:45 tickets Sun 10 Jan 15:30 tickets Wed 13 Jan 16:00 tickets Fri 15 Jan 20:55 tickets Fri 22 Jan 16:00 tickets Sat 23 Jan 20:30 ticke",
+      "url": "https://www.flagey.be/en/agenda/you-can-see-everything-yhpn",
+      "image": null,
+      "source": "Flagey",
+      "price_min": 7.0,
+      "price_max": 10.5,
+      "uid": "08c473eb6a155bd8",
+      "colour": "#1B6FE0",
+      "detail_checked": 4,
+      "category": "film-cinema",
+      "tags": [
+        "evening"
+      ]
+    },
+    {
       "title": "Go Away Sorrow of the World - Robbert&Frank Frank&Robbert",
       "start": "2027-01-03T11:00:00+01:00",
       "end": null,
       "all_day": false,
       "location": "",
       "description": "03 Go Away Sorrow of the World - Robbert&Frank Frank&Robbert",
-      "url": "https://anderlecht.be/index.php/fr/agenda/go-away-sorrow-world-robbertfrank-frankrobbert",
+      "url": "https://anderlecht.be/fr/agenda/go-away-sorrow-world-robbertfrank-frankrobbert",
       "image": null,
       "source": "Anderlecht (commune agenda)",
       "price_min": null,
@@ -2010,7 +1974,7 @@
       "all_day": false,
       "location": "",
       "description": "03 Visite de la Maison d'Erasme",
-      "url": "https://anderlecht.be/index.php/fr/agenda/visite-de-la-maison-d-erasme",
+      "url": "https://anderlecht.be/fr/agenda/visite-de-la-maison-d-erasme",
       "image": null,
       "source": "Anderlecht (commune agenda)",
       "price_min": null,
@@ -2019,24 +1983,6 @@
       "colour": "#8A7500",
       "detail_checked": 4,
       "category": "other",
-      "tags": []
-    },
-    {
-      "title": "Concert de nouvel an avec le Belgian National Orchestra 03 janv 2027 Concerts Classique / Contemporain / Baroque / Carillons Palais des Beau",
-      "start": "2027-01-03T11:00:00+01:00",
-      "end": null,
-      "all_day": false,
-      "location": "Palais des Beaux-Arts de Bruxelles - Bozar, Rue Ravenstein 23, 1000 Bruxelles, Belgique, Bruxelles",
-      "description": "Concert de nouvel an avec le Belgian National Orchestra 03 janv 2027 Concerts Classique / Contemporain / Baroque / Carillons Palais des Beaux-Arts de Bruxelles - Bozar Bruxelles - Bruxelles Le concert du Nouvel An est une tradition festive : une musique pour lever son verre, ouvrir l’année avec le",
-      "url": "https://www.out.be/fr/evenements/222976_concert-de-nouvel-an-avec-le-belgian-national-orchestra.html",
-      "image": "https://www.out.be/assets/img/logo-outbe.svg",
-      "source": "Out.be",
-      "price_min": null,
-      "price_max": null,
-      "uid": "38884e7bc930f115",
-      "colour": "#8A7500",
-      "detail_checked": 4,
-      "category": "music",
       "tags": []
     },
     {
@@ -2177,7 +2123,7 @@
       "all_day": false,
       "location": "",
       "description": "04 Formation d’aide-ménagèr.e Titres services",
-      "url": "https://anderlecht.be/index.php/fr/agenda/formation-d-aide-menagere-titres-services-1",
+      "url": "https://anderlecht.be/fr/agenda/formation-d-aide-menagere-titres-services-1",
       "image": null,
       "source": "Anderlecht (commune agenda)",
       "price_min": null,
@@ -2195,7 +2141,7 @@
       "all_day": false,
       "location": "",
       "description": "04 Ateliers-Chanson",
-      "url": "https://anderlecht.be/index.php/fr/agenda/ateliers-chanson",
+      "url": "https://anderlecht.be/fr/agenda/ateliers-chanson",
       "image": null,
       "source": "Anderlecht (commune agenda)",
       "price_min": null,
@@ -2253,7 +2199,7 @@
       "all_day": false,
       "location": "",
       "description": "05 De kleine Rinck: Espace ouvert",
-      "url": "https://anderlecht.be/index.php/fr/agenda/de-kleine-rinck-espace-ouvert-0",
+      "url": "https://anderlecht.be/fr/agenda/de-kleine-rinck-espace-ouvert-0",
       "image": null,
       "source": "Anderlecht (commune agenda)",
       "price_min": 6.0,
@@ -2271,7 +2217,7 @@
       "all_day": false,
       "location": "",
       "description": "05 Go Away Sorrow of the World - Robbert&Frank Frank&Robbert",
-      "url": "https://anderlecht.be/index.php/fr/agenda/go-away-sorrow-world-robbertfrank-frankrobbert",
+      "url": "https://anderlecht.be/fr/agenda/go-away-sorrow-world-robbertfrank-frankrobbert",
       "image": null,
       "source": "Anderlecht (commune agenda)",
       "price_min": null,
@@ -2362,18 +2308,18 @@
       ]
     },
     {
-      "title": "Jan 06 CROCHET - SADDLEBAG Ixelles , Belgium Cours régulier Get Tickets",
+      "title": "Jan 06 Sold Out CROCHET - SADDLEBAG Ixelles , Belgium Cours régulier Sold Out Event Info",
       "start": "2027-01-06T00:00:00+01:00",
       "end": null,
       "all_day": true,
       "location": "",
-      "description": "Jan 06 CROCHET - SADDLEBAG Ixelles , Belgium Cours régulier Get Tickets",
+      "description": "Jan 06 Sold Out CROCHET - SADDLEBAG Ixelles , Belgium Cours régulier Sold Out Event Info",
       "url": "https://www.craft-studios.be/en/event/crochet-saddlebag-251/register",
       "image": "https://www.craft-studios.be/web/image/website/1/social_default_image",
       "source": "Craft Studios",
-      "price_min": 45.0,
-      "price_max": 45.0,
-      "uid": "a9391f24babd7bd9",
+      "price_min": null,
+      "price_max": null,
+      "uid": "c89922282f4a6175",
       "colour": "#1B6FE0",
       "detail_checked": 4,
       "category": "other",
@@ -2494,24 +2440,6 @@
       ]
     },
     {
-      "title": "Brussels Philharmonic, Aphrodite Patoulidou & Julio García Vico 07 janv 2027 Concerts Classique / Contemporain / Baroque / Carillons Flagey",
-      "start": "2027-01-07T00:00:00+01:00",
-      "end": null,
-      "all_day": true,
-      "location": "Flagey, Place Flagey Flageyplein, 1050 Ixelles, Bruxelles, Belgique, Ixelles",
-      "description": "Brussels Philharmonic, Aphrodite Patoulidou & Julio García Vico 07 janv 2027 Concerts Classique / Contemporain / Baroque / Carillons Flagey Ixelles - Bruxelles Pour cette pointe d’originalité, nous avons puisé cette année parmi les trésors du répertoire lyrique. Au pupitre : le lyrisme soyeux de P",
-      "url": "https://www.out.be/fr/evenements/212946_brussels-philharmonic-aphrodite-patoulidou-julio-garcia-vico.html",
-      "image": "https://www.out.be/assets/img/logo-outbe.svg",
-      "source": "Out.be",
-      "price_min": null,
-      "price_max": null,
-      "uid": "08eb4c7552657371",
-      "colour": "#8A7500",
-      "detail_checked": 4,
-      "category": "music",
-      "tags": []
-    },
-    {
       "title": "Jan 07 Sold Out CERAMICS: HAND-BUILDING AND PAINTING Ixelles , Belgium Atelier ponctuel Sold Out Event Info",
       "start": "2027-01-07T00:00:00+01:00",
       "end": null,
@@ -2563,24 +2491,6 @@
       "colour": "#7B49D6",
       "detail_checked": 4,
       "category": "other",
-      "tags": []
-    },
-    {
-      "title": "Gelukkig Zijn Sessie @ GC Essegem 07 janv 2027 Concerts Pop / Rock / Pop-Rock GC Essegem Jette - Bruxelles Cette séance aura lieu au GC Es",
-      "start": "2027-01-07T09:30:00+01:00",
-      "end": null,
-      "all_day": false,
-      "location": "GC Essegem, Leopold I-straat, 1090 Jette, Bruxelles, Belgique, Jette",
-      "description": "Gelukkig Zijn Sessie @ GC Essegem 07 janv 2027 Concerts Pop / Rock / Pop-Rock GC Essegem Jette - Bruxelles Cette séance aura lieu au GC Essegem, rue Léopold I 329, 1090 Jette. Les portes s'ouvriront à 9 h 30 et nous commencerons à chanter à 10 h. La fin est prévue à 11 h 30.Tu souhaites améliorer",
-      "url": "https://www.out.be/fr/evenements/220837_gelukkig-zijn-sessie-gc-essegem.html",
-      "image": "https://www.out.be/assets/img/logo-outbe.svg",
-      "source": "Out.be",
-      "price_min": 10.0,
-      "price_max": 55.0,
-      "uid": "dd5c20f0fd22d818",
-      "colour": "#8A7500",
-      "detail_checked": 4,
-      "category": "music",
       "tags": []
     },
     {
@@ -2889,8 +2799,7 @@
       "category": "talks-discussions",
       "tags": [
         "evening"
-      ],
-      "stale": true
+      ]
     },
     {
       "title": "TW Allez : scène ouverte pour le quartier",
@@ -2967,21 +2876,39 @@
       "tags": []
     },
     {
-      "title": "Gruffalo de père en fils Courts-métrages d'animation dimanche 10 janv.",
+      "title": "Garance Drame dimanche 10 janv.",
       "start": "2027-01-10T00:00:00+01:00",
       "end": null,
       "all_day": true,
       "location": "",
-      "description": "Gruffalo de père en fils Courts-métrages d'animation dimanche 10 janv. Réserver",
-      "url": "https://lejacquesfranck.be/event/gruffalo-de-pere-en-fils/2027-01-10/",
+      "description": "Garance Drame dimanche 10 janv. Réserver",
+      "url": "https://lejacquesfranck.be/event/garance/2027-01-10/",
       "image": "https://lejacquesfranck.be/resources/assets/img/logo-og.png",
       "source": "Le Jacques Franck",
       "price_min": 4.5,
       "price_max": 15.0,
-      "uid": "e69b2c9586e06d19",
+      "uid": "05ab858f2c64b69a",
       "colour": "#7B49D6",
       "detail_checked": 4,
       "category": "other",
+      "tags": []
+    },
+    {
+      "title": "Viva Carmen !",
+      "start": "2027-01-10T13:45:00+01:00",
+      "end": null,
+      "all_day": false,
+      "location": "Flagey, Flagey",
+      "description": "Viva Carmen ! Sun 10 Jan 13:45 Studio 5 cinema new release € 7,00–€ 10,50 dates dates Sun 10 Jan 13:45 tickets Wed 23 Dec 14:45 Past event Sat 26 Dec 14:15 Past event Tue 29 Dec 14:00 Past event Thu 31 Dec 14:00 Past event",
+      "url": "https://www.flagey.be/en/agenda/viva-carmen-rslt",
+      "image": null,
+      "source": "Flagey",
+      "price_min": 7.0,
+      "price_max": 10.5,
+      "uid": "8f9746cf54b4bbea",
+      "colour": "#1B6FE0",
+      "detail_checked": 4,
+      "category": "film-cinema",
       "tags": []
     },
     {
@@ -3222,24 +3149,6 @@
       ]
     },
     {
-      "title": "Chromatique Danse Jeune public mercredi 13 janv.",
-      "start": "2027-01-13T00:00:00+01:00",
-      "end": null,
-      "all_day": true,
-      "location": "",
-      "description": "Chromatique Danse Jeune public mercredi 13 janv. Réserver",
-      "url": "https://lejacquesfranck.be/event/chromatique-1/2027-01-13/",
-      "image": "https://lejacquesfranck.be/resources/assets/img/logo-og.png",
-      "source": "Le Jacques Franck",
-      "price_min": 5.5,
-      "price_max": 18.0,
-      "uid": "b4389355bf9d6848",
-      "colour": "#7B49D6",
-      "detail_checked": 4,
-      "category": "family-children",
-      "tags": []
-    },
-    {
       "title": "Écouter Pause general mer 13 janv '27 AB Club Lelee + Jelena Petošević Double bill Slovène riche en énergie et en émotions intenses Concert",
       "start": "2027-01-13T19:00:00+01:00",
       "end": null,
@@ -3414,6 +3323,24 @@
       ]
     },
     {
+      "title": "Projet Svalbard Axis Documentaire I Avant Première jeudi 14 janv.",
+      "start": "2027-01-14T00:00:00+01:00",
+      "end": null,
+      "all_day": true,
+      "location": "",
+      "description": "Projet Svalbard Axis Documentaire I Avant Première jeudi 14 janv. Réserver",
+      "url": "https://lejacquesfranck.be/event/explo-artique/2027-01-14/",
+      "image": "https://lejacquesfranck.be/resources/assets/img/logo-og.png",
+      "source": "Le Jacques Franck",
+      "price_min": 5.0,
+      "price_max": 5.0,
+      "uid": "46d9aa6a689d7f4b",
+      "colour": "#7B49D6",
+      "detail_checked": 4,
+      "category": "film-cinema",
+      "tags": []
+    },
+    {
       "title": "Écouter Pause general jeu 14 janv '27 AB Club Joe Yorke + Mad Codiouf Maître du dub, chanteur et compositeur britannique, inspiré par le pos",
       "start": "2027-01-14T19:00:00+01:00",
       "end": null,
@@ -3487,8 +3414,7 @@
       "colour": "#8A7500",
       "detail_checked": 4,
       "category": "activism-justice",
-      "tags": [],
-      "stale": true
+      "tags": []
     },
     {
       "title": "Jazz on Screen",
@@ -3758,6 +3684,24 @@
       ]
     },
     {
+      "title": "CIRCUITO ABIERTO MUSIQUE CUBAINE CONTEMPORAINE samedi 16 janv.",
+      "start": "2027-01-16T00:00:00+01:00",
+      "end": null,
+      "all_day": true,
+      "location": "",
+      "description": "CIRCUITO ABIERTO MUSIQUE CUBAINE CONTEMPORAINE samedi 16 janv. Réserver",
+      "url": "https://lejacquesfranck.be/event/circuito-abierto/2027-01-16/",
+      "image": "https://lejacquesfranck.be/resources/assets/img/logo-og.png",
+      "source": "Le Jacques Franck",
+      "price_min": 5.5,
+      "price_max": 18.0,
+      "uid": "16dfc98417b5b671",
+      "colour": "#7B49D6",
+      "detail_checked": 4,
+      "category": "music",
+      "tags": []
+    },
+    {
       "title": "Fuse presents: Ron Albrecht & XDB, Tobias (live)",
       "start": "2027-01-16T00:00:00+01:00",
       "end": null,
@@ -4002,18 +3946,18 @@
       "tags": []
     },
     {
-      "title": "Quelques mots d'amour Comédie dramatique dimanche 17 janv.",
+      "title": "Our Father the Devil Drame | Carte Blanche Babetido Sadjo dimanche 17 janv.",
       "start": "2027-01-17T00:00:00+01:00",
       "end": null,
       "all_day": true,
       "location": "",
-      "description": "Quelques mots d'amour Comédie dramatique dimanche 17 janv. Réserver",
-      "url": "https://lejacquesfranck.be/event/quelques-mots-damour/2027-01-17/",
+      "description": "Our Father the Devil Drame | Carte Blanche Babetido Sadjo dimanche 17 janv. Réserver",
+      "url": "https://lejacquesfranck.be/event/carte-blanche-babetido-sadjo/2027-01-17/",
       "image": "https://lejacquesfranck.be/resources/assets/img/logo-og.png",
       "source": "Le Jacques Franck",
       "price_min": 4.5,
       "price_max": 15.0,
-      "uid": "87b51681179222c6",
+      "uid": "eb273ebe6109cd7b",
       "colour": "#7B49D6",
       "detail_checked": 4,
       "category": "other",
@@ -5763,8 +5707,7 @@
       "category": "family-children",
       "tags": [
         "recurring"
-      ],
-      "stale": true
+      ]
     },
     {
       "title": "Sunday Electronics Workshop 045",
@@ -6083,8 +6026,7 @@
       "category": "other",
       "tags": [
         "evening"
-      ],
-      "stale": true
+      ]
     },
     {
       "title": "February 27",
