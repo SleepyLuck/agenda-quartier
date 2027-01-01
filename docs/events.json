@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-01T14:29:39.418263+01:00",
+  "generated": "2027-01-01T23:10:20.240238+01:00",
   "timezone": "Europe/Brussels",
   "sources": [
     {
@@ -151,7 +151,7 @@
       "url": "https://www.senghor.be/agenda/",
       "colour": "#E8336D",
       "count": 5,
-      "method": "browser",
+      "method": "none",
       "stale": true,
       "last_ok": "2026-10-03"
     },
@@ -159,7 +159,7 @@
       "name": "Flagey",
       "url": "https://www.flagey.be/agenda",
       "colour": "#1B6FE0",
-      "count": 17,
+      "count": 16,
       "method": "recipe",
       "stale": false,
       "last_ok": "2027-01-01"
@@ -403,8 +403,8 @@
       "url": "https://forest.brussels/fr/agenda",
       "colour": "#7B49D6",
       "count": 24,
-      "method": "recipe",
-      "stale": false,
+      "method": "none",
+      "stale": true,
       "last_ok": "2027-01-01"
     },
     {
@@ -852,7 +852,7 @@
       "carried": 0,
       "stale": true,
       "error_class": "billing",
-      "note": "browser: 401 Unauthorized: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CibmLvagzvpofzUrHAuca\"}"
+      "note": "browser: 401 Unauthorized: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CicSesDpjDs5u3KfYJVW1\"}"
     },
     {
       "source": "La Tricoterie",
@@ -996,19 +996,19 @@
     },
     {
       "source": "Le Senghor",
-      "method": "browser",
-      "found": 9,
+      "method": "none",
+      "found": 0,
       "kept": 0,
       "carried": 5,
       "stale": true,
-      "error_class": "",
-      "note": ""
+      "error_class": "billing",
+      "note": "browser: jsonld/recipe empty, llm skipped (billing failure earlier this run)"
     },
     {
       "source": "Flagey",
       "method": "recipe",
-      "found": 17,
-      "kept": 17,
+      "found": 16,
+      "kept": 16,
       "carried": 0,
       "stale": false,
       "error_class": "",
@@ -1276,13 +1276,13 @@
     },
     {
       "source": "Forest (commune agenda)",
-      "method": "recipe",
-      "found": 24,
-      "kept": 24,
-      "carried": 0,
-      "stale": false,
-      "error_class": "",
-      "note": ""
+      "method": "none",
+      "found": 0,
+      "kept": 0,
+      "carried": 24,
+      "stale": true,
+      "error_class": "billing",
+      "note": "llm: skipped (billing failure earlier this run)"
     },
     {
       "source": "Brocantes 1060 (Saint-Gilles)",
@@ -1610,7 +1610,8 @@
       "colour": "#7B49D6",
       "detail_checked": 4,
       "category": "culture-arts",
-      "tags": []
+      "tags": [],
+      "stale": true
     },
     {
       "title": "Portia Zvavahera: Kuzviramba Mamuri",
@@ -1628,7 +1629,8 @@
       "colour": "#7B49D6",
       "detail_checked": 4,
       "category": "culture-arts",
-      "tags": []
+      "tags": [],
+      "stale": true
     },
     {
       "title": "Ali Cherri: Pray, Lips of Clay",
@@ -1646,103 +1648,8 @@
       "colour": "#7B49D6",
       "detail_checked": 4,
       "category": "culture-arts",
-      "tags": []
-    },
-    {
-      "title": "Fjord",
-      "start": "2027-01-01T15:00:00+01:00",
-      "end": null,
-      "all_day": false,
-      "location": "Flagey, Flagey",
-      "description": "Fjord Fri 1 Jan and Sat 9 Jan Studio 5 cinema new release € 7,00–€ 10,50 dates dates Fri 1 Jan 15:00 tickets Sat 9 Jan 15:00 tickets Wed 9 Dec 20:30 Past event Sat 12 Dec 18:25 Past event Sun 13 Dec 20:40 Past event Fri 18 Dec 18:15 Past event Sat 19 Dec 14:00 Past event Mon 21 Dec 14:00 Past event",
-      "url": "https://www.flagey.be/en/agenda/fjord-5qr9",
-      "image": null,
-      "source": "Flagey",
-      "price_min": 7.0,
-      "price_max": 10.5,
-      "uid": "a3ce64e2698f1a34",
-      "colour": "#1B6FE0",
-      "detail_checked": 4,
-      "category": "film-cinema",
-      "tags": []
-    },
-    {
-      "title": "Visites de la Brasserie de l'Ermitage",
-      "start": "2027-01-01T17:00:00+01:00",
-      "end": null,
-      "all_day": false,
-      "location": "",
-      "description": "01 Visites de la Brasserie de l'Ermitage",
-      "url": "https://anderlecht.be/fr/agenda/visites-de-la-brasserie-de-l-ermitage",
-      "image": null,
-      "source": "Anderlecht (commune agenda)",
-      "price_min": null,
-      "price_max": null,
-      "uid": "36cb116cfc0e7e83",
-      "colour": "#8A7500",
-      "detail_checked": 4,
-      "category": "food-drink",
-      "tags": [
-        "evening"
-      ]
-    },
-    {
-      "title": "La Gradiva",
-      "start": "2027-01-01T17:45:00+01:00",
-      "end": null,
-      "all_day": false,
-      "location": "Flagey, Flagey",
-      "description": "La Gradiva Fri 1 Jan 17:45 Studio 5 cinema € 7,00–€ 10,50 dates dates Fri 1 Jan 17:45 tickets Wed 28 Oct 20:15 Past event Fri 30 Oct 20:30 Past event Sun 1 Nov 16:00 Past event Thu 5 Nov 21:05 Past event Sun 8 Nov 15:45 Past event Fri 13 Nov 18:45 Past event Sun 15 Nov 18:15 Past event Sat 21 Nov 15",
-      "url": "https://www.flagey.be/en/agenda/la-gradiva-mbb1",
-      "image": null,
-      "source": "Flagey",
-      "price_min": 7.0,
-      "price_max": 10.5,
-      "uid": "c8610f71e9939690",
-      "colour": "#1B6FE0",
-      "detail_checked": 4,
-      "category": "film-cinema",
-      "tags": [
-        "evening"
-      ]
-    },
-    {
-      "title": "La Bola Negra",
-      "start": "2027-01-01T20:30:00+01:00",
-      "end": null,
-      "all_day": false,
-      "location": "Flagey, Flagey",
-      "description": "La Bola Negra Fri 1 Jan - Sun 17 Jan Studio 5 cinema € 7,00–€ 10,50 dates dates Fri 1 Jan 20:30 tickets Sat 2 Jan 16:55 tickets Wed 6 Jan 21:05 tickets Fri 8 Jan 21:00 tickets Sun 17 Jan 15:35 tickets Wed 16 Dec 17:30 Past event Fri 18 Dec 21:00 Past event Sun 20 Dec 20:30 Past event Tue 22 Dec 20:1",
-      "url": "https://www.flagey.be/en/agenda/la-bola-negra-q1sq",
-      "image": null,
-      "source": "Flagey",
-      "price_min": 7.0,
-      "price_max": 10.5,
-      "uid": "e2007d7cd84cce06",
-      "colour": "#1B6FE0",
-      "detail_checked": 4,
-      "category": "film-cinema",
-      "tags": [
-        "evening"
-      ]
-    },
-    {
-      "title": "The Nutcracker - Ballet and Orchestra 02 janv 2027 Théatre / Spectacles Danses Forest National Forest - Bruxelles « Casse-Noisette » est u",
-      "start": "2027-01-02T00:00:00+01:00",
-      "end": null,
-      "all_day": true,
-      "location": "Forest National, Av. Victor Rousseau 208, 1190 Forest, Belgique, Forest",
-      "description": "The Nutcracker - Ballet and Orchestra 02 janv 2027 Théatre / Spectacles Danses Forest National Forest - Bruxelles « Casse-Noisette » est une fête pour les sens. Le Paris Ballet Theater présente le chef-d’œuvre de Tchaïkovski avec une troupe de danseurs d’exception, un orchestre riche et un spectac",
-      "url": "https://www.out.be/fr/evenements/192749_the-nutcracker-ballet-and-orchestra.html",
-      "image": "https://www.out.be/assets/img/logo-outbe.svg",
-      "source": "Out.be",
-      "price_min": null,
-      "price_max": null,
-      "uid": "862c1cd9d54ba531",
-      "colour": "#8A7500",
-      "detail_checked": 4,
-      "category": "culture-arts",
-      "tags": []
+      "tags": [],
+      "stale": true
     },
     {
       "title": "Go Away Sorrow of the World - Robbert&Frank Frank&Robbert",
@@ -1814,6 +1721,24 @@
       "colour": "#8A7500",
       "detail_checked": 4,
       "category": "food-drink",
+      "tags": []
+    },
+    {
+      "title": "La Bola Negra",
+      "start": "2027-01-02T16:55:00+01:00",
+      "end": null,
+      "all_day": false,
+      "location": "Flagey, Flagey",
+      "description": "La Bola Negra Sat 2 Jan - Sun 17 Jan Studio 5 cinema € 7,00–€ 10,50 dates dates Sat 2 Jan 16:55 tickets Wed 6 Jan 21:05 tickets Fri 8 Jan 21:00 tickets Sun 17 Jan 15:35 tickets Wed 16 Dec 17:30 Past event Fri 18 Dec 21:00 Past event Sun 20 Dec 20:30 Past event Tue 22 Dec 20:15 Past event Sat 26 Dec",
+      "url": "https://www.flagey.be/en/agenda/la-bola-negra-q1sq",
+      "image": null,
+      "source": "Flagey",
+      "price_min": 7.0,
+      "price_max": 10.5,
+      "uid": "ea1db35690b3ee9c",
+      "colour": "#1B6FE0",
+      "detail_checked": 4,
+      "category": "film-cinema",
       "tags": []
     },
     {
@@ -1890,6 +1815,24 @@
       "colour": "#8A7500",
       "detail_checked": 4,
       "category": "other",
+      "tags": []
+    },
+    {
+      "title": "Concert de nouvel an avec le Belgian National Orchestra 03 janv 2027 Concerts Classique / Contemporain / Baroque / Carillons Palais des Beau",
+      "start": "2027-01-03T11:00:00+01:00",
+      "end": null,
+      "all_day": false,
+      "location": "Palais des Beaux-Arts de Bruxelles - Bozar, Rue Ravenstein 23, 1000 Bruxelles, Belgique, Bruxelles",
+      "description": "Concert de nouvel an avec le Belgian National Orchestra 03 janv 2027 Concerts Classique / Contemporain / Baroque / Carillons Palais des Beaux-Arts de Bruxelles - Bozar Bruxelles - Bruxelles Le concert du Nouvel An est une tradition festive : une musique pour lever son verre, ouvrir l’année avec le",
+      "url": "https://www.out.be/fr/evenements/222976_concert-de-nouvel-an-avec-le-belgian-national-orchestra.html",
+      "image": "https://www.out.be/assets/img/logo-outbe.svg",
+      "source": "Out.be",
+      "price_min": null,
+      "price_max": null,
+      "uid": "38884e7bc930f115",
+      "colour": "#8A7500",
+      "detail_checked": 4,
+      "category": "music",
       "tags": []
     },
     {
@@ -2247,7 +2190,8 @@
       "category": "other",
       "tags": [
         "evening"
-      ]
+      ],
+      "stale": true
     },
     {
       "title": "Conversation Exchange - All languages are welcome",
@@ -2284,6 +2228,26 @@
       "uid": "deadf476c184b770",
       "colour": "#7B49D6",
       "category": "other",
+      "tags": [
+        "evening"
+      ]
+    },
+    {
+      "title": "Ateliers-Chanson",
+      "start": "2027-01-05T18:00:00+01:00",
+      "end": null,
+      "all_day": false,
+      "location": "",
+      "description": "05 Ateliers-Chanson",
+      "url": "https://anderlecht.be/fr/agenda/ateliers-chanson",
+      "image": null,
+      "source": "Anderlecht (commune agenda)",
+      "price_min": null,
+      "price_max": null,
+      "uid": "2e2d72b08a35ac1f",
+      "colour": "#8A7500",
+      "detail_checked": 4,
+      "category": "workshops-creative",
       "tags": [
         "evening"
       ]
@@ -2342,7 +2306,8 @@
       "colour": "#7B49D6",
       "detail_checked": 4,
       "category": "sport-wellbeing",
-      "tags": []
+      "tags": [],
+      "stale": true
     },
     {
       "title": "Atelier créatif : Roue des constellations",
@@ -2360,7 +2325,8 @@
       "colour": "#7B49D6",
       "detail_checked": 4,
       "category": "workshops-creative",
-      "tags": []
+      "tags": [],
+      "stale": true
     },
     {
       "title": "Le Faux Soir",
@@ -2459,18 +2425,18 @@
       ]
     },
     {
-      "title": "Brussels Philharmonic, Aphrodite Patoulidou & Julio García Vico 07 janv 2027 Concerts Classique / Contemporain / Baroque / Carillons Flagey",
+      "title": "Master Clash 07 janv 2027 Concerts Pop / Rock / Pop-Rock Le Marni Ixelles - Bruxelles Présenter Manuel Hermia en tant que saxophoniste, im",
       "start": "2027-01-07T00:00:00+01:00",
       "end": null,
       "all_day": true,
-      "location": "Flagey, Place Flagey Flageyplein, 1050 Ixelles, Bruxelles, Belgique, Ixelles",
-      "description": "Brussels Philharmonic, Aphrodite Patoulidou & Julio García Vico 07 janv 2027 Concerts Classique / Contemporain / Baroque / Carillons Flagey Ixelles - Bruxelles Pour cette pointe d’originalité, nous avons puisé cette année parmi les trésors du répertoire lyrique. Au pupitre : le lyrisme soyeux de P",
-      "url": "https://www.out.be/fr/evenements/212946_brussels-philharmonic-aphrodite-patoulidou-julio-garcia-vico.html",
+      "location": "Théâtre Marni, 25 Rue de Vergnies, 1050 Ixelles, Bruxelles, Belgique, Ixelles",
+      "description": "Master Clash 07 janv 2027 Concerts Pop / Rock / Pop-Rock Le Marni Ixelles - Bruxelles Présenter Manuel Hermia en tant que saxophoniste, improvisateur, compositeur et arrangeur n'énonce pas l'essentiel. Si jazz-trotter n'est pas une profession en soi, Manu Hermia en a fait une professio",
+      "url": "https://www.out.be/fr/evenements/224825_master-clash.html",
       "image": "https://www.out.be/assets/img/logo-outbe.svg",
       "source": "Out.be",
-      "price_min": null,
-      "price_max": null,
-      "uid": "08eb4c7552657371",
+      "price_min": 10.0,
+      "price_max": 27.99,
+      "uid": "250ad751b28a2086",
       "colour": "#8A7500",
       "detail_checked": 4,
       "category": "music",
@@ -2531,24 +2497,6 @@
       "tags": []
     },
     {
-      "title": "Gelukkig Zijn Sessie @ GC Essegem 07 janv 2027 Concerts Pop / Rock / Pop-Rock GC Essegem Jette - Bruxelles Cette séance aura lieu au GC Es",
-      "start": "2027-01-07T09:30:00+01:00",
-      "end": null,
-      "all_day": false,
-      "location": "GC Essegem, Leopold I-straat, 1090 Jette, Bruxelles, Belgique, Jette",
-      "description": "Gelukkig Zijn Sessie @ GC Essegem 07 janv 2027 Concerts Pop / Rock / Pop-Rock GC Essegem Jette - Bruxelles Cette séance aura lieu au GC Essegem, rue Léopold I 329, 1090 Jette. Les portes s'ouvriront à 9 h 30 et nous commencerons à chanter à 10 h. La fin est prévue à 11 h 30.Tu souhaites améliorer",
-      "url": "https://www.out.be/fr/evenements/220837_gelukkig-zijn-sessie-gc-essegem.html",
-      "image": "https://www.out.be/assets/img/logo-outbe.svg",
-      "source": "Out.be",
-      "price_min": 10.0,
-      "price_max": 27.99,
-      "uid": "dd5c20f0fd22d818",
-      "colour": "#8A7500",
-      "detail_checked": 4,
-      "category": "music",
-      "tags": []
-    },
-    {
       "title": "Metropolis",
       "start": "2027-01-07T16:15:00+01:00",
       "end": null,
@@ -2584,7 +2532,8 @@
       "category": "sport-wellbeing",
       "tags": [
         "evening"
-      ]
+      ],
+      "stale": true
     },
     {
       "title": "The Witch",
@@ -2624,7 +2573,8 @@
       "category": "sport-wellbeing",
       "tags": [
         "evening"
-      ]
+      ],
+      "stale": true
     },
     {
       "title": "Tai chi avondcursus 2",
@@ -2644,7 +2594,8 @@
       "category": "sport-wellbeing",
       "tags": [
         "evening"
-      ]
+      ],
+      "stale": true
     },
     {
       "title": "do 07.01.27 20:00 Meg Stuart Doug Weiss All the Way Around",
@@ -2710,6 +2661,24 @@
       "tags_llm_done": true
     },
     {
+      "title": "K2-18b 08 janv 16 janv Théatre / Spectacles Théâtre Les Tanneurs Bruxelles - Bruxelles Comment continuer à créer alors que l'humanité semb",
+      "start": "2027-01-08T00:00:00+01:00",
+      "end": null,
+      "all_day": true,
+      "location": "Théâtre Les Tanneurs, 75 Rue des Tanneurs, 1000 Bruxelles, Bruxelles, Belgique, Bruxelles",
+      "description": "K2-18b 08 janv 16 janv Théatre / Spectacles Théâtre Les Tanneurs Bruxelles - Bruxelles Comment continuer à créer alors que l'humanité semble courir à sa perte ? Que peut l’art devant l’horreur des guerres et la montée des fascismes ? A 124 années-lumière de la Terre gravite K2-18b, une",
+      "url": "https://www.out.be/fr/evenements/211742_k2-18b.html",
+      "image": "https://www.out.be/assets/img/logo-outbe.svg",
+      "source": "Out.be",
+      "price_min": 8.0,
+      "price_max": 1000.0,
+      "uid": "93f9882740297130",
+      "colour": "#8A7500",
+      "detail_checked": 4,
+      "category": "culture-arts",
+      "tags": []
+    },
+    {
       "title": "Jan 08 Sold Out VISION BOARD NIGHT Ixelles , Belgium Atelier ponctuel Event Sold Out Event Info",
       "start": "2027-01-08T00:00:00+01:00",
       "end": null,
@@ -2761,7 +2730,8 @@
       "colour": "#7B49D6",
       "detail_checked": 4,
       "category": "sport-wellbeing",
-      "tags": []
+      "tags": [],
+      "stale": true
     },
     {
       "title": "Open Coworking Day: Join and Cowork on Your Projects",
@@ -2797,7 +2767,8 @@
       "colour": "#7B49D6",
       "detail_checked": 4,
       "category": "sport-wellbeing",
-      "tags": []
+      "tags": [],
+      "stale": true
     },
     {
       "title": "Yoga",
@@ -2815,7 +2786,8 @@
       "colour": "#7B49D6",
       "detail_checked": 4,
       "category": "sport-wellbeing",
-      "tags": []
+      "tags": [],
+      "stale": true
     },
     {
       "title": "The Lighthouse",
@@ -2912,7 +2884,8 @@
       "category": "music",
       "tags": [
         "evening"
-      ]
+      ],
+      "stale": true
     },
     {
       "title": "vr 08.01.27 20:00 Meg Stuart Doug Weiss All the Way Around",
@@ -2968,7 +2941,8 @@
       "colour": "#7B49D6",
       "detail_checked": 4,
       "category": "workshops-creative",
-      "tags": []
+      "tags": [],
+      "stale": true
     },
     {
       "title": "Café bébé (Bib Vorst)",
@@ -2986,6 +2960,25 @@
       "colour": "#7B49D6",
       "detail_checked": 4,
       "category": "other",
+      "tags": [],
+      "stale": true
+    },
+    {
+      "title": "Fjord",
+      "start": "2027-01-09T15:00:00+01:00",
+      "end": null,
+      "all_day": false,
+      "location": "Flagey, Flagey",
+      "description": "Fjord Sat 9 Jan 15:00 Studio 5 cinema new release € 7,00–€ 10,50 dates dates Sat 9 Jan 15:00 tickets Wed 9 Dec 20:30 Past event Sat 12 Dec 18:25 Past event Sun 13 Dec 20:40 Past event Fri 18 Dec 18:15 Past event Sat 19 Dec 14:00 Past event Mon 21 Dec 14:00 Past event Wed 23 Dec 16:30 Past event Sat",
+      "url": "https://www.flagey.be/en/agenda/fjord-5qr9",
+      "image": null,
+      "source": "Flagey",
+      "price_min": 7.0,
+      "price_max": 10.5,
+      "uid": "2f1d3602bdb162f3",
+      "colour": "#1B6FE0",
+      "detail_checked": 4,
+      "category": "film-cinema",
       "tags": []
     },
     {
@@ -3175,7 +3168,8 @@
       "category": "workshops-creative",
       "tags": [
         "late-night"
-      ]
+      ],
+      "stale": true
     },
     {
       "title": "Financité Talk #72 : Le cash, les banques et l'inclusion financière... Où en sommes-nous?",
@@ -3407,7 +3401,8 @@
       "colour": "#7B49D6",
       "detail_checked": 4,
       "category": "workshops-creative",
-      "tags": []
+      "tags": [],
+      "stale": true
     },
     {
       "title": "Ciné Kadé - Casper en Emma gaan op wintersport (3+)",
@@ -3425,7 +3420,8 @@
       "colour": "#7B49D6",
       "detail_checked": 4,
       "category": "film-cinema",
-      "tags": []
+      "tags": [],
+      "stale": true
     },
     {
       "title": "Atelier créatif : Cartes brodées",
@@ -3445,7 +3441,8 @@
       "category": "workshops-creative",
       "tags": [
         "evening"
-      ]
+      ],
+      "stale": true
     },
     {
       "title": "mercredi 13 janvier 2027 Manifestation Weekly Protest Bourse Brussels Mercredi 13 janvier 2027 à 18:00 Bruxelles - 1000",
@@ -3485,7 +3482,8 @@
       "category": "other",
       "tags": [
         "evening"
-      ]
+      ],
+      "stale": true
     },
     {
       "title": "Fatherland",
@@ -4076,7 +4074,8 @@
       "colour": "#7B49D6",
       "detail_checked": 4,
       "category": "other",
-      "tags": []
+      "tags": [],
+      "stale": true
     },
     {
       "title": "ForEST’OYONS 2027 !",
@@ -4094,7 +4093,8 @@
       "colour": "#7B49D6",
       "detail_checked": 4,
       "category": "other",
-      "tags": []
+      "tags": [],
+      "stale": true
     },
     {
       "title": "samedi 16 janvier 2027 Soutien Journée de solidarité avec la Palestine Samedi 16 janvier 2027 à 13:00 Uccle - 1180",
@@ -4190,7 +4190,8 @@
       "category": "music",
       "tags": [
         "evening"
-      ]
+      ],
+      "stale": true
     },
     {
       "title": "samedi 16 janvier 2027 Soutien Queer tribes Samedi 16 janvier 2027 à 22:00 Bruxelles - 1000",
@@ -4282,7 +4283,8 @@
       "colour": "#7B49D6",
       "detail_checked": 4,
       "category": "other",
-      "tags": []
+      "tags": [],
+      "stale": true
     },
     {
       "title": "Sunday Electronics Workshop 041",
@@ -5633,26 +5635,6 @@
       "tags": []
     },
     {
-      "title": "za 30.01.27 18:00 Rosas, Ictus & BL!NDMAN GLA55",
-      "start": "2027-01-30T18:00:00+01:00",
-      "end": null,
-      "all_day": false,
-      "location": "Théâtre National, Emile Jacqmainlaan 111-115, Bruxelles",
-      "description": "za 30.01.27 18:00 Rosas, Ictus & BL!NDMAN GLA55 dans Théâtre National Tickets",
-      "url": "https://kaaitheater.be/nl/agenda/26-27/gla55",
-      "image": null,
-      "source": "Kaaitheater",
-      "price_min": 20.0,
-      "price_max": 40.0,
-      "uid": "5aa259cee3829d09",
-      "colour": "#7B49D6",
-      "detail_checked": 4,
-      "category": "culture-arts",
-      "tags": [
-        "evening"
-      ]
-    },
-    {
       "title": "za 30.01.27 18:00 Lucy Wilke ≈ Sahar Rahimi Lulu's Baby",
       "start": "2027-01-30T18:00:00+01:00",
       "end": null,
@@ -5668,6 +5650,26 @@
       "colour": "#7B49D6",
       "detail_checked": 4,
       "category": "other",
+      "tags": [
+        "evening"
+      ]
+    },
+    {
+      "title": "za 30.01.27 18:00 Rosas, Ictus & BL!NDMAN GLA55",
+      "start": "2027-01-30T18:00:00+01:00",
+      "end": null,
+      "all_day": false,
+      "location": "Théâtre National, Emile Jacqmainlaan 111-115, Bruxelles",
+      "description": "za 30.01.27 18:00 Rosas, Ictus & BL!NDMAN GLA55 dans Théâtre National Tickets",
+      "url": "https://kaaitheater.be/nl/agenda/26-27/gla55",
+      "image": null,
+      "source": "Kaaitheater",
+      "price_min": 20.0,
+      "price_max": 40.0,
+      "uid": "5aa259cee3829d09",
+      "colour": "#7B49D6",
+      "detail_checked": 4,
+      "category": "culture-arts",
       "tags": [
         "evening"
       ]
